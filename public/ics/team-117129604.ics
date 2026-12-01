@@ -26,7 +26,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-11709865@cmsa-schedule
-DTSTAMP:20261130T082325Z
+DTSTAMP:20261201T020349Z
 DTSTART;TZID=America/Edmonton:20261107T131500
 DTEND;TZID=America/Edmonton:20261107T141500
 SUMMARY:U13 SWU Betis 14 B - Shouldice #03/SE (👟 cleats) - Away at NCFC
@@ -42,6 +42,25 @@ ACTION:DISPLAY
 TRIGGER:-PT60M
 DESCRIPTION:U13 SWU Betis 14 B - Shouldice #03/SE (👟 cleats) - Away at 
  NCFC 14 Malaga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11709889@cmsa-schedule
+DTSTAMP:20261201T020349Z
+DTSTART;TZID=America/Edmonton:20261128T174500
+DTEND;TZID=America/Edmonton:20261128T184500
+SUMMARY:U13 SWU Betis 14 B - Shane Homes Field 2 - Away at Blizzard Albi
+ on 14 Boys
+LOCATION:Shane Homes West Soccer Dome Field 2 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U13 Tier 4 · Game #2217\nSchedule: https://jsclark89.gi
+ thub.io/cmsa-schedule/#/team/117129604
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117129604
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U13 SWU Betis 14 B - Shane Homes Field 2 - Away at Blizzard 
+ Albion 14 Boys
 END:VALARM
 END:VEVENT
 END:VCALENDAR
