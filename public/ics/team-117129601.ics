@@ -26,7 +26,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-11709889@cmsa-schedule
-DTSTAMP:20261205T074709Z
+DTSTAMP:20261205T203028Z
 DTSTART;TZID=America/Edmonton:20261128T174500
 DTEND;TZID=America/Edmonton:20261128T184500
 SUMMARY:U13 Blizzard Albion 14 Boys - Shane Homes Field 2 - Home vs SWU 
@@ -41,6 +41,26 @@ ACTION:DISPLAY
 TRIGGER:-PT60M
 DESCRIPTION:U13 Blizzard Albion 14 Boys - Shane Homes Field 2 - Home vs 
  SWU Betis 14 B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11709893@cmsa-schedule
+DTSTAMP:20261205T203028Z
+DTSTART;TZID=America/Edmonton:20261205T080000
+DTEND;TZID=America/Edmonton:20261205T090000
+SUMMARY:U13 Blizzard Albion 14 Boys - Dome NW (👟 cleats) - Away at MUSC
+  Rapids 14
+LOCATION:MaxWell Soccer Centre MSC Dome NW 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U13 Tier 4 · Game #2220\nSchedule: https://jsclark89.gith
+ ub.io/cmsa-schedule/#/team/117129601
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117129601
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U13 Blizzard Albion 14 Boys - Dome NW (👟 cleats) - Away at 
+ MUSC Rapids 14
 END:VALARM
 END:VEVENT
 END:VCALENDAR

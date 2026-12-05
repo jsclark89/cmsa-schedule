@@ -26,7 +26,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-11710464@cmsa-schedule
-DTSTAMP:20261205T074709Z
+DTSTAMP:20261205T203028Z
 DTSTART;TZID=America/Edmonton:20261017T130000
 DTEND;TZID=America/Edmonton:20261017T140000
 SUMMARY:U15 Blizzard Alliance 12 Boys - Shane Homes Field 1 - Home vs SW
@@ -45,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11710475@cmsa-schedule
-DTSTAMP:20261205T074709Z
+DTSTAMP:20261205T203028Z
 DTSTART;TZID=America/Edmonton:20261024T154500
 DTEND;TZID=America/Edmonton:20261024T164500
 SUMMARY:U15 Blizzard Alliance 12 Boys - Shane Homes Field 3 - Away at LS
@@ -64,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11710479@cmsa-schedule
-DTSTAMP:20261205T074709Z
+DTSTAMP:20261205T203028Z
 DTSTART;TZID=America/Edmonton:20261031T164500
 DTEND;TZID=America/Edmonton:20261031T174500
 SUMMARY:U15 Blizzard Alliance 12 Boys - Macron Field B (👟 cleats) - Hom
@@ -84,7 +84,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11710498@cmsa-schedule
-DTSTAMP:20261205T074709Z
+DTSTAMP:20261205T203028Z
 DTSTART;TZID=America/Edmonton:20261107T174500
 DTEND;TZID=America/Edmonton:20261107T184500
 SUMMARY:U15 Blizzard Alliance 12 Boys - Shane Homes Field 2 - Away at Ro
@@ -103,7 +103,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11710523@cmsa-schedule
-DTSTAMP:20261205T074709Z
+DTSTAMP:20261205T203028Z
 DTSTART;TZID=America/Edmonton:20261121T204500
 DTEND;TZID=America/Edmonton:20261121T214500
 SUMMARY:U15 Blizzard Alliance 12 Boys - Shane Homes Field 1 - Home vs Fo
@@ -122,7 +122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11710526@cmsa-schedule
-DTSTAMP:20261205T074709Z
+DTSTAMP:20261205T203028Z
 DTSTART;TZID=America/Edmonton:20261128T120000
 DTEND;TZID=America/Edmonton:20261128T130000
 SUMMARY:U15 Blizzard Alliance 12 Boys - Shouldice #03/SE (👟 cleats) - A
@@ -141,28 +141,8 @@ DESCRIPTION:U15 Blizzard Alliance 12 Boys - Shouldice #03/SE (👟 cleats)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:game-11710569@cmsa-schedule
-DTSTAMP:20261205T074709Z
-DTSTART;TZID=America/Edmonton:20261205T210000
-DTEND;TZID=America/Edmonton:20261205T220000
-SUMMARY:U15 Blizzard Alliance 12 Boys - Shouldice #02/SW (👟 cleats) - H
- ome vs Rockies AFC 13
-LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
- , AB T3B 0V8
-DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U15 Tier 2 · Game #2954\nSchedule: https://jsclark89.gith
- ub.io/cmsa-schedule/#/team/117131296
-URL:https://jsclark89.github.io/cmsa-schedule/#/team/117131296
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT60M
-DESCRIPTION:U15 Blizzard Alliance 12 Boys - Shouldice #02/SW (👟 cleats)
-  - Home vs Rockies AFC 13
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:game-11710590@cmsa-schedule
-DTSTAMP:20261205T074709Z
+DTSTAMP:20261205T203028Z
 DTSTART;TZID=America/Edmonton:20261212T143000
 DTEND;TZID=America/Edmonton:20261212T153000
 SUMMARY:U15 Blizzard Alliance 12 Boys - Shouldice #01/NW (👟 cleats) - A
@@ -181,8 +161,28 @@ DESCRIPTION:U15 Blizzard Alliance 12 Boys - Shouldice #01/NW (👟 cleats)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:game-11710569@cmsa-schedule
+DTSTAMP:20261205T203028Z
+DTSTART;TZID=America/Edmonton:20261215T180000
+DTEND;TZID=America/Edmonton:20261215T190000
+SUMMARY:U15 Blizzard Alliance 12 Boys - Dome NE (👟 cleats) - Home vs Ro
+ ckies AFC 13
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U15 Tier 2 · Game #2954\nSchedule: https://jsclark89.gith
+ ub.io/cmsa-schedule/#/team/117131296
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117131296
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U15 Blizzard Alliance 12 Boys - Dome NE (👟 cleats) - Home v
+ s Rockies AFC 13
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:game-11710620@cmsa-schedule
-DTSTAMP:20261205T074709Z
+DTSTAMP:20261205T203028Z
 DTSTART;TZID=America/Edmonton:20261219T210000
 DTEND;TZID=America/Edmonton:20261219T220000
 SUMMARY:U15 Blizzard Alliance 12 Boys - Shouldice #03/SE (👟 cleats) - H
@@ -202,7 +202,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11710636@cmsa-schedule
-DTSTAMP:20261205T074709Z
+DTSTAMP:20261205T203028Z
 DTSTART;TZID=America/Edmonton:20270109T130000
 DTEND;TZID=America/Edmonton:20270109T140000
 SUMMARY:U15 Blizzard Alliance 12 Boys - Macron Field A (👟 cleats) - Awa
@@ -222,7 +222,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11710659@cmsa-schedule
-DTSTAMP:20261205T074709Z
+DTSTAMP:20261205T203028Z
 DTSTART;TZID=America/Edmonton:20270116T114500
 DTEND;TZID=America/Edmonton:20270116T124500
 SUMMARY:U15 Blizzard Alliance 12 Boys - Macron Field B (👟 cleats) - Awa
@@ -242,7 +242,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11710703@cmsa-schedule
-DTSTAMP:20261205T074709Z
+DTSTAMP:20261205T203028Z
 DTSTART;TZID=America/Edmonton:20270123T163000
 DTEND;TZID=America/Edmonton:20270123T173000
 SUMMARY:U15 Blizzard Alliance 12 Boys - Shane Homes Field 3 - Home vs Ne
@@ -261,7 +261,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11710744@cmsa-schedule
-DTSTAMP:20261205T074709Z
+DTSTAMP:20261205T203028Z
 DTSTART;TZID=America/Edmonton:20270130T193000
 DTEND;TZID=America/Edmonton:20270130T203000
 SUMMARY:U15 Blizzard Alliance 12 Boys - Shouldice #03/SE (👟 cleats) - A
@@ -281,7 +281,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11710780@cmsa-schedule
-DTSTAMP:20261205T074709Z
+DTSTAMP:20261205T203028Z
 DTSTART;TZID=America/Edmonton:20270220T174500
 DTEND;TZID=America/Edmonton:20270220T184500
 SUMMARY:U15 Blizzard Alliance 12 Boys - Shane Homes Field 2 - Home vs Vi
