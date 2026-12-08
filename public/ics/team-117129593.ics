@@ -25,23 +25,23 @@ TZNAME:MDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-11709861@cmsa-schedule
-DTSTAMP:20261124T095541Z
-DTSTART;TZID=America/Edmonton:20261107T081500
-DTEND;TZID=America/Edmonton:20261107T091500
+UID:game-11709900@cmsa-schedule
+DTSTAMP:20261208T182705Z
+DTSTART;TZID=America/Edmonton:20261205T210000
+DTEND;TZID=America/Edmonton:20261205T220000
 SUMMARY:U13 Airdrie F.C. Valour - Shouldice #03/SE (👟 cleats) - Away at
-  Blizzard Albion 14 Boys
+  CWFC B2014 White
 LOCATION:Shouldice Athletic Park #03/SE Field\, 1515 Home Rd NW Calgary\
  , AB T3B 0V8
 DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U13 Tier 4 · Game #2188\nSchedule: https://jsclark89.gith
+ e: Turf\nBoys U13 Tier 4 · Game #2227\nSchedule: https://jsclark89.gith
  ub.io/cmsa-schedule/#/team/117129593
 URL:https://jsclark89.github.io/cmsa-schedule/#/team/117129593
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
 DESCRIPTION:U13 Airdrie F.C. Valour - Shouldice #03/SE (👟 cleats) - Awa
- y at Blizzard Albion 14 Boys
+ y at CWFC B2014 White
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -25,23 +25,23 @@ TZNAME:MDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-11709873@cmsa-schedule
-DTSTAMP:20261119T072650Z
-DTSTART;TZID=America/Edmonton:20261114T151500
-DTEND;TZID=America/Edmonton:20261114T161500
-SUMMARY:U13 CWFC B2014 White - Shouldice #02/SW (👟 cleats) - Away at LS
- CA B PSG 2014
-LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
+UID:game-11709900@cmsa-schedule
+DTSTAMP:20261208T182705Z
+DTSTART;TZID=America/Edmonton:20261205T210000
+DTEND;TZID=America/Edmonton:20261205T220000
+SUMMARY:U13 CWFC B2014 White - Shouldice #03/SE (👟 cleats) - Home vs Ai
+ rdrie F.C. Valour 14
+LOCATION:Shouldice Athletic Park #03/SE Field\, 1515 Home Rd NW Calgary\
  , AB T3B 0V8
 DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U13 Tier 4 · Game #2200\nSchedule: https://jsclark89.gith
+ e: Turf\nBoys U13 Tier 4 · Game #2227\nSchedule: https://jsclark89.gith
  ub.io/cmsa-schedule/#/team/117129606
 URL:https://jsclark89.github.io/cmsa-schedule/#/team/117129606
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:U13 CWFC B2014 White - Shouldice #02/SW (👟 cleats) - Away a
- t LSCA B PSG 2014
+DESCRIPTION:U13 CWFC B2014 White - Shouldice #03/SE (👟 cleats) - Home v
+ s Airdrie F.C. Valour 14
 END:VALARM
 END:VEVENT
 END:VCALENDAR
