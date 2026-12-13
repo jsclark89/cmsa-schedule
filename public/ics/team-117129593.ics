@@ -26,7 +26,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-11709900@cmsa-schedule
-DTSTAMP:20261213T042741Z
+DTSTAMP:20261213T213636Z
 DTSTART;TZID=America/Edmonton:20261205T210000
 DTEND;TZID=America/Edmonton:20261205T220000
 SUMMARY:U13 Airdrie F.C. Valour - Shouldice #03/SE (👟 cleats) - Away at
@@ -42,6 +42,26 @@ ACTION:DISPLAY
 TRIGGER:-PT60M
 DESCRIPTION:U13 Airdrie F.C. Valour - Shouldice #03/SE (👟 cleats) - Awa
  y at CWFC B2014 White
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11709904@cmsa-schedule
+DTSTAMP:20261213T213636Z
+DTSTART;TZID=America/Edmonton:20261212T164500
+DTEND;TZID=America/Edmonton:20261212T174500
+SUMMARY:U13 Airdrie F.C. Valour - Macron Field A (👟 cleats) - Home vs C
+ NEU 2014 Gunners
+LOCATION:Foothills Macron Centre Field A\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U13 Tier 4 · Game #2231\nSchedule: https://jsclark89.gith
+ ub.io/cmsa-schedule/#/team/117129593
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117129593
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U13 Airdrie F.C. Valour - Macron Field A (👟 cleats) - Home 
+ vs CNEU 2014 Gunners
 END:VALARM
 END:VEVENT
 END:VCALENDAR

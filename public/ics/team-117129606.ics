@@ -26,7 +26,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-11709900@cmsa-schedule
-DTSTAMP:20261213T042741Z
+DTSTAMP:20261213T213636Z
 DTSTART;TZID=America/Edmonton:20261205T210000
 DTEND;TZID=America/Edmonton:20261205T220000
 SUMMARY:U13 CWFC B2014 White - Shouldice #03/SE (👟 cleats) - Home vs Ai
@@ -42,6 +42,25 @@ ACTION:DISPLAY
 TRIGGER:-PT60M
 DESCRIPTION:U13 CWFC B2014 White - Shouldice #03/SE (👟 cleats) - Home v
  s Airdrie F.C. Valour 14
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11709905@cmsa-schedule
+DTSTAMP:20261213T213636Z
+DTSTART;TZID=America/Edmonton:20261212T163000
+DTEND;TZID=America/Edmonton:20261212T173000
+SUMMARY:U13 CWFC B2014 White - Shane Homes Field 1 - Away at Blizzard Al
+ bion 14 Boys
+LOCATION:Shane Homes West Soccer Dome Field 1 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U13 Tier 4 · Game #2232\nSchedule: https://jsclark89.gi
+ thub.io/cmsa-schedule/#/team/117129606
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117129606
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U13 CWFC B2014 White - Shane Homes Field 1 - Away at Blizzar
+ d Albion 14 Boys
 END:VALARM
 END:VEVENT
 END:VCALENDAR
