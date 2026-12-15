@@ -26,7 +26,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-11709622@cmsa-schedule
-DTSTAMP:20261214T140605Z
+DTSTAMP:20261215T135737Z
 DTSTART;TZID=America/Edmonton:20261115T080000
 DTEND;TZID=America/Edmonton:20261115T090000
 SUMMARY:U13 MUSC Inter - Shouldice #04/NE (👟 cleats) - Home vs Villains
@@ -46,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11709632@cmsa-schedule
-DTSTAMP:20261214T140605Z
+DTSTAMP:20261215T135737Z
 DTSTART;TZID=America/Edmonton:20261122T080000
 DTEND;TZID=America/Edmonton:20261122T090000
 SUMMARY:U13 MUSC Inter - Dome SE (👟 cleats) - Home vs CalGlen Rovers 14
@@ -61,6 +61,25 @@ ACTION:DISPLAY
 TRIGGER:-PT60M
 DESCRIPTION:U13 MUSC Inter - Dome SE (👟 cleats) - Home vs CalGlen Rover
  s 14
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11709651@cmsa-schedule
+DTSTAMP:20261215T135737Z
+DTSTART;TZID=America/Edmonton:20261213T143000
+DTEND;TZID=America/Edmonton:20261213T153000
+SUMMARY:U13 MUSC Inter - Shane Homes Field 2 - Away at RWFC Royal West A
+ rsenal 15
+LOCATION:Shane Homes West Soccer Dome Field 2 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U13 Tier 3 · Game #2090\nSchedule: https://jsclark89.gi
+ thub.io/cmsa-schedule/#/team/117129583
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117129583
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U13 MUSC Inter - Shane Homes Field 2 - Away at RWFC Royal We
+ st Arsenal 15
 END:VALARM
 END:VEVENT
 END:VCALENDAR
