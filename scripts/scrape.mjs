@@ -332,7 +332,9 @@ async function main() {
     for (const t of d.teams) teams[t.id] = { id: t.id, name: t.name, tag: t.tag, divisionId: d.id }
     for (const g of d.games) {
       for (const [id, name] of [[g.homeId, g.homeName], [g.awayId, g.awayName]]) {
-        if (id && !teams[id]) teams[id] = { id, name, tag: null, divisionId: d.id, guest: true }
+        // Games reused from the last run no longer carry team names, so a guest
+        // team from a division that failed to load keeps its previous entry.
+        if (id && !teams[id]) teams[id] = (!name && previous?.teams?.[id]) || { id, name: name || `Team ${id}`, tag: null, divisionId: d.id, guest: true }
       }
       const { homeName, awayName, ...slim } = g
       games.push(slim)
