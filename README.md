@@ -1,7 +1,7 @@
 # Calgary Soccer Game Finder
 
 An unofficial, phone-friendly schedule site for Calgary Minor Soccer Association
-(youth) and Calgary United Soccer Association (adult) leagues. It scrapes the league's Demosphere schedule pages into one JSON file and
+(youth) and Calgary United Soccer Association (adult) leagues. It scrapes the leagues' public schedule pages into one JSON file and
 serves a fast, mobile-first viewer on top of it.
 
 What a parent gets that the league site does not:
@@ -37,8 +37,11 @@ folds it into that team's calendar as a weekly recurring event.
 
 ## Sources
 
-- CMSA: `calgaryminorsoccer.com/schedule/<age>` embeds Demosphere pages, one
-  static HTML page per division per month (`scripts/scrape.mjs`).
+- CMSA: `calgaryminorsoccer.com/schedule/<age>` holds OTTO SPORT schedule
+  widgets served from `app.ottosport.ai`, which list each division's teams and
+  its games a page at a time (`scripts/cmsa.mjs`). The league moved there from
+  Demosphere in December 2026; the scraper matches everything back to the ids
+  it already had, so calendar links and favourites kept working.
 - CUSA: `cusa.ab.ca` is a RAMP site; the nav lists every category, division and
   team, and games come from its own JSON endpoint (`scripts/cusa.mjs`). CUSA
   arena names are rewritten to the CMSA field wording through `arenaAliases` in
@@ -46,8 +49,9 @@ folds it into that team's calendar as a weekly recurring event.
 
 ## Data notes
 
-- Source pages: `calgaryminorsoccer.com/schedule/<age>` embeds a Demosphere
-  element whose URL lists the division ids for that age group. Each division
-  has one static HTML page per month.
+- Standings are worked out from the scores on the schedule (3 points for a
+  win, 1 for a tie); the league's widget does not publish a table.
+- A division that cannot be read keeps its last good data and is marked stale.
+  The run only fails when no CMSA schedule can be read at all.
 - Nothing here is official. The scraper only reads public pages, keeps the
   league's game numbers, and never writes anything back.
