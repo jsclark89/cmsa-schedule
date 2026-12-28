@@ -25,283 +25,303 @@ TZNAME:MDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-11708767@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20261024T080000
-DTEND;TZID=America/Edmonton:20261024T090000
-SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field A (👟 cleats) 
- - Away at New Frontier SC 2015 Boys (Sakaguchi)
-LOCATION:Foothills Macron Centre Field A\, 111 Exploration Ave S.E Calga
- ry\, AB T3S 0B6
-DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U12 City Wide Tier 4 · Game #1534\nSchedule: https://jscl
- ark89.github.io/cmsa-schedule/#/team/117140962
-URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT60M
-DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field A (👟 clea
- ts) - Away at New Frontier SC 2015 Boys (Sakaguchi)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:game-11708782@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20261101T080000
-DTEND;TZID=America/Edmonton:20261101T090000
+UID:game-g6a7b936c58908ceaba7b110c-1634@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T103000
+DTEND;TZID=America/Edmonton:20261024T113000
 SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 cleats) 
- - Home vs RANGERS ROYALS 15
+ - Away at Rockies Leverkusen 15
 LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
  ry\, AB T3S 0B6
 DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U12 City Wide Tier 4 · Game #1541\nSchedule: https://jscl
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1634\nSchedule: https://jscl
  ark89.github.io/cmsa-schedule/#/team/117140962
 URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
 DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 clea
- ts) - Home vs RANGERS ROYALS 15
+ ts) - Away at Rockies Leverkusen 15
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:game-11708804@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20261115T100000
-DTEND;TZID=America/Edmonton:20261115T110000
-SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field D (👟 cleats) 
- - Away at Spartans Stratos 15
-LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+UID:game-g6a7b936c58908ceaba7b110c-1639@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261031T093000
+DTEND;TZID=America/Edmonton:20261031T103000
+SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 cleats) 
+ - Home vs Cochrane Wolves U12B A
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
  ry\, AB T3S 0B6
 DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U12 City Wide Tier 4 · Game #1552\nSchedule: https://jscl
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1639\nSchedule: https://jscl
  ark89.github.io/cmsa-schedule/#/team/117140962
 URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field D (👟 clea
- ts) - Away at Spartans Stratos 15
+DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 clea
+ ts) - Home vs Cochrane Wolves U12B A
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:game-11708809@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20261129T131500
-DTEND;TZID=America/Edmonton:20261129T141500
+UID:game-g6a7b936c58908ceaba7b110c-1645@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T153000
+DTEND;TZID=America/Edmonton:20261107T163000
+SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 cleats) 
+ - Away at WHU West Hills Mavericks 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1645\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/117140962
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 clea
+ ts) - Away at WHU West Hills Mavericks 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1651@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261114T090000
+DTEND;TZID=America/Edmonton:20261114T100000
+SUMMARY:U12 CCFC Calgary City FC Palmeiras - Dome NE (👟 cleats) - Home 
+ vs SWU Sarsfield 15B
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1651\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/117140962
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Dome NE (👟 cleats) - H
+ ome vs SWU Sarsfield 15B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1658@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T103000
+DTEND;TZID=America/Edmonton:20261128T113000
+SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 cleats) 
+ - Away at S4 Athletic 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1658\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/117140962
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 clea
+ ts) - Away at S4 Athletic 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1662@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T133000
+DTEND;TZID=America/Edmonton:20261205T143000
+SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 cleats) 
+ - Home vs Foothills Wolves 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1662\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/117140962
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 clea
+ ts) - Home vs Foothills Wolves 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1668@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261212T153000
+DTEND;TZID=America/Edmonton:20261212T163000
 SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field B (👟 cleats) 
- - Home vs SWU Banfield 15B
+ - Home vs MUSC Fury 15
 LOCATION:Foothills Macron Centre Field B\, 111 Exploration Ave S.E Calga
  ry\, AB T3S 0B6
 DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U12 City Wide Tier 4 · Game #1556\nSchedule: https://jscl
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1668\nSchedule: https://jscl
  ark89.github.io/cmsa-schedule/#/team/117140962
 URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
 DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field B (👟 clea
- ts) - Home vs SWU Banfield 15B
+ ts) - Home vs MUSC Fury 15
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:game-11708820@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20261206T100000
-DTEND;TZID=America/Edmonton:20261206T110000
-SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 cleats) 
- - Away at SSA Spurs 15
-LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
- ry\, AB T3S 0B6
+UID:game-g6a7b936c58908ceaba7b110c-1679@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T101500
+DTEND;TZID=America/Edmonton:20261219T111500
+SUMMARY:U12 CCFC Calgary City FC Palmeiras - Shouldice #04/NE (👟 cleats
+ ) - Away at RANGERS UNITED 15
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
 DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U12 City Wide Tier 4 · Game #1562\nSchedule: https://jscl
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1679\nSchedule: https://jscl
  ark89.github.io/cmsa-schedule/#/team/117140962
 URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 clea
- ts) - Away at SSA Spurs 15
+DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Shouldice #04/NE (👟 cl
+ eats) - Away at RANGERS UNITED 15
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:game-11708847@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20261220T110000
-DTEND;TZID=America/Edmonton:20261220T120000
+UID:game-g6a7b93663a71a74b43f9e243-1@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261230T190000
+DTEND;TZID=America/Edmonton:20261230T200000
+SUMMARY:U12 CCFC Calgary City FC Palmeiras - Shouldice Turf (👟 cleats) 
+ - Home vs Friendly U12
+LOCATION:Shouldice Athletic Park Turf\, 1515 Home Rd NW Calgary\, AB T3B
+  0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 4 · Game #1\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/117140962
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Shouldice Turf (👟 clea
+ ts) - Home vs Friendly U12
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1682@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T093000
+DTEND;TZID=America/Edmonton:20270102T103000
 SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field D (👟 cleats) 
- - Home vs NCFC 15 Fury
+ - Home vs CUFC Excelsiors 15
 LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
  ry\, AB T3S 0B6
 DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U12 City Wide Tier 4 · Game #1572\nSchedule: https://jscl
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1682\nSchedule: https://jscl
  ark89.github.io/cmsa-schedule/#/team/117140962
 URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
 DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field D (👟 clea
- ts) - Home vs NCFC 15 Fury
+ ts) - Home vs CUFC Excelsiors 15
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:game-11708875@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20270102T173000
-DTEND;TZID=America/Edmonton:20270102T183000
+UID:game-g6a7b936c58908ceaba7b110c-1691@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270117T170000
+DTEND;TZID=America/Edmonton:20270117T180000
+SUMMARY:U12 CCFC Calgary City FC Palmeiras - Shouldice #04/NE (👟 cleats
+ ) - Away at Blizzard Albion 15 Boys
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1691\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/117140962
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Shouldice #04/NE (👟 cl
+ eats) - Away at Blizzard Albion 15 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1696@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270131T104500
+DTEND;TZID=America/Edmonton:20270131T114500
+SUMMARY:U12 CCFC Calgary City FC Palmeiras - Shouldice #01/NW (👟 cleats
+ ) - Away at CalGlen Renegades 15
+LOCATION:Shouldice Athletic Park #01/NW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1696\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/117140962
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Shouldice #01/NW (👟 cl
+ eats) - Away at CalGlen Renegades 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1699@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270207T090000
+DTEND;TZID=America/Edmonton:20270207T100000
 SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 cleats) 
- - Away at Blizzard Athletic 15 Boys
+ - Home vs Rockies Leverkusen 15
 LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
  ry\, AB T3S 0B6
 DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U12 City Wide Tier 4 · Game #1582\nSchedule: https://jscl
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1699\nSchedule: https://jscl
  ark89.github.io/cmsa-schedule/#/team/117140962
 URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
 DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 clea
- ts) - Away at Blizzard Athletic 15 Boys
+ ts) - Home vs Rockies Leverkusen 15
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:game-11708897@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20270109T121500
-DTEND;TZID=America/Edmonton:20270109T131500
-SUMMARY:U12 CCFC Calgary City FC Palmeiras - Shouldice #02/SW (👟 cleats
- ) - Home vs Rockies Albion 15
-LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
+UID:game-g6a7b936c58908ceaba7b110c-1708@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270221T160000
+DTEND;TZID=America/Edmonton:20270221T170000
+SUMMARY:U12 CCFC Calgary City FC Palmeiras - Shouldice #04/NE (👟 cleats
+ ) - Away at Cochrane Wolves U12B A
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
  , AB T3B 0V8
 DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U12 City Wide Tier 4 · Game #1589\nSchedule: https://jscl
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1708\nSchedule: https://jscl
  ark89.github.io/cmsa-schedule/#/team/117140962
 URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Shouldice #02/SW (👟 cl
- eats) - Home vs Rockies Albion 15
+DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Shouldice #04/NE (👟 cl
+ eats) - Away at Cochrane Wolves U12B A
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:game-11708914@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20270116T123000
-DTEND;TZID=America/Edmonton:20270116T133000
+UID:game-g6a7b936c58908ceaba7b110c-1712@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270228T140000
+DTEND;TZID=America/Edmonton:20270228T150000
 SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field D (👟 cleats) 
- - Away at MUSC Titans 15
+ - Home vs WHU West Hills Mavericks 15
 LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
  ry\, AB T3S 0B6
 DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U12 City Wide Tier 4 · Game #1594\nSchedule: https://jscl
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1712\nSchedule: https://jscl
  ark89.github.io/cmsa-schedule/#/team/117140962
 URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
 DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field D (👟 clea
- ts) - Away at MUSC Titans 15
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:game-11708944@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20270123T183000
-DTEND;TZID=America/Edmonton:20270123T193000
-SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 cleats) 
- - Away at WHU West Hills Blaze 15
-LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
- ry\, AB T3S 0B6
-DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U12 City Wide Tier 4 · Game #1601\nSchedule: https://jscl
- ark89.github.io/cmsa-schedule/#/team/117140962
-URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT60M
-DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 clea
- ts) - Away at WHU West Hills Blaze 15
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:game-11708960@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20270130T190000
-DTEND;TZID=America/Edmonton:20270130T200000
-SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field A (👟 cleats) 
- - Home vs CWFC B2015 White
-LOCATION:Foothills Macron Centre Field A\, 111 Exploration Ave S.E Calga
- ry\, AB T3S 0B6
-DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U12 City Wide Tier 4 · Game #1605\nSchedule: https://jscl
- ark89.github.io/cmsa-schedule/#/team/117140962
-URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT60M
-DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field A (👟 clea
- ts) - Home vs CWFC B2015 White
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:game-11708987@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20270206T143000
-DTEND;TZID=America/Edmonton:20270206T153000
-SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 cleats) 
- - Home vs Blizzard Athletic 15 Boys
-LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
- ry\, AB T3S 0B6
-DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U12 City Wide Tier 4 · Game #1612\nSchedule: https://jscl
- ark89.github.io/cmsa-schedule/#/team/117140962
-URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT60M
-DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 clea
- ts) - Home vs Blizzard Athletic 15 Boys
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:game-11709013@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20270220T133000
-DTEND;TZID=America/Edmonton:20270220T143000
-SUMMARY:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 cleats) 
- - Away at SWU Huracanes 15B
-LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
- ry\, AB T3S 0B6
-DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U12 City Wide Tier 4 · Game #1618\nSchedule: https://jscl
- ark89.github.io/cmsa-schedule/#/team/117140962
-URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT60M
-DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Macron Field C (👟 clea
- ts) - Away at SWU Huracanes 15B
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:game-11709061@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20270227T153000
-DTEND;TZID=America/Edmonton:20270227T163000
-SUMMARY:U12 CCFC Calgary City FC Palmeiras - Shouldice #03/SE (👟 cleats
- ) - Home vs Villains Falcons 15
-LOCATION:Shouldice Athletic Park #03/SE Field\, 1515 Home Rd NW Calgary\
- , AB T3B 0V8
-DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
- e: Turf\nBoys U12 City Wide Tier 4 · Game #1630\nSchedule: https://jscl
- ark89.github.io/cmsa-schedule/#/team/117140962
-URL:https://jsclark89.github.io/cmsa-schedule/#/team/117140962
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT60M
-DESCRIPTION:U12 CCFC Calgary City FC Palmeiras - Shouldice #03/SE (👟 cl
- eats) - Home vs Villains Falcons 15
+ ts) - Home vs WHU West Hills Mavericks 15
 END:VALARM
 END:VEVENT
 END:VCALENDAR

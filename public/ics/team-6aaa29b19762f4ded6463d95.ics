@@ -1,0 +1,331 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Spartans Aphrodite 18/17 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-3991@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261025T150000
+DTEND;TZID=America/Edmonton:20261025T160000
+SUMMARY:U10 Spartans Aphrodite - Annex Bravo (👟 indoor) - Home vs Villa
+ ins Strikers 17
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #3991\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded6463
+ d95
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded64
+ 63d95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Aphrodite - Annex Bravo (👟 indoor) - Home vs V
+ illains Strikers 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-3997@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261101T160000
+DTEND;TZID=America/Edmonton:20261101T170000
+SUMMARY:U10 Spartans Aphrodite - Genesis Indoor AT (👟 indoor) - Home vs
+  Blizzard United 17 Girls
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #3997\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded6463
+ d95
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded64
+ 63d95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Aphrodite - Genesis Indoor AT (👟 indoor) - Hom
+ e vs Blizzard United 17 Girls
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4002@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261108T090000
+DTEND;TZID=America/Edmonton:20261108T100000
+SUMMARY:U10 Spartans Aphrodite - Villains Field A (👟 cleats) - Away at 
+ MUSC Mavericks 17
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #4002\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded6463d95
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded64
+ 63d95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Aphrodite - Villains Field A (👟 cleats) - Away
+  at MUSC Mavericks 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4006@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261115T080000
+DTEND;TZID=America/Edmonton:20261115T090000
+SUMMARY:U10 Spartans Aphrodite - Annex Charlie (👟 indoor) - Home vs EMF
+ C Spirit 17
+LOCATION:MaxWell Soccer Centre Annex - Charlie Field\, 7000 48 Street So
+ utheast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4006\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded6463
+ d95
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded64
+ 63d95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Aphrodite - Annex Charlie (👟 indoor) - Home vs
+  EMFC Spirit 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4012@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261129T100000
+DTEND;TZID=America/Edmonton:20261129T110000
+SUMMARY:U10 Spartans Aphrodite - Main East (👟 indoor) - Away at CNEU 20
+ 17 Sting
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4012\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded6463
+ d95
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded64
+ 63d95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Aphrodite - Main East (👟 indoor) - Away at CNE
+ U 2017 Sting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4017@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261206T090000
+DTEND;TZID=America/Edmonton:20261206T100000
+SUMMARY:U10 Spartans Aphrodite - Main East (👟 indoor) - Home vs Foothil
+ ls Tides 2017
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4017\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded6463
+ d95
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded64
+ 63d95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Aphrodite - Main East (👟 indoor) - Home vs Foo
+ thills Tides 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4023@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261220T110000
+DTEND;TZID=America/Edmonton:20261220T120000
+SUMMARY:U10 Spartans Aphrodite - Dome NW (👟 cleats) - Away at OUSC Unit
+ ed G16
+LOCATION:MaxWell Soccer Centre MSC Dome NW 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #4023\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded6463d95
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded64
+ 63d95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Aphrodite - Dome NW (👟 cleats) - Away at OUSC 
+ United G16
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4026@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270103T080000
+DTEND;TZID=America/Edmonton:20270103T090000
+SUMMARY:U10 Spartans Aphrodite - Annex Charlie (👟 indoor) - Away at CUF
+ C Queens 2017/18
+LOCATION:MaxWell Soccer Centre Annex - Charlie Field\, 7000 48 Street So
+ utheast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4026\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded6463
+ d95
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded64
+ 63d95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Aphrodite - Annex Charlie (👟 indoor) - Away at
+  CUFC Queens 2017/18
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4032@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270110T140000
+DTEND;TZID=America/Edmonton:20270110T150000
+SUMMARY:U10 Spartans Aphrodite - Genesis Indoor AT (👟 indoor) - Home vs
+  Foothills Courage 2017
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4032\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded6463
+ d95
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded64
+ 63d95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Aphrodite - Genesis Indoor AT (👟 indoor) - Hom
+ e vs Foothills Courage 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4038@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270117T120000
+DTEND;TZID=America/Edmonton:20270117T130000
+SUMMARY:U10 Spartans Aphrodite - Annex Alpha (👟 indoor) - Away at Villa
+ ins Strikers 17
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4038\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded6463
+ d95
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded64
+ 63d95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Aphrodite - Annex Alpha (👟 indoor) - Away at V
+ illains Strikers 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4045@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270124T100000
+DTEND;TZID=America/Edmonton:20270124T110000
+SUMMARY:U10 Spartans Aphrodite - Shane Homes Field 4 - Away at Blizzard 
+ United 17 Girls
+LOCATION:Shane Homes West Soccer Dome Field 4 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ LARISEY · Game #4045\nSchedule: https://
+ jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded6463d95
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded64
+ 63d95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Aphrodite - Shane Homes Field 4 - Away at Blizz
+ ard United 17 Girls
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4050@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270207T120000
+DTEND;TZID=America/Edmonton:20270207T130000
+SUMMARY:U10 Spartans Aphrodite - Annex Charlie (👟 indoor) - Home vs MUS
+ C Mavericks 17
+LOCATION:MaxWell Soccer Centre Annex - Charlie Field\, 7000 48 Street So
+ utheast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4050\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded6463
+ d95
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded64
+ 63d95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Aphrodite - Annex Charlie (👟 indoor) - Home vs
+  MUSC Mavericks 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4052@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270221T150000
+DTEND;TZID=America/Edmonton:20270221T160000
+SUMMARY:U10 Spartans Aphrodite - Genesis Indoor AT (👟 indoor) - Away at
+  EMFC Spirit 17
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4052\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded6463
+ d95
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded64
+ 63d95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Aphrodite - Genesis Indoor AT (👟 indoor) - Awa
+ y at EMFC Spirit 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4057@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270228T160000
+DTEND;TZID=America/Edmonton:20270228T170000
+SUMMARY:U10 Spartans Aphrodite - Genesis Indoor AT (👟 indoor) - Home vs
+  CNEU 2017 Sting
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4057\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded6463
+ d95
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29b19762f4ded64
+ 63d95
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Aphrodite - Genesis Indoor AT (👟 indoor) - Hom
+ e vs CNEU 2017 Sting
+END:VALARM
+END:VEVENT
+END:VCALENDAR

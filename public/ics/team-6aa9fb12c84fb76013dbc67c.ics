@@ -1,0 +1,331 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EMFC Spirit 17 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-3995@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261025T110000
+DTEND;TZID=America/Edmonton:20261025T120000
+SUMMARY:U10 EMFC Spirit - Villains Field A (👟 cleats) - Away at OUSC Un
+ ited G16
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #3995\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013dbc67c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013d
+ bc67c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Spirit - Villains Field A (👟 cleats) - Away at OUS
+ C United G16
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-3996@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261101T150000
+DTEND;TZID=America/Edmonton:20261101T160000
+SUMMARY:U10 EMFC Spirit - Genesis Indoor AT (👟 indoor) - Away at CNEU 2
+ 017 Sting
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #3996\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013dbc
+ 67c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013d
+ bc67c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Spirit - Genesis Indoor AT (👟 indoor) - Away at CN
+ EU 2017 Sting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4003@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261108T100000
+DTEND;TZID=America/Edmonton:20261108T110000
+SUMMARY:U10 EMFC Spirit - Villains Field A (👟 cleats) - Home vs Foothil
+ ls Tides 2017
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #4003\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013dbc67c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013d
+ bc67c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Spirit - Villains Field A (👟 cleats) - Home vs Foo
+ thills Tides 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4006@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261115T080000
+DTEND;TZID=America/Edmonton:20261115T090000
+SUMMARY:U10 EMFC Spirit - Annex Charlie (👟 indoor) - Away at Spartans A
+ phrodite 18/17
+LOCATION:MaxWell Soccer Centre Annex - Charlie Field\, 7000 48 Street So
+ utheast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4006\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013dbc
+ 67c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013d
+ bc67c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Spirit - Annex Charlie (👟 indoor) - Away at Sparta
+ ns Aphrodite 18/17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4016@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261206T080000
+DTEND;TZID=America/Edmonton:20261206T090000
+SUMMARY:U10 EMFC Spirit - Main East (👟 indoor) - Away at Foothills Cour
+ age 2017
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4016\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013dbc
+ 67c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013d
+ bc67c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Spirit - Main East (👟 indoor) - Away at Foothills 
+ Courage 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4022@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261220T160000
+DTEND;TZID=America/Edmonton:20261220T170000
+SUMMARY:U10 EMFC Spirit - Genesis Indoor AT (👟 indoor) - Home vs Villai
+ ns Strikers 17
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4022\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013dbc
+ 67c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013d
+ bc67c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Spirit - Genesis Indoor AT (👟 indoor) - Home vs Vi
+ llains Strikers 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4030@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270103T131500
+DTEND;TZID=America/Edmonton:20270103T141500
+SUMMARY:U10 EMFC Spirit - Shane Homes Field 2 - Away at Blizzard United 
+ 17 Girls
+LOCATION:Shane Homes West Soccer Dome Field 2 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ LARISEY · Game #4030\nSchedule: https://
+ jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013dbc67c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013d
+ bc67c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Spirit - Shane Homes Field 2 - Away at Blizzard Uni
+ ted 17 Girls
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4033@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270110T080000
+DTEND;TZID=America/Edmonton:20270110T090000
+SUMMARY:U10 EMFC Spirit - Annex Charlie (👟 indoor) - Home vs MUSC Maver
+ icks 17
+LOCATION:MaxWell Soccer Centre Annex - Charlie Field\, 7000 48 Street So
+ utheast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4033\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013dbc
+ 67c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013d
+ bc67c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Spirit - Annex Charlie (👟 indoor) - Home vs MUSC M
+ avericks 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4036@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270117T130000
+DTEND;TZID=America/Edmonton:20270117T140000
+SUMMARY:U10 EMFC Spirit - Genesis Indoor AT (👟 indoor) - Home vs OUSC U
+ nited G16
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4036\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013dbc
+ 67c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013d
+ bc67c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Spirit - Genesis Indoor AT (👟 indoor) - Home vs OU
+ SC United G16
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4043@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270124T140000
+DTEND;TZID=America/Edmonton:20270124T150000
+SUMMARY:U10 EMFC Spirit - Main West (👟 indoor) - Home vs CNEU 2017 Stin
+ g
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4043\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013dbc
+ 67c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013d
+ bc67c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Spirit - Main West (👟 indoor) - Home vs CNEU 2017 
+ Sting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4049@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270207T110000
+DTEND;TZID=America/Edmonton:20270207T120000
+SUMMARY:U10 EMFC Spirit - Annex Charlie (👟 indoor) - Away at Foothills 
+ Tides 2017
+LOCATION:MaxWell Soccer Centre Annex - Charlie Field\, 7000 48 Street So
+ utheast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4049\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013dbc
+ 67c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013d
+ bc67c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Spirit - Annex Charlie (👟 indoor) - Away at Foothi
+ lls Tides 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4052@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270221T150000
+DTEND;TZID=America/Edmonton:20270221T160000
+SUMMARY:U10 EMFC Spirit - Genesis Indoor AT (👟 indoor) - Home vs Sparta
+ ns Aphrodite 18/17
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4052\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013dbc
+ 67c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013d
+ bc67c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Spirit - Genesis Indoor AT (👟 indoor) - Home vs Sp
+ artans Aphrodite 18/17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4013@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270227T140000
+DTEND;TZID=America/Edmonton:20270227T150000
+SUMMARY:U10 EMFC Spirit - Genesis Indoor AT (👟 indoor) - Home vs CUFC Q
+ ueens 2017/18
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4013\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013dbc
+ 67c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013d
+ bc67c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Spirit - Genesis Indoor AT (👟 indoor) - Home vs CU
+ FC Queens 2017/18
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4056@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270228T150000
+DTEND;TZID=America/Edmonton:20270228T160000
+SUMMARY:U10 EMFC Spirit - Genesis Indoor AT (👟 indoor) - Away at CUFC Q
+ ueens 2017/18
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4056\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013dbc
+ 67c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb12c84fb76013d
+ bc67c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Spirit - Genesis Indoor AT (👟 indoor) - Away at CU
+ FC Queens 2017/18
+END:VALARM
+END:VEVENT
+END:VCALENDAR

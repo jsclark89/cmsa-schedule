@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Blizzard Albion 15 Boys (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1636@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T080000
+DTEND;TZID=America/Edmonton:20261024T090000
+SUMMARY:U12 Blizzard Albion 15 Boys - Dome NE (👟 cleats) - Away at RANG
+ ERS UNITED 15
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1636\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d9da01
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d
+ 9da01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Blizzard Albion 15 Boys - Dome NE (👟 cleats) - Away at 
+ RANGERS UNITED 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1640@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261031T103000
+DTEND;TZID=America/Edmonton:20261031T113000
+SUMMARY:U12 Blizzard Albion 15 Boys - Macron Field C (👟 cleats) - Home 
+ vs CUFC Excelsiors 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1640\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d9da01
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d
+ 9da01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Blizzard Albion 15 Boys - Macron Field C (👟 cleats) - H
+ ome vs CUFC Excelsiors 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1646@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T163000
+DTEND;TZID=America/Edmonton:20261107T173000
+SUMMARY:U12 Blizzard Albion 15 Boys - Macron Field C (👟 cleats) - Away 
+ at Foothills Wolves 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1646\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d9da01
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d
+ 9da01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Blizzard Albion 15 Boys - Macron Field C (👟 cleats) - A
+ way at Foothills Wolves 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1655@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261114T180000
+DTEND;TZID=America/Edmonton:20261114T190000
+SUMMARY:U12 Blizzard Albion 15 Boys - Shouldice #03/SE (👟 cleats) - Awa
+ y at CalGlen Renegades 15
+LOCATION:Shouldice Athletic Park #03/SE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1655\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d9da01
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d
+ 9da01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Blizzard Albion 15 Boys - Shouldice #03/SE (👟 cleats) -
+  Away at CalGlen Renegades 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1659@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T101500
+DTEND;TZID=America/Edmonton:20261128T111500
+SUMMARY:U12 Blizzard Albion 15 Boys - Shouldice #04/NE (👟 cleats) - Awa
+ y at Rockies Leverkusen 15
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1659\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d9da01
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d
+ 9da01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Blizzard Albion 15 Boys - Shouldice #04/NE (👟 cleats) -
+  Away at Rockies Leverkusen 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1667@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T160000
+DTEND;TZID=America/Edmonton:20261205T170000
+SUMMARY:U12 Blizzard Albion 15 Boys - Dome NW (👟 cleats) - Home vs Coch
+ rane Wolves U12B A
+LOCATION:MaxWell Soccer Centre MSC Dome NW 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1667\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d9da01
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d
+ 9da01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Blizzard Albion 15 Boys - Dome NW (👟 cleats) - Home vs 
+ Cochrane Wolves U12B A
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1673@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261212T113000
+DTEND;TZID=America/Edmonton:20261212T123000
+SUMMARY:U12 Blizzard Albion 15 Boys - Macron Field C (👟 cleats) - Away 
+ at WHU West Hills Mavericks 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1673\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d9da01
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d
+ 9da01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Blizzard Albion 15 Boys - Macron Field C (👟 cleats) - A
+ way at WHU West Hills Mavericks 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1677@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T081500
+DTEND;TZID=America/Edmonton:20261219T091500
+SUMMARY:U12 Blizzard Albion 15 Boys - Shouldice #04/NE (👟 cleats) - Hom
+ e vs SWU Sarsfield 15B
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1677\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d9da01
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d
+ 9da01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Blizzard Albion 15 Boys - Shouldice #04/NE (👟 cleats) -
+  Home vs SWU Sarsfield 15B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1680@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T163000
+DTEND;TZID=America/Edmonton:20270102T173000
+SUMMARY:U12 Blizzard Albion 15 Boys - Macron Field C (👟 cleats) - Home 
+ vs S4 Athletic 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1680\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d9da01
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d
+ 9da01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Blizzard Albion 15 Boys - Macron Field C (👟 cleats) - H
+ ome vs S4 Athletic 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1691@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270117T170000
+DTEND;TZID=America/Edmonton:20270117T180000
+SUMMARY:U12 Blizzard Albion 15 Boys - Shouldice #04/NE (👟 cleats) - Hom
+ e vs CCFC Calgary City FC Palmeiras 2015
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1691\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d9da01
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d
+ 9da01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Blizzard Albion 15 Boys - Shouldice #04/NE (👟 cleats) -
+  Home vs CCFC Calgary City FC Palmeiras 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1697@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270131T134500
+DTEND;TZID=America/Edmonton:20270131T144500
+SUMMARY:U12 Blizzard Albion 15 Boys - Shouldice #01/NW (👟 cleats) - Awa
+ y at MUSC Fury 15
+LOCATION:Shouldice Athletic Park #01/NW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1697\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d9da01
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d
+ 9da01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Blizzard Albion 15 Boys - Shouldice #01/NW (👟 cleats) -
+  Away at MUSC Fury 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1702@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270207T140000
+DTEND;TZID=America/Edmonton:20270207T150000
+SUMMARY:U12 Blizzard Albion 15 Boys - Dome NE (👟 cleats) - Home vs RANG
+ ERS UNITED 15
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1702\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d9da01
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d
+ 9da01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Blizzard Albion 15 Boys - Dome NE (👟 cleats) - Home vs 
+ RANGERS UNITED 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1706@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270221T140000
+DTEND;TZID=America/Edmonton:20270221T150000
+SUMMARY:U12 Blizzard Albion 15 Boys - Macron Field D (👟 cleats) - Away 
+ at CUFC Excelsiors 15
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1706\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d9da01
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d
+ 9da01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Blizzard Albion 15 Boys - Macron Field D (👟 cleats) - A
+ way at CUFC Excelsiors 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1713@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270228T130000
+DTEND;TZID=America/Edmonton:20270228T140000
+SUMMARY:U12 Blizzard Albion 15 Boys - Shouldice #02/SW (👟 cleats) - Hom
+ e vs Foothills Wolves 2015
+LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1713\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d9da01
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ab9266e1d7b0f7d
+ 9da01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Blizzard Albion 15 Boys - Shouldice #02/SW (👟 cleats) -
+  Home vs Foothills Wolves 2015
+END:VALARM
+END:VEVENT
+END:VCALENDAR

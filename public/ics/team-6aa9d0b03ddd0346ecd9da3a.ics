@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Foothills York 2017 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-4@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261018T110000
+DTEND;TZID=America/Edmonton:20261018T120000
+SUMMARY:U10 Foothills York - Villains Field A (👟 cleats) - Away at S4 A
+ thletic 17
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev BRYM · Game #4\nSchedule: https://jsclark89.githu
+ b.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd9da3a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd
+ 9da3a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills York - Villains Field A (👟 cleats) - Away at 
+ S4 Athletic 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-5@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261025T120000
+DTEND;TZID=America/Edmonton:20261025T130000
+SUMMARY:U10 Foothills York - Annex Bravo (👟 indoor) - Home vs SWU Napol
+ i 17 B
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #5\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd9da3a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd
+ 9da3a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills York - Annex Bravo (👟 indoor) - Home vs SWU N
+ apoli 17 B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-16@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261115T110000
+DTEND;TZID=America/Edmonton:20261115T120000
+SUMMARY:U10 Foothills York - Main West (👟 indoor) - Away at MUSC Thunde
+ r 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #16\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd9da3a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd
+ 9da3a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills York - Main West (👟 indoor) - Away at MUSC Th
+ under 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-17@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261122T080000
+DTEND;TZID=America/Edmonton:20261122T090000
+SUMMARY:U10 Foothills York - Annex Bravo (👟 indoor) - Home vs Villains 
+ Cobras 17
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #17\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd9da3a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd
+ 9da3a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills York - Annex Bravo (👟 indoor) - Home vs Villa
+ ins Cobras 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-21@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261129T140000
+DTEND;TZID=America/Edmonton:20261129T150000
+SUMMARY:U10 Foothills York - Annex Alpha (👟 indoor) - Away at RWFC Roya
+ l West FC Shakhtar 17
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #21\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd9da3a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd
+ 9da3a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills York - Annex Alpha (👟 indoor) - Away at RWFC 
+ Royal West FC Shakhtar 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-27@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261206T100000
+DTEND;TZID=America/Edmonton:20261206T110000
+SUMMARY:U10 Foothills York - Main West (👟 indoor) - Away at Foothills C
+ avalry 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #27\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd9da3a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd
+ 9da3a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills York - Main West (👟 indoor) - Away at Foothil
+ ls Cavalry 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-31@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261213T140000
+DTEND;TZID=America/Edmonton:20261213T150000
+SUMMARY:U10 Foothills York - Annex Alpha (👟 indoor) - Home vs Foothills
+  Pacific 2017
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #31\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd9da3a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd
+ 9da3a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills York - Annex Alpha (👟 indoor) - Home vs Footh
+ ills Pacific 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-36@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261220T160000
+DTEND;TZID=America/Edmonton:20261220T170000
+SUMMARY:U10 Foothills York - Dome NW (👟 cleats) - Away at Spartans Heli
+ os 17
+LOCATION:MaxWell Soccer Centre MSC Dome NW 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev BRYM · Game #36\nSchedule: https://jsclark89.gith
+ ub.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd9da3a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd
+ 9da3a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills York - Dome NW (👟 cleats) - Away at Spartans 
+ Helios 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-37@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270103T140000
+DTEND;TZID=America/Edmonton:20270103T150000
+SUMMARY:U10 Foothills York - Main East (👟 indoor) - Home vs S4 Athletic
+  17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #37\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd9da3a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd
+ 9da3a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills York - Main East (👟 indoor) - Home vs S4 Athl
+ etic 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-43@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270110T150000
+DTEND;TZID=America/Edmonton:20270110T160000
+SUMMARY:U10 Foothills York - Main East (👟 indoor) - Away at SWU Napoli 
+ 17 B
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #43\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd9da3a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd
+ 9da3a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills York - Main East (👟 indoor) - Away at SWU Nap
+ oli 17 B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-52@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270124T130000
+DTEND;TZID=America/Edmonton:20270124T140000
+SUMMARY:U10 Foothills York - Annex Delta (👟 indoor) - Home vs MUSC Thun
+ der 17
+LOCATION:MaxWell Soccer Centre Annex - Delta Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #52\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd9da3a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd
+ 9da3a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills York - Annex Delta (👟 indoor) - Home vs MUSC 
+ Thunder 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-55@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270131T170000
+DTEND;TZID=America/Edmonton:20270131T180000
+SUMMARY:U10 Foothills York - Main West (👟 indoor) - Away at Villains Co
+ bras 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #55\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd9da3a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd
+ 9da3a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills York - Main West (👟 indoor) - Away at Villain
+ s Cobras 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-57@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270221T120000
+DTEND;TZID=America/Edmonton:20270221T130000
+SUMMARY:U10 Foothills York - Main West (👟 indoor) - Home vs RWFC Royal 
+ West FC Shakhtar 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #57\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd9da3a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd
+ 9da3a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills York - Main West (👟 indoor) - Home vs RWFC Ro
+ yal West FC Shakhtar 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-60@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270228T080000
+DTEND;TZID=America/Edmonton:20270228T090000
+SUMMARY:U10 Foothills York - Annex Bravo (👟 indoor) - Home vs Spartans 
+ Helios 17
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #60\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd9da3a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9d0b03ddd0346ecd
+ 9da3a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills York - Annex Bravo (👟 indoor) - Home vs Spart
+ ans Helios 17
+END:VALARM
+END:VEVENT
+END:VCALENDAR

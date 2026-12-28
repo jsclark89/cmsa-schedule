@@ -1,0 +1,333 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CNEU 2017 Sting (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-3994@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261025T100000
+DTEND;TZID=America/Edmonton:20261025T110000
+SUMMARY:U10 CNEU 2017 Sting - Villains Field A (👟 cleats) - Away at MUS
+ C Mavericks 17
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #3994\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc04188a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc0
+ 4188a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CNEU 2017 Sting - Villains Field A (👟 cleats) - Away at
+  MUSC Mavericks 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-3996@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261101T150000
+DTEND;TZID=America/Edmonton:20261101T160000
+SUMMARY:U10 CNEU 2017 Sting - Genesis Indoor AT (👟 indoor) - Home vs EM
+ FC Spirit 17
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #3996\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc041
+ 88a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc0
+ 4188a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CNEU 2017 Sting - Genesis Indoor AT (👟 indoor) - Home v
+ s EMFC Spirit 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4001@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T090000
+DTEND;TZID=America/Edmonton:20261107T100000
+SUMMARY:U10 CNEU 2017 Sting - 10Fold Blue (👟 cleats) - Away at OUSC Uni
+ ted G16
+LOCATION:10Fold Regional Fieldhouse Blue\, 125 Field House Drive Aldersy
+ de\, Alberta T0L 0A0
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #4001\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc04188a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc0
+ 4188a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CNEU 2017 Sting - 10Fold Blue (👟 cleats) - Away at OUSC
+  United G16
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4009@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261115T140000
+DTEND;TZID=America/Edmonton:20261115T150000
+SUMMARY:U10 CNEU 2017 Sting - Main West (👟 indoor) - Away at Foothills 
+ Tides 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4009\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc041
+ 88a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc0
+ 4188a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CNEU 2017 Sting - Main West (👟 indoor) - Away at Foothi
+ lls Tides 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4012@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261129T100000
+DTEND;TZID=America/Edmonton:20261129T110000
+SUMMARY:U10 CNEU 2017 Sting - Main East (👟 indoor) - Home vs Spartans A
+ phrodite 18/17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4012\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc041
+ 88a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc0
+ 4188a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CNEU 2017 Sting - Main East (👟 indoor) - Home vs Sparta
+ ns Aphrodite 18/17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4018@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261206T100000
+DTEND;TZID=America/Edmonton:20261206T110000
+SUMMARY:U10 CNEU 2017 Sting - Main East (👟 indoor) - Away at CUFC Queen
+ s 2017/18
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4018\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc041
+ 88a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc0
+ 4188a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CNEU 2017 Sting - Main East (👟 indoor) - Away at CUFC Q
+ ueens 2017/18
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4021@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261220T150000
+DTEND;TZID=America/Edmonton:20261220T160000
+SUMMARY:U10 CNEU 2017 Sting - Genesis Indoor AT (👟 indoor) - Home vs Fo
+ othills Courage 2017
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4021\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc041
+ 88a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc0
+ 4188a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CNEU 2017 Sting - Genesis Indoor AT (👟 indoor) - Home v
+ s Foothills Courage 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4027@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270103T090000
+DTEND;TZID=America/Edmonton:20270103T100000
+SUMMARY:U10 CNEU 2017 Sting - Annex Charlie (👟 indoor) - Away at Villai
+ ns Strikers 17
+LOCATION:MaxWell Soccer Centre Annex - Charlie Field\, 7000 48 Street So
+ utheast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4027\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc041
+ 88a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc0
+ 4188a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CNEU 2017 Sting - Annex Charlie (👟 indoor) - Away at Vi
+ llains Strikers 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4031@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270110T130000
+DTEND;TZID=America/Edmonton:20270110T140000
+SUMMARY:U10 CNEU 2017 Sting - Genesis Indoor AT (👟 indoor) - Home vs Bl
+ izzard United 17 Girls
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4031\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc041
+ 88a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc0
+ 4188a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CNEU 2017 Sting - Genesis Indoor AT (👟 indoor) - Home v
+ s Blizzard United 17 Girls
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4037@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270117T140000
+DTEND;TZID=America/Edmonton:20270117T150000
+SUMMARY:U10 CNEU 2017 Sting - Genesis Indoor AT (👟 indoor) - Home vs MU
+ SC Mavericks 17
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4037\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc041
+ 88a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc0
+ 4188a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CNEU 2017 Sting - Genesis Indoor AT (👟 indoor) - Home v
+ s MUSC Mavericks 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4043@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270124T140000
+DTEND;TZID=America/Edmonton:20270124T150000
+SUMMARY:U10 CNEU 2017 Sting - Main West (👟 indoor) - Away at EMFC Spiri
+ t 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4043\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc041
+ 88a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc0
+ 4188a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CNEU 2017 Sting - Main West (👟 indoor) - Away at EMFC S
+ pirit 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4046@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270207T080000
+DTEND;TZID=America/Edmonton:20270207T090000
+SUMMARY:U10 CNEU 2017 Sting - Annex Charlie (👟 indoor) - Home vs OUSC U
+ nited G16
+LOCATION:MaxWell Soccer Centre Annex - Charlie Field\, 7000 48 Street So
+ utheast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4046\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc041
+ 88a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc0
+ 4188a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CNEU 2017 Sting - Annex Charlie (👟 indoor) - Home vs OU
+ SC United G16
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4053@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270221T160000
+DTEND;TZID=America/Edmonton:20270221T170000
+SUMMARY:U10 CNEU 2017 Sting - Genesis Indoor AT (👟 indoor) - Home vs Fo
+ othills Tides 2017
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4053\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc041
+ 88a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc0
+ 4188a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CNEU 2017 Sting - Genesis Indoor AT (👟 indoor) - Home v
+ s Foothills Tides 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4057@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270228T160000
+DTEND;TZID=America/Edmonton:20270228T170000
+SUMMARY:U10 CNEU 2017 Sting - Genesis Indoor AT (👟 indoor) - Away at Sp
+ artans Aphrodite 18/17
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4057\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc041
+ 88a
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6a9dd310d5010fb7cc0
+ 4188a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CNEU 2017 Sting - Genesis Indoor AT (👟 indoor) - Away a
+ t Spartans Aphrodite 18/17
+END:VALARM
+END:VEVENT
+END:VCALENDAR

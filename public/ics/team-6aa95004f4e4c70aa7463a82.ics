@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rockies Stuttgart15 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1716@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261018T120000
+DTEND;TZID=America/Edmonton:20261018T130000
+SUMMARY:U12 Rockies Stuttgart15 - Macron Field D (👟 cleats) - Home vs C
+ NEU 2015 Twisters
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1716\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa7463a82
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa74
+ 63a82
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Stuttgart15 - Macron Field D (👟 cleats) - Home 
+ vs CNEU 2015 Twisters
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1725@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261025T140000
+DTEND;TZID=America/Edmonton:20261025T150000
+SUMMARY:U12 Rockies Stuttgart15 - Macron Field D (👟 cleats) - Home vs F
+ oothills Palace 2015
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1725\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa7463a82
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa74
+ 63a82
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Stuttgart15 - Macron Field D (👟 cleats) - Home 
+ vs Foothills Palace 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1729@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261108T123000
+DTEND;TZID=America/Edmonton:20261108T133000
+SUMMARY:U12 Rockies Stuttgart15 - Shouldice #04/NE (👟 cleats) - Away at
+  Blizzard Sporting 15 Boys
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1729\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa7463a82
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa74
+ 63a82
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Stuttgart15 - Shouldice #04/NE (👟 cleats) - Awa
+ y at Blizzard Sporting 15 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1734@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261115T140000
+DTEND;TZID=America/Edmonton:20261115T150000
+SUMMARY:U12 Rockies Stuttgart15 - Dome NE (👟 cleats) - Home vs Foothill
+ s Burnley 2015
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1734\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa7463a82
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa74
+ 63a82
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Stuttgart15 - Dome NE (👟 cleats) - Home vs Foot
+ hills Burnley 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1739@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261122T140000
+DTEND;TZID=America/Edmonton:20261122T150000
+SUMMARY:U12 Rockies Stuttgart15 - Dome SE (👟 cleats) - Away at New Fron
+ tier SC 2015 Boys (Shimeles)
+LOCATION:MaxWell Soccer Centre MSC Dome SE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1739\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa7463a82
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa74
+ 63a82
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Stuttgart15 - Dome SE (👟 cleats) - Away at New 
+ Frontier SC 2015 Boys (Shimeles)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1745@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261129T140000
+DTEND;TZID=America/Edmonton:20261129T150000
+SUMMARY:U12 Rockies Stuttgart15 - Shouldice #03/SE (👟 cleats) - Home vs
+  Villains Jets 15
+LOCATION:Shouldice Athletic Park #03/SE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1745\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa7463a82
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa74
+ 63a82
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Stuttgart15 - Shouldice #03/SE (👟 cleats) - Hom
+ e vs Villains Jets 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1749@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261206T080000
+DTEND;TZID=America/Edmonton:20261206T090000
+SUMMARY:U12 Rockies Stuttgart15 - Shouldice #02/SW (👟 cleats) - Away at
+  Rockies Wolfsburg15
+LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1749\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa7463a82
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa74
+ 63a82
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Stuttgart15 - Shouldice #02/SW (👟 cleats) - Awa
+ y at Rockies Wolfsburg15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1758@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T153000
+DTEND;TZID=America/Edmonton:20270102T163000
+SUMMARY:U12 Rockies Stuttgart15 - Macron Field D (👟 cleats) - Home vs R
+ ANGERS SPORTIF 15
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1758\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa7463a82
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa74
+ 63a82
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Stuttgart15 - Macron Field D (👟 cleats) - Home 
+ vs RANGERS SPORTIF 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1763@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270109T103000
+DTEND;TZID=America/Edmonton:20270109T113000
+SUMMARY:U12 Rockies Stuttgart15 - Macron Field C (👟 cleats) - Away at C
+ hinooks FC White 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1763\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa7463a82
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa74
+ 63a82
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Stuttgart15 - Macron Field C (👟 cleats) - Away 
+ at Chinooks FC White 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1766@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270116T123000
+DTEND;TZID=America/Edmonton:20270116T133000
+SUMMARY:U12 Rockies Stuttgart15 - Macron Field C (👟 cleats) - Away at F
+ oothills Palace 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1766\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa7463a82
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa74
+ 63a82
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Stuttgart15 - Macron Field C (👟 cleats) - Away 
+ at Foothills Palace 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1774@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270123T113000
+DTEND;TZID=America/Edmonton:20270123T123000
+SUMMARY:U12 Rockies Stuttgart15 - Macron Field C (👟 cleats) - Home vs B
+ lizzard Sporting 15 Boys
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1774\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa7463a82
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa74
+ 63a82
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Stuttgart15 - Macron Field C (👟 cleats) - Home 
+ vs Blizzard Sporting 15 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1780@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270130T144500
+DTEND;TZID=America/Edmonton:20270130T154500
+SUMMARY:U12 Rockies Stuttgart15 - Shouldice #04/NE (👟 cleats) - Home vs
+  Rockies Werder Bremen 15
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1780\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa7463a82
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa74
+ 63a82
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Stuttgart15 - Shouldice #04/NE (👟 cleats) - Hom
+ e vs Rockies Werder Bremen 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1781@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270206T183000
+DTEND;TZID=America/Edmonton:20270206T193000
+SUMMARY:U12 Rockies Stuttgart15 - Macron Field C (👟 cleats) - Away at F
+ oothills Burnley 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1781\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa7463a82
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa74
+ 63a82
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Stuttgart15 - Macron Field C (👟 cleats) - Away 
+ at Foothills Burnley 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1790@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270220T110000
+DTEND;TZID=America/Edmonton:20270220T120000
+SUMMARY:U12 Rockies Stuttgart15 - Dome NE (👟 cleats) - Away at CNEU 201
+ 5 Twisters
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1790\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa7463a82
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95004f4e4c70aa74
+ 63a82
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Stuttgart15 - Dome NE (👟 cleats) - Away at CNEU
+  2015 Twisters
+END:VALARM
+END:VEVENT
+END:VCALENDAR

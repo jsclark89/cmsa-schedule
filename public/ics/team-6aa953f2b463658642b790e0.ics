@@ -1,0 +1,320 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Villains Raptors 17 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-351@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261017T120000
+DTEND;TZID=America/Edmonton:20261017T130000
+SUMMARY:U10 Villains Raptors - Main West (👟 indoor) - Home vs SWU Juven
+ tus 17B
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #351\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b790e0
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b
+ 790e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Villains Raptors - Main West (👟 indoor) - Home vs SWU J
+ uventus 17B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-361@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T090000
+DTEND;TZID=America/Edmonton:20261024T100000
+SUMMARY:U10 Villains Raptors - Main West (👟 indoor) - Away at Foothills
+  PSG 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #361\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b790e0
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b
+ 790e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Villains Raptors - Main West (👟 indoor) - Away at Footh
+ ills PSG 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-367@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T140000
+DTEND;TZID=America/Edmonton:20261107T150000
+SUMMARY:U10 Villains Raptors - Annex Alpha (👟 indoor) - Home vs New Fro
+ ntier SC 2017 Boys (Good)
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #367\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b790e0
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b
+ 790e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Villains Raptors - Annex Alpha (👟 indoor) - Home vs New
+  Frontier SC 2017 Boys (Good)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-376@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261114T140000
+DTEND;TZID=America/Edmonton:20261114T150000
+SUMMARY:U10 Villains Raptors - Annex Alpha (👟 indoor) - Home vs Foothil
+ ls Lazio
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #376\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b790e0
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b
+ 790e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Villains Raptors - Annex Alpha (👟 indoor) - Home vs Foo
+ thills Lazio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-390@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261121T163000
+DTEND;TZID=America/Edmonton:20261121T173000
+SUMMARY:U10 Villains Raptors - Shane Homes Field 1 - Away at RANGERS FC1
+ 7 YELLOW
+LOCATION:Shane Homes West Soccer Dome Field 1 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ KERR · Game #390\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b790e0
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b
+ 790e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Villains Raptors - Shane Homes Field 1 - Away at RANGERS
+  FC17 YELLOW
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-398@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T100000
+DTEND;TZID=America/Edmonton:20261128T110000
+SUMMARY:U10 Villains Raptors - Villains Field A (👟 cleats) - Away at Ro
+ ckies AFC 17
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #398\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b790e0
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b
+ 790e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Villains Raptors - Villains Field A (👟 cleats) - Away a
+ t Rockies AFC 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-403@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T090000
+DTEND;TZID=America/Edmonton:20261205T100000
+SUMMARY:U10 Villains Raptors - Main West (👟 indoor) - Home vs CUFC Aven
+ gers 2017/18
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #403\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b790e0
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b
+ 790e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Villains Raptors - Main West (👟 indoor) - Home vs CUFC 
+ Avengers 2017/18
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-421@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T090000
+DTEND;TZID=America/Edmonton:20270102T100000
+SUMMARY:U10 Villains Raptors - Villains Field A (👟 cleats) - Home vs CW
+ FC B2017 Black
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #421\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b790e0
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b
+ 790e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Villains Raptors - Villains Field A (👟 cleats) - Home v
+ s CWFC B2017 Black
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-424@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270109T100000
+DTEND;TZID=America/Edmonton:20270109T110000
+SUMMARY:U10 Villains Raptors - Main East (👟 indoor) - Away at EMFC Gala
+ xy 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #424\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b790e0
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b
+ 790e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Villains Raptors - Main East (👟 indoor) - Away at EMFC 
+ Galaxy 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-433@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270123T110000
+DTEND;TZID=America/Edmonton:20270123T120000
+SUMMARY:U10 Villains Raptors - Main East (👟 indoor) - Home vs MUSC Wolv
+ es 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #433\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b790e0
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b
+ 790e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Villains Raptors - Main East (👟 indoor) - Home vs MUSC 
+ Wolves 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-440@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270130T090000
+DTEND;TZID=America/Edmonton:20270130T100000
+SUMMARY:U10 Villains Raptors - Main West (👟 indoor) - Away at Foothills
+  Benfica 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #440\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b790e0
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b
+ 790e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Villains Raptors - Main West (👟 indoor) - Away at Footh
+ ills Benfica 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-448@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270206T120000
+DTEND;TZID=America/Edmonton:20270206T130000
+SUMMARY:U10 Villains Raptors - Main West (👟 indoor) - Home vs CNEU 2017
+  Strikers
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #448\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b790e0
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b
+ 790e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Villains Raptors - Main West (👟 indoor) - Home vs CNEU 
+ 2017 Strikers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-461@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270220T140000
+DTEND;TZID=America/Edmonton:20270220T150000
+SUMMARY:U10 Villains Raptors - Main East (👟 indoor) - Away at CalGlen C
+ avalry 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #461\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b790e0
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b
+ 790e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Villains Raptors - Main East (👟 indoor) - Away at CalGl
+ en Cavalry 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-463@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270227T100000
+DTEND;TZID=America/Edmonton:20270227T110000
+SUMMARY:U10 Villains Raptors - Main West (👟 indoor) - Away at Chinooks 
+ FC Premiers 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #463\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b790e0
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa953f2b463658642b
+ 790e0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Villains Raptors - Main West (👟 indoor) - Away at Chino
+ oks FC Premiers 2017
+END:VALARM
+END:VEVENT
+END:VCALENDAR

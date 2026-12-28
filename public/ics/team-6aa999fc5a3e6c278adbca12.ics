@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SWU Juventus 17B (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-351@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261017T120000
+DTEND;TZID=America/Edmonton:20261017T130000
+SUMMARY:U10 SWU Juventus - Main West (👟 indoor) - Away at Villains Rapt
+ ors 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #351\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278adbca12
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278ad
+ bca12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 SWU Juventus - Main West (👟 indoor) - Away at Villains 
+ Raptors 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-364@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T120000
+DTEND;TZID=America/Edmonton:20261024T130000
+SUMMARY:U10 SWU Juventus - Main West (👟 indoor) - Home vs Blizzard Alli
+ ance 17 Boys
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #364\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278adbca12
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278ad
+ bca12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 SWU Juventus - Main West (👟 indoor) - Home vs Blizzard 
+ Alliance 17 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-374@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T110000
+DTEND;TZID=America/Edmonton:20261107T120000
+SUMMARY:U10 SWU Juventus - Villains Field A (👟 cleats) - Away at Chinoo
+ ks FC Premiers 2017
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #374\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278adbca12
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278ad
+ bca12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 SWU Juventus - Villains Field A (👟 cleats) - Away at Ch
+ inooks FC Premiers 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-378@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261114T150000
+DTEND;TZID=America/Edmonton:20261114T160000
+SUMMARY:U10 SWU Juventus - Main East (👟 indoor) - Away at Foothills PSG
+  2017
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #378\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278adbca12
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278ad
+ bca12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 SWU Juventus - Main East (👟 indoor) - Away at Foothills
+  PSG 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-384@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261121T090000
+DTEND;TZID=America/Edmonton:20261121T100000
+SUMMARY:U10 SWU Juventus - Main East (👟 indoor) - Home vs New Frontier 
+ SC 2017 Boys (Good)
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #384\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278adbca12
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278ad
+ bca12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 SWU Juventus - Main East (👟 indoor) - Home vs New Front
+ ier SC 2017 Boys (Good)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-394@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T100000
+DTEND;TZID=America/Edmonton:20261128T110000
+SUMMARY:U10 SWU Juventus - Main East (👟 indoor) - Away at Foothills Laz
+ io
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #394\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278adbca12
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278ad
+ bca12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 SWU Juventus - Main East (👟 indoor) - Away at Foothills
+  Lazio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-400@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T140000
+DTEND;TZID=America/Edmonton:20261205T150000
+SUMMARY:U10 SWU Juventus - Annex Alpha (👟 indoor) - Home vs RANGERS FC1
+ 7 YELLOW
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #400\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278adbca12
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278ad
+ bca12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 SWU Juventus - Annex Alpha (👟 indoor) - Home vs RANGERS
+  FC17 YELLOW
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-411@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T100000
+DTEND;TZID=America/Edmonton:20261219T110000
+SUMMARY:U10 SWU Juventus - Villains Field A (👟 cleats) - Away at Rockie
+ s AFC 17
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #411\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278adbca12
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278ad
+ bca12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 SWU Juventus - Villains Field A (👟 cleats) - Away at Ro
+ ckies AFC 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-417@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T160000
+DTEND;TZID=America/Edmonton:20270102T170000
+SUMMARY:U10 SWU Juventus - Annex Alpha (👟 indoor) - Home vs Villains FC
+  17
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #417\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278adbca12
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278ad
+ bca12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 SWU Juventus - Annex Alpha (👟 indoor) - Home vs Villain
+ s FC 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-435@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270123T090000
+DTEND;TZID=America/Edmonton:20270123T100000
+SUMMARY:U10 SWU Juventus - Main West (👟 indoor) - Home vs CWFC B2017 Bl
+ ack
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #435\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278adbca12
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278ad
+ bca12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 SWU Juventus - Main West (👟 indoor) - Home vs CWFC B201
+ 7 Black
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-446@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270130T150000
+DTEND;TZID=America/Edmonton:20270130T160000
+SUMMARY:U10 SWU Juventus - Main West (👟 indoor) - Away at EMFC Galaxy 1
+ 7
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #446\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278adbca12
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278ad
+ bca12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 SWU Juventus - Main West (👟 indoor) - Away at EMFC Gala
+ xy 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-449@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270206T130000
+DTEND;TZID=America/Edmonton:20270206T140000
+SUMMARY:U10 SWU Juventus - Main West (👟 indoor) - Home vs MUSC Wolves 1
+ 7
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #449\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278adbca12
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278ad
+ bca12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 SWU Juventus - Main West (👟 indoor) - Home vs MUSC Wolv
+ es 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-459@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270220T120000
+DTEND;TZID=America/Edmonton:20270220T130000
+SUMMARY:U10 SWU Juventus - Main East (👟 indoor) - Away at Foothills Ben
+ fica 2017
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #459\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278adbca12
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278ad
+ bca12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 SWU Juventus - Main East (👟 indoor) - Away at Foothills
+  Benfica 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-468@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270227T110000
+DTEND;TZID=America/Edmonton:20270227T120000
+SUMMARY:U10 SWU Juventus - Villains Field A (👟 cleats) - Home vs CNEU 2
+ 017 Strikers
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #468\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278adbca12
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999fc5a3e6c278ad
+ bca12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 SWU Juventus - Villains Field A (👟 cleats) - Home vs CN
+ EU 2017 Strikers
+END:VALARM
+END:VEVENT
+END:VCALENDAR

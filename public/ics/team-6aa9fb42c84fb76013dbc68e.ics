@@ -1,0 +1,319 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EMFC Galaxy 17 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-352@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261017T130000
+DTEND;TZID=America/Edmonton:20261017T140000
+SUMMARY:U10 EMFC Galaxy - Main West (👟 indoor) - Away at Villains FC 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #352\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013dbc68e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013d
+ bc68e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Galaxy - Main West (👟 indoor) - Away at Villains F
+ C 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-362@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T100000
+DTEND;TZID=America/Edmonton:20261024T110000
+SUMMARY:U10 EMFC Galaxy - Main West (👟 indoor) - Away at Foothills Lazi
+ o
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #362\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013dbc68e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013d
+ bc68e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Galaxy - Main West (👟 indoor) - Away at Foothills 
+ Lazio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-370@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T170000
+DTEND;TZID=America/Edmonton:20261107T180000
+SUMMARY:U10 EMFC Galaxy - Annex Alpha (👟 indoor) - Home vs CWFC B2017 B
+ lack
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #370\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013dbc68e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013d
+ bc68e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Galaxy - Annex Alpha (👟 indoor) - Home vs CWFC B20
+ 17 Black
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-379@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261114T080000
+DTEND;TZID=America/Edmonton:20261114T090000
+SUMMARY:U10 EMFC Galaxy - Main West (👟 indoor) - Home vs Chinooks FC Pr
+ emiers 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #379\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013dbc68e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013d
+ bc68e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Galaxy - Main West (👟 indoor) - Home vs Chinooks F
+ C Premiers 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-383@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261121T080000
+DTEND;TZID=America/Edmonton:20261121T090000
+SUMMARY:U10 EMFC Galaxy - Main East (👟 indoor) - Away at MUSC Wolves 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #383\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013dbc68e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013d
+ bc68e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Galaxy - Main East (👟 indoor) - Away at MUSC Wolve
+ s 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-393@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T090000
+DTEND;TZID=America/Edmonton:20261128T100000
+SUMMARY:U10 EMFC Galaxy - Main East (👟 indoor) - Home vs Foothills Benf
+ ica 2017
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #393\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013dbc68e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013d
+ bc68e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Galaxy - Main East (👟 indoor) - Home vs Foothills 
+ Benfica 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-406@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T120000
+DTEND;TZID=America/Edmonton:20261205T130000
+SUMMARY:U10 EMFC Galaxy - Main West (👟 indoor) - Away at CNEU 2017 Stri
+ kers
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #406\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013dbc68e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013d
+ bc68e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Galaxy - Main West (👟 indoor) - Away at CNEU 2017 
+ Strikers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-410@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T090000
+DTEND;TZID=America/Edmonton:20261219T100000
+SUMMARY:U10 EMFC Galaxy - Villains Field A (👟 cleats) - Away at CalGlen
+  Cavalry 17
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #410\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013dbc68e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013d
+ bc68e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Galaxy - Villains Field A (👟 cleats) - Away at Cal
+ Glen Cavalry 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-416@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T150000
+DTEND;TZID=America/Edmonton:20270102T160000
+SUMMARY:U10 EMFC Galaxy - Annex Alpha (👟 indoor) - Home vs CUFC Avenger
+ s 2017/18
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #416\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013dbc68e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013d
+ bc68e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Galaxy - Annex Alpha (👟 indoor) - Home vs CUFC Ave
+ ngers 2017/18
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-424@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270109T100000
+DTEND;TZID=America/Edmonton:20270109T110000
+SUMMARY:U10 EMFC Galaxy - Main East (👟 indoor) - Home vs Villains Rapto
+ rs 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #424\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013dbc68e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013d
+ bc68e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Galaxy - Main East (👟 indoor) - Home vs Villains R
+ aptors 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-431@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270123T090000
+DTEND;TZID=America/Edmonton:20270123T100000
+SUMMARY:U10 EMFC Galaxy - Main East (👟 indoor) - Away at Blizzard Allia
+ nce 17 Boys
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #431\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013dbc68e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013d
+ bc68e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Galaxy - Main East (👟 indoor) - Away at Blizzard A
+ lliance 17 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-446@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270130T150000
+DTEND;TZID=America/Edmonton:20270130T160000
+SUMMARY:U10 EMFC Galaxy - Main West (👟 indoor) - Home vs SWU Juventus 1
+ 7B
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #446\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013dbc68e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013d
+ bc68e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Galaxy - Main West (👟 indoor) - Home vs SWU Juvent
+ us 17B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-451@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270206T150000
+DTEND;TZID=America/Edmonton:20270206T160000
+SUMMARY:U10 EMFC Galaxy - Main West (👟 indoor) - Away at Foothills PSG 
+ 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #451\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013dbc68e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013d
+ bc68e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Galaxy - Main West (👟 indoor) - Away at Foothills 
+ PSG 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-457@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270220T100000
+DTEND;TZID=America/Edmonton:20270220T110000
+SUMMARY:U10 EMFC Galaxy - Main East (👟 indoor) - Home vs New Frontier S
+ C 2017 Boys (Good)
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #457\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013dbc68e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb42c84fb76013d
+ bc68e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Galaxy - Main East (👟 indoor) - Home vs New Fronti
+ er SC 2017 Boys (Good)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Villains Jets 15 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1722@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261025T110000
+DTEND;TZID=America/Edmonton:20261025T120000
+SUMMARY:U12 Villains Jets - Macron Field D (👟 cleats) - Away at Chinook
+ s FC White 2015
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1722\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b790bd
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b
+ 790bd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Villains Jets - Macron Field D (👟 cleats) - Away at Chi
+ nooks FC White 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1726@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261108T140000
+DTEND;TZID=America/Edmonton:20261108T150000
+SUMMARY:U12 Villains Jets - Macron Field C (👟 cleats) - Away at Foothil
+ ls Palace 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1726\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b790bd
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b
+ 790bd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Villains Jets - Macron Field C (👟 cleats) - Away at Foo
+ thills Palace 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1735@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261115T150000
+DTEND;TZID=America/Edmonton:20261115T160000
+SUMMARY:U12 Villains Jets - Dome NE (👟 cleats) - Home vs Rockies Wolfsb
+ urg15
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1735\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b790bd
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b
+ 790bd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Villains Jets - Dome NE (👟 cleats) - Home vs Rockies Wo
+ lfsburg15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1737@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261122T140000
+DTEND;TZID=America/Edmonton:20261122T150000
+SUMMARY:U12 Villains Jets - Macron Field C (👟 cleats) - Home vs RANGERS
+  SPORTIF 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1737\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b790bd
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b
+ 790bd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Villains Jets - Macron Field C (👟 cleats) - Home vs RAN
+ GERS SPORTIF 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1745@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261129T140000
+DTEND;TZID=America/Edmonton:20261129T150000
+SUMMARY:U12 Villains Jets - Shouldice #03/SE (👟 cleats) - Away at Rocki
+ es Stuttgart15
+LOCATION:Shouldice Athletic Park #03/SE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1745\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b790bd
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b
+ 790bd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Villains Jets - Shouldice #03/SE (👟 cleats) - Away at R
+ ockies Stuttgart15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1746@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261206T110000
+DTEND;TZID=America/Edmonton:20261206T120000
+SUMMARY:U12 Villains Jets - Macron Field D (👟 cleats) - Home vs New Fro
+ ntier SC 2015 Boys (Shimeles)
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1746\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b790bd
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b
+ 790bd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Villains Jets - Macron Field D (👟 cleats) - Home vs New
+  Frontier SC 2015 Boys (Shimeles)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1751@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261213T140000
+DTEND;TZID=America/Edmonton:20261213T150000
+SUMMARY:U12 Villains Jets - Dome SE (👟 cleats) - Home vs CNEU 2015 Twis
+ ters
+LOCATION:MaxWell Soccer Centre MSC Dome SE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1751\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b790bd
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b
+ 790bd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Villains Jets - Dome SE (👟 cleats) - Home vs CNEU 2015 
+ Twisters
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1757@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T143000
+DTEND;TZID=America/Edmonton:20270102T153000
+SUMMARY:U12 Villains Jets - Macron Field D (👟 cleats) - Away at Rockies
+  Werder Bremen 15
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1757\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b790bd
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b
+ 790bd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Villains Jets - Macron Field D (👟 cleats) - Away at Roc
+ kies Werder Bremen 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1761@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270109T083000
+DTEND;TZID=America/Edmonton:20270109T093000
+SUMMARY:U12 Villains Jets - Macron Field C (👟 cleats) - Away at Foothil
+ ls Burnley 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1761\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b790bd
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b
+ 790bd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Villains Jets - Macron Field C (👟 cleats) - Away at Foo
+ thills Burnley 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1768@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270116T143000
+DTEND;TZID=America/Edmonton:20270116T153000
+SUMMARY:U12 Villains Jets - Macron Field C (👟 cleats) - Home vs Chinook
+ s FC White 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1768\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b790bd
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b
+ 790bd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Villains Jets - Macron Field C (👟 cleats) - Home vs Chi
+ nooks FC White 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1772@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270123T093000
+DTEND;TZID=America/Edmonton:20270123T103000
+SUMMARY:U12 Villains Jets - Macron Field C (👟 cleats) - Home vs Foothil
+ ls Palace 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1772\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b790bd
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b
+ 790bd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Villains Jets - Macron Field C (👟 cleats) - Home vs Foo
+ thills Palace 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1777@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270130T173000
+DTEND;TZID=America/Edmonton:20270130T183000
+SUMMARY:U12 Villains Jets - Macron Field C (👟 cleats) - Away at Rockies
+  Wolfsburg15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1777\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b790bd
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b
+ 790bd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Villains Jets - Macron Field C (👟 cleats) - Away at Roc
+ kies Wolfsburg15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1784@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270206T141500
+DTEND;TZID=America/Edmonton:20270206T151500
+SUMMARY:U12 Villains Jets - Shouldice #01/NW (👟 cleats) - Away at Blizz
+ ard Sporting 15 Boys
+LOCATION:Shouldice Athletic Park #01/NW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1784\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b790bd
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b
+ 790bd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Villains Jets - Shouldice #01/NW (👟 cleats) - Away at B
+ lizzard Sporting 15 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1787@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270220T080000
+DTEND;TZID=America/Edmonton:20270220T090000
+SUMMARY:U12 Villains Jets - Dome NE (👟 cleats) - Home vs Rockies Werder
+  Bremen 15
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1787\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b790bd
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aac75a1197778cbf2b
+ 790bd
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Villains Jets - Dome NE (👟 cleats) - Home vs Rockies We
+ rder Bremen 15
+END:VALARM
+END:VEVENT
+END:VCALENDAR

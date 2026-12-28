@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chinooks FC White 2015 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1720@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261018T150000
+DTEND;TZID=America/Edmonton:20261018T160000
+SUMMARY:U12 Chinooks FC White - Dome NE (👟 cleats) - Away at Rockies We
+ rder Bremen 15
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1720\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278adbc9c7
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278ad
+ bc9c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Chinooks FC White - Dome NE (👟 cleats) - Away at Rockie
+ s Werder Bremen 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1722@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261025T110000
+DTEND;TZID=America/Edmonton:20261025T120000
+SUMMARY:U12 Chinooks FC White - Macron Field D (👟 cleats) - Home vs Vil
+ lains Jets 15
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1722\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278adbc9c7
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278ad
+ bc9c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Chinooks FC White - Macron Field D (👟 cleats) - Home vs
+  Villains Jets 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1728@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261108T113000
+DTEND;TZID=America/Edmonton:20261108T123000
+SUMMARY:U12 Chinooks FC White - Shouldice #04/NE (👟 cleats) - Home vs C
+ NEU 2015 Twisters
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1728\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278adbc9c7
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278ad
+ bc9c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Chinooks FC White - Shouldice #04/NE (👟 cleats) - Home 
+ vs CNEU 2015 Twisters
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1733@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261115T130000
+DTEND;TZID=America/Edmonton:20261115T140000
+SUMMARY:U12 Chinooks FC White - Dome NE (👟 cleats) - Away at RANGERS SP
+ ORTIF 15
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1733\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278adbc9c7
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278ad
+ bc9c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Chinooks FC White - Dome NE (👟 cleats) - Away at RANGER
+ S SPORTIF 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1740@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261122T150000
+DTEND;TZID=America/Edmonton:20261122T160000
+SUMMARY:U12 Chinooks FC White - Dome SE (👟 cleats) - Away at Rockies Wo
+ lfsburg15
+LOCATION:MaxWell Soccer Centre MSC Dome SE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1740\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278adbc9c7
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278ad
+ bc9c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Chinooks FC White - Dome SE (👟 cleats) - Away at Rockie
+ s Wolfsburg15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1743@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261129T140000
+DTEND;TZID=America/Edmonton:20261129T150000
+SUMMARY:U12 Chinooks FC White - Shouldice #02/SW (👟 cleats) - Home vs F
+ oothills Burnley 2015
+LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1743\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278adbc9c7
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278ad
+ bc9c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Chinooks FC White - Shouldice #02/SW (👟 cleats) - Home 
+ vs Foothills Burnley 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1750@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261206T090000
+DTEND;TZID=America/Edmonton:20261206T100000
+SUMMARY:U12 Chinooks FC White - Shouldice #02/SW (👟 cleats) - Home vs F
+ oothills Palace 2015
+LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1750\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278adbc9c7
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278ad
+ bc9c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Chinooks FC White - Shouldice #02/SW (👟 cleats) - Home 
+ vs Foothills Palace 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1753@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261213T140000
+DTEND;TZID=America/Edmonton:20261213T150000
+SUMMARY:U12 Chinooks FC White - Shouldice #02/SW (👟 cleats) - Away at B
+ lizzard Sporting 15 Boys
+LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1753\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278adbc9c7
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278ad
+ bc9c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Chinooks FC White - Shouldice #02/SW (👟 cleats) - Away 
+ at Blizzard Sporting 15 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1759@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T163000
+DTEND;TZID=America/Edmonton:20270102T173000
+SUMMARY:U12 Chinooks FC White - Macron Field D (👟 cleats) - Away at New
+  Frontier SC 2015 Boys (Shimeles)
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1759\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278adbc9c7
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278ad
+ bc9c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Chinooks FC White - Macron Field D (👟 cleats) - Away at
+  New Frontier SC 2015 Boys (Shimeles)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1763@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270109T103000
+DTEND;TZID=America/Edmonton:20270109T113000
+SUMMARY:U12 Chinooks FC White - Macron Field C (👟 cleats) - Home vs Roc
+ kies Stuttgart15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1763\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278adbc9c7
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278ad
+ bc9c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Chinooks FC White - Macron Field C (👟 cleats) - Home vs
+  Rockies Stuttgart15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1768@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270116T143000
+DTEND;TZID=America/Edmonton:20270116T153000
+SUMMARY:U12 Chinooks FC White - Macron Field C (👟 cleats) - Away at Vil
+ lains Jets 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1768\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278adbc9c7
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278ad
+ bc9c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Chinooks FC White - Macron Field C (👟 cleats) - Away at
+  Villains Jets 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1771@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270123T083000
+DTEND;TZID=America/Edmonton:20270123T093000
+SUMMARY:U12 Chinooks FC White - Macron Field C (👟 cleats) - Away at CNE
+ U 2015 Twisters
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1771\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278adbc9c7
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278ad
+ bc9c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Chinooks FC White - Macron Field C (👟 cleats) - Away at
+  CNEU 2015 Twisters
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1783@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270206T160000
+DTEND;TZID=America/Edmonton:20270206T170000
+SUMMARY:U12 Chinooks FC White - Dome NW (👟 cleats) - Home vs RANGERS SP
+ ORTIF 15
+LOCATION:MaxWell Soccer Centre MSC Dome NW 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1783\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278adbc9c7
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278ad
+ bc9c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Chinooks FC White - Dome NW (👟 cleats) - Home vs RANGER
+ S SPORTIF 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1792@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270227T144500
+DTEND;TZID=America/Edmonton:20270227T154500
+SUMMARY:U12 Chinooks FC White - Shouldice #04/NE (👟 cleats) - Home vs N
+ ew Frontier SC 2015 Boys (Shimeles)
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1792\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278adbc9c7
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9999e5a3e6c278ad
+ bc9c7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Chinooks FC White - Shouldice #04/NE (👟 cleats) - Home 
+ vs New Frontier SC 2015 Boys (Shimeles)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CUFC Excelsiors 15 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1635@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T113000
+DTEND;TZID=America/Edmonton:20261024T123000
+SUMMARY:U12 CUFC Excelsiors - Macron Field C (👟 cleats) - Away at Footh
+ ills Wolves 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1635\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d9d97e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d
+ 9d97e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CUFC Excelsiors - Macron Field C (👟 cleats) - Away at F
+ oothills Wolves 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1640@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261031T103000
+DTEND;TZID=America/Edmonton:20261031T113000
+SUMMARY:U12 CUFC Excelsiors - Macron Field C (👟 cleats) - Away at Blizz
+ ard Albion 15 Boys
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1640\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d9d97e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d
+ 9d97e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CUFC Excelsiors - Macron Field C (👟 cleats) - Away at B
+ lizzard Albion 15 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1644@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T143000
+DTEND;TZID=America/Edmonton:20261107T153000
+SUMMARY:U12 CUFC Excelsiors - Macron Field C (👟 cleats) - Home vs CalGl
+ en Renegades 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1644\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d9d97e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d
+ 9d97e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CUFC Excelsiors - Macron Field C (👟 cleats) - Home vs C
+ alGlen Renegades 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1652@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261114T100000
+DTEND;TZID=America/Edmonton:20261114T110000
+SUMMARY:U12 CUFC Excelsiors - Dome NE (👟 cleats) - Home vs Rockies Leve
+ rkusen 15
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1652\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d9d97e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d
+ 9d97e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CUFC Excelsiors - Dome NE (👟 cleats) - Home vs Rockies 
+ Leverkusen 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1660@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T111500
+DTEND;TZID=America/Edmonton:20261128T121500
+SUMMARY:U12 CUFC Excelsiors - Shouldice #04/NE (👟 cleats) - Away at Coc
+ hrane Wolves U12B A
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1660\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d9d97e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d
+ 9d97e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CUFC Excelsiors - Shouldice #04/NE (👟 cleats) - Away at
+  Cochrane Wolves U12B A
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1663@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T143000
+DTEND;TZID=America/Edmonton:20261205T153000
+SUMMARY:U12 CUFC Excelsiors - Macron Field C (👟 cleats) - Home vs WHU W
+ est Hills Mavericks 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1663\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d9d97e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d
+ 9d97e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CUFC Excelsiors - Macron Field C (👟 cleats) - Home vs W
+ HU West Hills Mavericks 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1669@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261212T163000
+DTEND;TZID=America/Edmonton:20261212T173000
+SUMMARY:U12 CUFC Excelsiors - Macron Field B (👟 cleats) - Away at SWU S
+ arsfield 15B
+LOCATION:Foothills Macron Centre Field B\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1669\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d9d97e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d
+ 9d97e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CUFC Excelsiors - Macron Field B (👟 cleats) - Away at S
+ WU Sarsfield 15B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1674@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T133000
+DTEND;TZID=America/Edmonton:20261219T143000
+SUMMARY:U12 CUFC Excelsiors - Macron Field C (👟 cleats) - Home vs S4 At
+ hletic 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1674\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d9d97e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d
+ 9d97e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CUFC Excelsiors - Macron Field C (👟 cleats) - Home vs S
+ 4 Athletic 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1682@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T093000
+DTEND;TZID=America/Edmonton:20270102T103000
+SUMMARY:U12 CUFC Excelsiors - Macron Field D (👟 cleats) - Away at CCFC 
+ Calgary City FC Palmeiras 2015
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1682\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d9d97e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d
+ 9d97e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CUFC Excelsiors - Macron Field D (👟 cleats) - Away at C
+ CFC Calgary City FC Palmeiras 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1688@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270117T130000
+DTEND;TZID=America/Edmonton:20270117T140000
+SUMMARY:U12 CUFC Excelsiors - Macron Field C (👟 cleats) - Home vs MUSC 
+ Fury 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1688\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d9d97e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d
+ 9d97e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CUFC Excelsiors - Macron Field C (👟 cleats) - Home vs M
+ USC Fury 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1693@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270131T074500
+DTEND;TZID=America/Edmonton:20270131T084500
+SUMMARY:U12 CUFC Excelsiors - Shouldice #01/NW (👟 cleats) - Away at RAN
+ GERS UNITED 15
+LOCATION:Shouldice Athletic Park #01/NW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1693\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d9d97e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d
+ 9d97e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CUFC Excelsiors - Shouldice #01/NW (👟 cleats) - Away at
+  RANGERS UNITED 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1700@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270207T100000
+DTEND;TZID=America/Edmonton:20270207T110000
+SUMMARY:U12 CUFC Excelsiors - Macron Field C (👟 cleats) - Home vs Footh
+ ills Wolves 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1700\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d9d97e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d
+ 9d97e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CUFC Excelsiors - Macron Field C (👟 cleats) - Home vs F
+ oothills Wolves 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1706@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270221T140000
+DTEND;TZID=America/Edmonton:20270221T150000
+SUMMARY:U12 CUFC Excelsiors - Macron Field D (👟 cleats) - Home vs Blizz
+ ard Albion 15 Boys
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1706\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d9d97e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d
+ 9d97e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CUFC Excelsiors - Macron Field D (👟 cleats) - Home vs B
+ lizzard Albion 15 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1715@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270228T150000
+DTEND;TZID=America/Edmonton:20270228T160000
+SUMMARY:U12 CUFC Excelsiors - Shouldice #02/SW (👟 cleats) - Away at Cal
+ Glen Renegades 15
+LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1715\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d9d97e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa95466a43258d256d
+ 9d97e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 CUFC Excelsiors - Shouldice #02/SW (👟 cleats) - Away at
+  CalGlen Renegades 15
+END:VALARM
+END:VEVENT
+END:VCALENDAR

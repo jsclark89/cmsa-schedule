@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RANGERS UNITED 15 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1636@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T080000
+DTEND;TZID=America/Edmonton:20261024T090000
+SUMMARY:U12 RANGERS UNITED - Dome NE (👟 cleats) - Home vs Blizzard Albi
+ on 15 Boys
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1636\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325dbc697
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325d
+ bc697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 RANGERS UNITED - Dome NE (👟 cleats) - Home vs Blizzard 
+ Albion 15 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1642@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261031T123000
+DTEND;TZID=America/Edmonton:20261031T133000
+SUMMARY:U12 RANGERS UNITED - Macron Field D (👟 cleats) - Away at CalGle
+ n Renegades 15
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1642\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325dbc697
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325d
+ bc697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 RANGERS UNITED - Macron Field D (👟 cleats) - Away at Ca
+ lGlen Renegades 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1649@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T160000
+DTEND;TZID=America/Edmonton:20261107T170000
+SUMMARY:U12 RANGERS UNITED - Dome NW (👟 cleats) - Away at Rockies Lever
+ kusen 15
+LOCATION:MaxWell Soccer Centre MSC Dome NW 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1649\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325dbc697
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325d
+ bc697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 RANGERS UNITED - Dome NW (👟 cleats) - Away at Rockies L
+ everkusen 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1654@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261114T170000
+DTEND;TZID=America/Edmonton:20261114T180000
+SUMMARY:U12 RANGERS UNITED - Shouldice #03/SE (👟 cleats) - Home vs Coch
+ rane Wolves U12B A
+LOCATION:Shouldice Athletic Park #03/SE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1654\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325dbc697
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325d
+ bc697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 RANGERS UNITED - Shouldice #03/SE (👟 cleats) - Home vs 
+ Cochrane Wolves U12B A
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1661@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T121500
+DTEND;TZID=America/Edmonton:20261128T131500
+SUMMARY:U12 RANGERS UNITED - Shouldice #04/NE (👟 cleats) - Away at WHU 
+ West Hills Mavericks 15
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1661\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325dbc697
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325d
+ bc697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 RANGERS UNITED - Shouldice #04/NE (👟 cleats) - Away at 
+ WHU West Hills Mavericks 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1664@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T153000
+DTEND;TZID=America/Edmonton:20261205T163000
+SUMMARY:U12 RANGERS UNITED - Macron Field C (👟 cleats) - Home vs SWU Sa
+ rsfield 15B
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1664\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325dbc697
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325d
+ bc697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 RANGERS UNITED - Macron Field C (👟 cleats) - Home vs SW
+ U Sarsfield 15B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1671@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261212T093000
+DTEND;TZID=America/Edmonton:20261212T103000
+SUMMARY:U12 RANGERS UNITED - Macron Field C (👟 cleats) - Away at S4 Ath
+ letic 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1671\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325dbc697
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325d
+ bc697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 RANGERS UNITED - Macron Field C (👟 cleats) - Away at S4
+  Athletic 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1679@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T101500
+DTEND;TZID=America/Edmonton:20261219T111500
+SUMMARY:U12 RANGERS UNITED - Shouldice #04/NE (👟 cleats) - Home vs CCFC
+  Calgary City FC Palmeiras 2015
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1679\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325dbc697
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325d
+ bc697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 RANGERS UNITED - Shouldice #04/NE (👟 cleats) - Home vs 
+ CCFC Calgary City FC Palmeiras 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1681@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T083000
+DTEND;TZID=America/Edmonton:20270102T093000
+SUMMARY:U12 RANGERS UNITED - Macron Field D (👟 cleats) - Away at MUSC F
+ ury 15
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1681\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325dbc697
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325d
+ bc697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 RANGERS UNITED - Macron Field D (👟 cleats) - Away at MU
+ SC Fury 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1687@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270117T120000
+DTEND;TZID=America/Edmonton:20270117T130000
+SUMMARY:U12 RANGERS UNITED - Macron Field C (👟 cleats) - Away at Foothi
+ lls Wolves 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1687\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325dbc697
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325d
+ bc697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 RANGERS UNITED - Macron Field C (👟 cleats) - Away at Fo
+ othills Wolves 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1693@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270131T074500
+DTEND;TZID=America/Edmonton:20270131T084500
+SUMMARY:U12 RANGERS UNITED - Shouldice #01/NW (👟 cleats) - Home vs CUFC
+  Excelsiors 15
+LOCATION:Shouldice Athletic Park #01/NW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1693\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325dbc697
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325d
+ bc697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 RANGERS UNITED - Shouldice #01/NW (👟 cleats) - Home vs 
+ CUFC Excelsiors 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1702@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270207T140000
+DTEND;TZID=America/Edmonton:20270207T150000
+SUMMARY:U12 RANGERS UNITED - Dome NE (👟 cleats) - Away at Blizzard Albi
+ on 15 Boys
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1702\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325dbc697
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325d
+ bc697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 RANGERS UNITED - Dome NE (👟 cleats) - Away at Blizzard 
+ Albion 15 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1704@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270221T120000
+DTEND;TZID=America/Edmonton:20270221T130000
+SUMMARY:U12 RANGERS UNITED - Macron Field D (👟 cleats) - Home vs CalGle
+ n Renegades 15
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1704\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325dbc697
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325d
+ bc697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 RANGERS UNITED - Macron Field D (👟 cleats) - Home vs Ca
+ lGlen Renegades 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1714@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270228T140000
+DTEND;TZID=America/Edmonton:20270228T150000
+SUMMARY:U12 RANGERS UNITED - Shouldice #02/SW (👟 cleats) - Home vs Rock
+ ies Leverkusen 15
+LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1714\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325dbc697
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a81ca5fdd82325d
+ bc697
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 RANGERS UNITED - Shouldice #02/SW (👟 cleats) - Home vs 
+ Rockies Leverkusen 15
+END:VALARM
+END:VEVENT
+END:VCALENDAR

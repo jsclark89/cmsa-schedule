@@ -26,7 +26,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-11707606@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261017T140000
 DTEND;TZID=America/Edmonton:20261017T150000
 SUMMARY:U10 Blizzard SC 17 Girls - Villains Field A (👟 cleats) - Away a
@@ -46,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707609@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261024T120000
 DTEND;TZID=America/Edmonton:20261024T130000
 SUMMARY:U10 Blizzard SC 17 Girls - Villains Field A (👟 cleats) - Home v
@@ -66,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707612@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261031T130000
 DTEND;TZID=America/Edmonton:20261031T140000
 SUMMARY:U10 Blizzard SC 17 Girls - Main East (👟 indoor) - Away at Chino
@@ -86,7 +86,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707615@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261107T090000
 DTEND;TZID=America/Edmonton:20261107T100000
 SUMMARY:U10 Blizzard SC 17 Girls - Villains Field A (👟 cleats) - Home v
@@ -106,7 +106,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707617@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261114T110000
 DTEND;TZID=America/Edmonton:20261114T120000
 SUMMARY:U10 Blizzard SC 17 Girls - Main West (👟 indoor) - Home vs Footh
@@ -126,7 +126,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707619@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261121T140000
 DTEND;TZID=America/Edmonton:20261121T150000
 SUMMARY:U10 Blizzard SC 17 Girls - Villains Field A (👟 cleats) - Away a
@@ -146,7 +146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707626@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261205T140000
 DTEND;TZID=America/Edmonton:20261205T150000
 SUMMARY:U10 Blizzard SC 17 Girls - Main West (👟 indoor) - Home vs RANGE
@@ -166,7 +166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707629@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261212T110000
 DTEND;TZID=America/Edmonton:20261212T120000
 SUMMARY:U10 Blizzard SC 17 Girls - Genesis Indoor AT (👟 indoor) - Away 
@@ -186,7 +186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707633@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261219T101500
 DTEND;TZID=America/Edmonton:20261219T111500
 SUMMARY:U10 Blizzard SC 17 Girls - Shane Homes Field 4 - Home vs Chinook
@@ -204,8 +204,28 @@ DESCRIPTION:U10 Blizzard SC 17 Girls - Shane Homes Field 4 - Home vs Chi
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:game-11707638@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261230T190000
+DTEND;TZID=America/Edmonton:20261230T200000
+SUMMARY:U10 Blizzard SC 17 Girls - Shouldice #01/NW (👟 cleats) - Away a
+ t Foothills Roses 2017
+LOCATION:Shouldice Athletic Park #01/NW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ WARD · Game #4095\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/117130921
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117130921
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard SC 17 Girls - Shouldice #01/NW (👟 cleats) - Aw
+ ay at Foothills Roses 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:game-11707636@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20270102T140000
 DTEND;TZID=America/Edmonton:20270102T150000
 SUMMARY:U10 Blizzard SC 17 Girls - Villains Field A (👟 cleats) - Away a
@@ -224,28 +244,8 @@ DESCRIPTION:U10 Blizzard SC 17 Girls - Villains Field A (👟 cleats) - Aw
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:game-11707638@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20270109T090000
-DTEND;TZID=America/Edmonton:20270109T100000
-SUMMARY:U10 Blizzard SC 17 Girls - Main East (👟 indoor) - Away at Footh
- ills Roses 2017
-LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
- ast Calgary\, Alberta T2C 4E1
-DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
- )\nSurface: Carpet\nGirls U10 Dev Plus+ WARD · Game #4095\nSchedule: ht
- tps://jsclark89.github.io/cmsa-schedule/#/team/117130921
-URL:https://jsclark89.github.io/cmsa-schedule/#/team/117130921
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT60M
-DESCRIPTION:U10 Blizzard SC 17 Girls - Main East (👟 indoor) - Away at F
- oothills Roses 2017
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:game-11707640@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20270123T090000
 DTEND;TZID=America/Edmonton:20270123T100000
 SUMMARY:U10 Blizzard SC 17 Girls - Villains Field A (👟 cleats) - Home v
@@ -265,7 +265,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707647@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20270207T150000
 DTEND;TZID=America/Edmonton:20270207T160000
 SUMMARY:U10 Blizzard SC 17 Girls - Genesis Indoor AT (👟 indoor) - Away 
@@ -285,7 +285,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707651@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20270220T140000
 DTEND;TZID=America/Edmonton:20270220T150000
 SUMMARY:U10 Blizzard SC 17 Girls - Annex Bravo (👟 indoor) - Home vs New

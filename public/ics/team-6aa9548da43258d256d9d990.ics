@@ -1,0 +1,331 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CUFC Queens 2017/18 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-3992@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261025T160000
+DTEND;TZID=America/Edmonton:20261025T170000
+SUMMARY:U10 CUFC Queens - Annex Bravo (👟 indoor) - Home vs Foothills Co
+ urage 2017
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #3992\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d9d
+ 990
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d
+ 9d990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CUFC Queens - Annex Bravo (👟 indoor) - Home vs Foothill
+ s Courage 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-3999@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261101T130000
+DTEND;TZID=America/Edmonton:20261101T140000
+SUMMARY:U10 CUFC Queens - Annex Alpha (👟 indoor) - Away at Villains Str
+ ikers 17
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #3999\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d9d
+ 990
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d
+ 9d990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CUFC Queens - Annex Alpha (👟 indoor) - Away at Villains
+  Strikers 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4004@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261108T110000
+DTEND;TZID=America/Edmonton:20261108T120000
+SUMMARY:U10 CUFC Queens - Villains Field A (👟 cleats) - Away at Blizzar
+ d United 17 Girls
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #4004\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d9d990
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d
+ 9d990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CUFC Queens - Villains Field A (👟 cleats) - Away at Bli
+ zzard United 17 Girls
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4007@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261115T120000
+DTEND;TZID=America/Edmonton:20261115T130000
+SUMMARY:U10 CUFC Queens - Main West (👟 indoor) - Home vs MUSC Mavericks
+  17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4007\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d9d
+ 990
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d
+ 9d990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CUFC Queens - Main West (👟 indoor) - Home vs MUSC Maver
+ icks 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4018@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261206T100000
+DTEND;TZID=America/Edmonton:20261206T110000
+SUMMARY:U10 CUFC Queens - Main East (👟 indoor) - Home vs CNEU 2017 Stin
+ g
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4018\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d9d
+ 990
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d
+ 9d990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CUFC Queens - Main East (👟 indoor) - Home vs CNEU 2017 
+ Sting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4025@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261220T130000
+DTEND;TZID=America/Edmonton:20261220T140000
+SUMMARY:U10 CUFC Queens - Dome NW (👟 cleats) - Away at Foothills Tides 
+ 2017
+LOCATION:MaxWell Soccer Centre MSC Dome NW 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #4025\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d9d990
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d
+ 9d990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CUFC Queens - Dome NW (👟 cleats) - Away at Foothills Ti
+ des 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4026@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270103T080000
+DTEND;TZID=America/Edmonton:20270103T090000
+SUMMARY:U10 CUFC Queens - Annex Charlie (👟 indoor) - Home vs Spartans A
+ phrodite 18/17
+LOCATION:MaxWell Soccer Centre Annex - Charlie Field\, 7000 48 Street So
+ utheast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4026\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d9d
+ 990
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d
+ 9d990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CUFC Queens - Annex Charlie (👟 indoor) - Home vs Sparta
+ ns Aphrodite 18/17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4039@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270117T130000
+DTEND;TZID=America/Edmonton:20270117T140000
+SUMMARY:U10 CUFC Queens - Annex Alpha (👟 indoor) - Away at Foothills Co
+ urage 2017
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4039\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d9d
+ 990
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d
+ 9d990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CUFC Queens - Annex Alpha (👟 indoor) - Away at Foothill
+ s Courage 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4044@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270124T150000
+DTEND;TZID=America/Edmonton:20270124T160000
+SUMMARY:U10 CUFC Queens - Main West (👟 indoor) - Home vs Villains Strik
+ ers 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4044\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d9d
+ 990
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d
+ 9d990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CUFC Queens - Main West (👟 indoor) - Home vs Villains S
+ trikers 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4035@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270131T130000
+DTEND;TZID=America/Edmonton:20270131T140000
+SUMMARY:U10 CUFC Queens - 10Fold Blue (👟 cleats) - Away at OUSC United 
+ G16
+LOCATION:10Fold Regional Fieldhouse Blue\, 125 Field House Drive Aldersy
+ de\, Alberta T0L 0A0
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #4035\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d9d990
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d
+ 9d990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CUFC Queens - 10Fold Blue (👟 cleats) - Away at OUSC Uni
+ ted G16
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4047@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270207T090000
+DTEND;TZID=America/Edmonton:20270207T100000
+SUMMARY:U10 CUFC Queens - Annex Charlie (👟 indoor) - Home vs Blizzard U
+ nited 17 Girls
+LOCATION:MaxWell Soccer Centre Annex - Charlie Field\, 7000 48 Street So
+ utheast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4047\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d9d
+ 990
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d
+ 9d990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CUFC Queens - Annex Charlie (👟 indoor) - Home vs Blizza
+ rd United 17 Girls
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4055@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270221T120000
+DTEND;TZID=America/Edmonton:20270221T130000
+SUMMARY:U10 CUFC Queens - Villains Field A (👟 cleats) - Away at MUSC Ma
+ vericks 17
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #4055\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d9d990
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d
+ 9d990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CUFC Queens - Villains Field A (👟 cleats) - Away at MUS
+ C Mavericks 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4013@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270227T140000
+DTEND;TZID=America/Edmonton:20270227T150000
+SUMMARY:U10 CUFC Queens - Genesis Indoor AT (👟 indoor) - Away at EMFC S
+ pirit 17
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4013\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d9d
+ 990
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d
+ 9d990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CUFC Queens - Genesis Indoor AT (👟 indoor) - Away at EM
+ FC Spirit 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4056@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270228T150000
+DTEND;TZID=America/Edmonton:20270228T160000
+SUMMARY:U10 CUFC Queens - Genesis Indoor AT (👟 indoor) - Home vs EMFC S
+ pirit 17
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4056\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d9d
+ 990
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9548da43258d256d
+ 9d990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CUFC Queens - Genesis Indoor AT (👟 indoor) - Home vs EM
+ FC Spirit 17
+END:VALARM
+END:VEVENT
+END:VCALENDAR

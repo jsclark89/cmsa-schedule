@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Foothills Palace 2015 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1717@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261018T130000
+DTEND;TZID=America/Edmonton:20261018T140000
+SUMMARY:U12 Foothills Palace - Macron Field D (👟 cleats) - Home vs RANG
+ ERS SPORTIF 15
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1717\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013dbc6c4
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013d
+ bc6c4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Foothills Palace - Macron Field D (👟 cleats) - Home vs 
+ RANGERS SPORTIF 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1725@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261025T140000
+DTEND;TZID=America/Edmonton:20261025T150000
+SUMMARY:U12 Foothills Palace - Macron Field D (👟 cleats) - Away at Rock
+ ies Stuttgart15
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1725\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013dbc6c4
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013d
+ bc6c4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Foothills Palace - Macron Field D (👟 cleats) - Away at 
+ Rockies Stuttgart15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1726@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261108T140000
+DTEND;TZID=America/Edmonton:20261108T150000
+SUMMARY:U12 Foothills Palace - Macron Field C (👟 cleats) - Home vs Vill
+ ains Jets 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1726\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013dbc6c4
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013d
+ bc6c4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Foothills Palace - Macron Field C (👟 cleats) - Home vs 
+ Villains Jets 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1731@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261115T130000
+DTEND;TZID=America/Edmonton:20261115T140000
+SUMMARY:U12 Foothills Palace - Macron Field D (👟 cleats) - Home vs Rock
+ ies Werder Bremen 15
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1731\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013dbc6c4
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013d
+ bc6c4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Foothills Palace - Macron Field D (👟 cleats) - Home vs 
+ Rockies Werder Bremen 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1736@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261122T130000
+DTEND;TZID=America/Edmonton:20261122T140000
+SUMMARY:U12 Foothills Palace - Macron Field C (👟 cleats) - Away at Foot
+ hills Burnley 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1736\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013dbc6c4
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013d
+ bc6c4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Foothills Palace - Macron Field C (👟 cleats) - Away at 
+ Foothills Burnley 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1741@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261129T110000
+DTEND;TZID=America/Edmonton:20261129T120000
+SUMMARY:U12 Foothills Palace - Macron Field B (👟 cleats) - Home vs CNEU
+  2015 Twisters
+LOCATION:Foothills Macron Centre Field B\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1741\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013dbc6c4
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013d
+ bc6c4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Foothills Palace - Macron Field B (👟 cleats) - Home vs 
+ CNEU 2015 Twisters
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1750@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261206T090000
+DTEND;TZID=America/Edmonton:20261206T100000
+SUMMARY:U12 Foothills Palace - Shouldice #02/SW (👟 cleats) - Away at Ch
+ inooks FC White 2015
+LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1750\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013dbc6c4
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013d
+ bc6c4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Foothills Palace - Shouldice #02/SW (👟 cleats) - Away a
+ t Chinooks FC White 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1754@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261213T150000
+DTEND;TZID=America/Edmonton:20261213T160000
+SUMMARY:U12 Foothills Palace - Shouldice #02/SW (👟 cleats) - Away at Ne
+ w Frontier SC 2015 Boys (Shimeles)
+LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1754\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013dbc6c4
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013d
+ bc6c4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Foothills Palace - Shouldice #02/SW (👟 cleats) - Away a
+ t New Frontier SC 2015 Boys (Shimeles)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1762@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270109T093000
+DTEND;TZID=America/Edmonton:20270109T103000
+SUMMARY:U12 Foothills Palace - Macron Field C (👟 cleats) - Home vs Rock
+ ies Wolfsburg15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1762\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013dbc6c4
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013d
+ bc6c4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Foothills Palace - Macron Field C (👟 cleats) - Home vs 
+ Rockies Wolfsburg15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1766@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270116T123000
+DTEND;TZID=America/Edmonton:20270116T133000
+SUMMARY:U12 Foothills Palace - Macron Field C (👟 cleats) - Home vs Rock
+ ies Stuttgart15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1766\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013dbc6c4
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013d
+ bc6c4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Foothills Palace - Macron Field C (👟 cleats) - Home vs 
+ Rockies Stuttgart15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1772@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270123T093000
+DTEND;TZID=America/Edmonton:20270123T103000
+SUMMARY:U12 Foothills Palace - Macron Field C (👟 cleats) - Away at Vill
+ ains Jets 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1772\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013dbc6c4
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013d
+ bc6c4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Foothills Palace - Macron Field C (👟 cleats) - Away at 
+ Villains Jets 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1776@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270130T163000
+DTEND;TZID=America/Edmonton:20270130T173000
+SUMMARY:U12 Foothills Palace - Macron Field C (👟 cleats) - Home vs Bliz
+ zard Sporting 15 Boys
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1776\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013dbc6c4
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013d
+ bc6c4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Foothills Palace - Macron Field C (👟 cleats) - Home vs 
+ Blizzard Sporting 15 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1785@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270206T151500
+DTEND;TZID=America/Edmonton:20270206T161500
+SUMMARY:U12 Foothills Palace - Shouldice #01/NW (👟 cleats) - Away at Ro
+ ckies Werder Bremen 15
+LOCATION:Shouldice Athletic Park #01/NW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1785\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013dbc6c4
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013d
+ bc6c4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Foothills Palace - Shouldice #01/NW (👟 cleats) - Away a
+ t Rockies Werder Bremen 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1788@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270220T090000
+DTEND;TZID=America/Edmonton:20270220T100000
+SUMMARY:U12 Foothills Palace - Dome NE (👟 cleats) - Away at RANGERS SPO
+ RTIF 15
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1788\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013dbc6c4
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbf9c84fb76013d
+ bc6c4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Foothills Palace - Dome NE (👟 cleats) - Away at RANGERS
+  SPORTIF 15
+END:VALARM
+END:VEVENT
+END:VCALENDAR

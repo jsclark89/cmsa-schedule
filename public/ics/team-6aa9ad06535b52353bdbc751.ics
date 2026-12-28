@@ -1,0 +1,376 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OUSC United G16 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-3995@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261025T110000
+DTEND;TZID=America/Edmonton:20261025T120000
+SUMMARY:U10 OUSC United G16 - Villains Field A (👟 cleats) - Home vs EMF
+ C Spirit 17
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #3995\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - Villains Field A (👟 cleats) - Home vs
+  EMFC Spirit 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4000@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261101T140000
+DTEND;TZID=America/Edmonton:20261101T150000
+SUMMARY:U10 OUSC United G16 - Annex Alpha (👟 indoor) - Away at Foothill
+ s Courage 2017
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4000\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc
+ 751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - Annex Alpha (👟 indoor) - Away at Foot
+ hills Courage 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4001@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T090000
+DTEND;TZID=America/Edmonton:20261107T100000
+SUMMARY:U10 OUSC United G16 - 10Fold Blue (👟 cleats) - Home vs CNEU 201
+ 7 Sting
+LOCATION:10Fold Regional Fieldhouse Blue\, 125 Field House Drive Aldersy
+ de\, Alberta T0L 0A0
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #4001\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - 10Fold Blue (👟 cleats) - Home vs CNEU
+  2017 Sting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4010@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261115T150000
+DTEND;TZID=America/Edmonton:20261115T160000
+SUMMARY:U10 OUSC United G16 - Main West (👟 indoor) - Away at Villains S
+ trikers 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4010\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc
+ 751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - Main West (👟 indoor) - Away at Villai
+ ns Strikers 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4011@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T090000
+DTEND;TZID=America/Edmonton:20261128T100000
+SUMMARY:U10 OUSC United G16 - 10Fold Blue (👟 cleats) - Home vs Foothill
+ s Tides 2017
+LOCATION:10Fold Regional Fieldhouse Blue\, 125 Field House Drive Aldersy
+ de\, Alberta T0L 0A0
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #4011\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - 10Fold Blue (👟 cleats) - Home vs Foot
+ hills Tides 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4020@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261206T140000
+DTEND;TZID=America/Edmonton:20261206T150000
+SUMMARY:U10 OUSC United G16 - Villains Field A (👟 cleats) - Away at Bli
+ zzard United 17 Girls
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #4020\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - Villains Field A (👟 cleats) - Away at
+  Blizzard United 17 Girls
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4023@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261220T110000
+DTEND;TZID=America/Edmonton:20261220T120000
+SUMMARY:U10 OUSC United G16 - Dome NW (👟 cleats) - Home vs Spartans Aph
+ rodite 18/17
+LOCATION:MaxWell Soccer Centre MSC Dome NW 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #4023\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - Dome NW (👟 cleats) - Home vs Spartans
+  Aphrodite 18/17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4029@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270103T110000
+DTEND;TZID=America/Edmonton:20270103T120000
+SUMMARY:U10 OUSC United G16 - Annex Charlie (👟 indoor) - Away at MUSC M
+ avericks 17
+LOCATION:MaxWell Soccer Centre Annex - Charlie Field\, 7000 48 Street So
+ utheast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4029\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc
+ 751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - Annex Charlie (👟 indoor) - Away at MU
+ SC Mavericks 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-79@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270108T163000
+DTEND;TZID=America/Edmonton:20270108T173000
+SUMMARY:U10 OUSC United G16 - Home vs Rockies Energie 17
+DESCRIPTION:Girls U10 Dev Plus+ LARISEY · Game #79\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - Home vs Rockies Energie 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-85@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270109T080000
+DTEND;TZID=America/Edmonton:20270109T090000
+SUMMARY:U10 OUSC United G16 - Home vs LGC 17 (Moser)
+DESCRIPTION:Girls U10 Dev Plus+ LARISEY · Game #85\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - Home vs LGC 17 (Moser)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-92@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270109T150000
+DTEND;TZID=America/Edmonton:20270109T160000
+SUMMARY:U10 OUSC United G16 - Away at CUFC Queens 17
+DESCRIPTION:Girls U10 Dev Plus+ LARISEY · Game #92\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - Away at CUFC Queens 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4036@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270117T130000
+DTEND;TZID=America/Edmonton:20270117T140000
+SUMMARY:U10 OUSC United G16 - Genesis Indoor AT (👟 indoor) - Away at EM
+ FC Spirit 17
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4036\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc
+ 751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - Genesis Indoor AT (👟 indoor) - Away a
+ t EMFC Spirit 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4042@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270124T130000
+DTEND;TZID=America/Edmonton:20270124T140000
+SUMMARY:U10 OUSC United G16 - Main West (👟 indoor) - Home vs Foothills 
+ Courage 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4042\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc
+ 751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - Main West (👟 indoor) - Home vs Foothi
+ lls Courage 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4035@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270131T130000
+DTEND;TZID=America/Edmonton:20270131T140000
+SUMMARY:U10 OUSC United G16 - 10Fold Blue (👟 cleats) - Home vs CUFC Que
+ ens 2017/18
+LOCATION:10Fold Regional Fieldhouse Blue\, 125 Field House Drive Aldersy
+ de\, Alberta T0L 0A0
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #4035\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - 10Fold Blue (👟 cleats) - Home vs CUFC
+  Queens 2017/18
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4046@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270207T080000
+DTEND;TZID=America/Edmonton:20270207T090000
+SUMMARY:U10 OUSC United G16 - Annex Charlie (👟 indoor) - Away at CNEU 2
+ 017 Sting
+LOCATION:MaxWell Soccer Centre Annex - Charlie Field\, 7000 48 Street So
+ utheast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4046\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc
+ 751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - Annex Charlie (👟 indoor) - Away at CN
+ EU 2017 Sting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4051@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270221T130000
+DTEND;TZID=America/Edmonton:20270221T140000
+SUMMARY:U10 OUSC United G16 - 10Fold Blue (👟 cleats) - Home vs Villains
+  Strikers 17
+LOCATION:10Fold Regional Fieldhouse Blue\, 125 Field House Drive Aldersy
+ de\, Alberta T0L 0A0
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ LARISEY · Game #4051\nSchedule: https://js
+ clark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - 10Fold Blue (👟 cleats) - Home vs Vill
+ ains Strikers 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b923952f7f8c546b3ab34-4059@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270228T120000
+DTEND;TZID=America/Edmonton:20270228T130000
+SUMMARY:U10 OUSC United G16 - Annex Delta (👟 indoor) - Away at Foothill
+ s Tides 2017
+LOCATION:MaxWell Soccer Centre Annex - Delta Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nGirls U10 Dev Plus+ LARISEY · Game #4059\nSchedule:
+  https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bdbc
+ 751
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ad06535b52353bd
+ bc751
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 OUSC United G16 - Annex Delta (👟 indoor) - Away at Foot
+ hills Tides 2017
+END:VALARM
+END:VEVENT
+END:VCALENDAR

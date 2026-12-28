@@ -1,0 +1,319 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RANGERS FC17 YELLOW (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-357@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261017T101500
+DTEND;TZID=America/Edmonton:20261017T111500
+SUMMARY:U10 RANGERS FC17 YELLOW - Shane Homes Field 2 - Home vs Foothill
+ s Benfica 2017
+LOCATION:Shane Homes West Soccer Dome Field 2 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ KERR · Game #357\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b794ef
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b
+ 794ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 RANGERS FC17 YELLOW - Shane Homes Field 2 - Home vs Foot
+ hills Benfica 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-366@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T110000
+DTEND;TZID=America/Edmonton:20261024T120000
+SUMMARY:U10 RANGERS FC17 YELLOW - Villains Field A (👟 cleats) - Home vs
+  CNEU 2017 Strikers
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #366\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b794ef
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b
+ 794ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 RANGERS FC17 YELLOW - Villains Field A (👟 cleats) - Hom
+ e vs CNEU 2017 Strikers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-371@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T080000
+DTEND;TZID=America/Edmonton:20261107T090000
+SUMMARY:U10 RANGERS FC17 YELLOW - Main East (👟 indoor) - Away at CalGle
+ n Cavalry 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #371\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b794ef
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b
+ 794ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 RANGERS FC17 YELLOW - Main East (👟 indoor) - Away at Ca
+ lGlen Cavalry 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-381@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261114T090000
+DTEND;TZID=America/Edmonton:20261114T100000
+SUMMARY:U10 RANGERS FC17 YELLOW - Villains Field A (👟 cleats) - Home vs
+  CUFC Avengers 2017/18
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #381\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b794ef
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b
+ 794ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 RANGERS FC17 YELLOW - Villains Field A (👟 cleats) - Hom
+ e vs CUFC Avengers 2017/18
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-390@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261121T163000
+DTEND;TZID=America/Edmonton:20261121T173000
+SUMMARY:U10 RANGERS FC17 YELLOW - Shane Homes Field 1 - Home vs Villains
+  Raptors 17
+LOCATION:Shane Homes West Soccer Dome Field 1 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ KERR · Game #390\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b794ef
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b
+ 794ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 RANGERS FC17 YELLOW - Shane Homes Field 1 - Home vs Vill
+ ains Raptors 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-392@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T080000
+DTEND;TZID=America/Edmonton:20261128T090000
+SUMMARY:U10 RANGERS FC17 YELLOW - Main East (👟 indoor) - Away at MUSC W
+ olves 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #392\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b794ef
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b
+ 794ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 RANGERS FC17 YELLOW - Main East (👟 indoor) - Away at MU
+ SC Wolves 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-400@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T140000
+DTEND;TZID=America/Edmonton:20261205T150000
+SUMMARY:U10 RANGERS FC17 YELLOW - Annex Alpha (👟 indoor) - Away at SWU 
+ Juventus 17B
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #400\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b794ef
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b
+ 794ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 RANGERS FC17 YELLOW - Annex Alpha (👟 indoor) - Away at 
+ SWU Juventus 17B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-414@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T130000
+DTEND;TZID=America/Edmonton:20261219T140000
+SUMMARY:U10 RANGERS FC17 YELLOW - Villains Field A (👟 cleats) - Home vs
+  Foothills PSG 2017
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #414\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b794ef
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b
+ 794ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 RANGERS FC17 YELLOW - Villains Field A (👟 cleats) - Hom
+ e vs Foothills PSG 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-419@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T150000
+DTEND;TZID=America/Edmonton:20270102T160000
+SUMMARY:U10 RANGERS FC17 YELLOW - Annex Bravo (👟 indoor) - Away at New 
+ Frontier SC 2017 Boys (Good)
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #419\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b794ef
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b
+ 794ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 RANGERS FC17 YELLOW - Annex Bravo (👟 indoor) - Away at 
+ New Frontier SC 2017 Boys (Good)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-426@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270103T103000
+DTEND;TZID=America/Edmonton:20270103T113000
+SUMMARY:U10 RANGERS FC17 YELLOW - Dome SW (👟 cleats) - Away at Foothill
+ s Lazio
+LOCATION:MaxWell Soccer Centre MSC Dome SW 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #426\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b794ef
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b
+ 794ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 RANGERS FC17 YELLOW - Dome SW (👟 cleats) - Away at Foot
+ hills Lazio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-442@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270130T110000
+DTEND;TZID=America/Edmonton:20270130T120000
+SUMMARY:U10 RANGERS FC17 YELLOW - Main West (👟 indoor) - Away at Rockie
+ s AFC 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #442\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b794ef
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b
+ 794ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 RANGERS FC17 YELLOW - Main West (👟 indoor) - Away at Ro
+ ckies AFC 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-452@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270206T160000
+DTEND;TZID=America/Edmonton:20270206T170000
+SUMMARY:U10 RANGERS FC17 YELLOW - Main West (👟 indoor) - Home vs Villai
+ ns FC 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #452\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b794ef
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b
+ 794ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 RANGERS FC17 YELLOW - Main West (👟 indoor) - Home vs Vi
+ llains FC 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-436@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270226T180000
+DTEND;TZID=America/Edmonton:20270226T190000
+SUMMARY:U10 RANGERS FC17 YELLOW - Dome SE (👟 cleats) - Home vs Chinooks
+  FC Premiers 2017
+LOCATION:MaxWell Soccer Centre MSC Dome SE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #436\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b794ef
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b
+ 794ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 RANGERS FC17 YELLOW - Dome SE (👟 cleats) - Home vs Chin
+ ooks FC Premiers 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-464@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270227T120000
+DTEND;TZID=America/Edmonton:20270227T130000
+SUMMARY:U10 RANGERS FC17 YELLOW - Main West (👟 indoor) - Away at Blizza
+ rd Alliance 17 Boys
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #464\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b794ef
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9a4fd802e23f345b
+ 794ef
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 RANGERS FC17 YELLOW - Main West (👟 indoor) - Away at Bl
+ izzard Alliance 17 Boys
+END:VALARM
+END:VEVENT
+END:VCALENDAR

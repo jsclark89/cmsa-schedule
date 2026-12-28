@@ -1,0 +1,320 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MUSC Thunder 17 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-7@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261025T140000
+DTEND;TZID=America/Edmonton:20261025T150000
+SUMMARY:U10 MUSC Thunder - Annex Bravo (👟 indoor) - Home vs S4 Athletic
+  17
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #7\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded6463a50
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded64
+ 63a50
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 MUSC Thunder - Annex Bravo (👟 indoor) - Home vs S4 Athl
+ etic 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-10@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261108T130000
+DTEND;TZID=America/Edmonton:20261108T140000
+SUMMARY:U10 MUSC Thunder - Main West (👟 indoor) - Away at RWFC Royal We
+ st FC Shakhtar 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #10\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded6463a50
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded64
+ 63a50
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 MUSC Thunder - Main West (👟 indoor) - Away at RWFC Roya
+ l West FC Shakhtar 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-16@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261115T110000
+DTEND;TZID=America/Edmonton:20261115T120000
+SUMMARY:U10 MUSC Thunder - Main West (👟 indoor) - Home vs Foothills Yor
+ k 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #16\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded6463a50
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded64
+ 63a50
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 MUSC Thunder - Main West (👟 indoor) - Home vs Foothills
+  York 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-18@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261122T090000
+DTEND;TZID=America/Edmonton:20261122T100000
+SUMMARY:U10 MUSC Thunder - Annex Bravo (👟 indoor) - Away at Foothills P
+ acific 2017
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #18\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded6463a50
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded64
+ 63a50
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 MUSC Thunder - Annex Bravo (👟 indoor) - Away at Foothil
+ ls Pacific 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-24@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261129T170000
+DTEND;TZID=America/Edmonton:20261129T180000
+SUMMARY:U10 MUSC Thunder - Annex Alpha (👟 indoor) - Away at Villains Co
+ bras 17
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #24\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded6463a50
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded64
+ 63a50
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 MUSC Thunder - Annex Alpha (👟 indoor) - Away at Villain
+ s Cobras 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-26@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261206T090000
+DTEND;TZID=America/Edmonton:20261206T100000
+SUMMARY:U10 MUSC Thunder - Main West (👟 indoor) - Home vs Spartans Heli
+ os 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #26\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded6463a50
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded64
+ 63a50
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 MUSC Thunder - Main West (👟 indoor) - Home vs Spartans 
+ Helios 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-30@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261213T130000
+DTEND;TZID=America/Edmonton:20261213T140000
+SUMMARY:U10 MUSC Thunder - Annex Alpha (👟 indoor) - Home vs Foothills C
+ avalry 2017
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #30\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded6463a50
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded64
+ 63a50
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 MUSC Thunder - Annex Alpha (👟 indoor) - Home vs Foothil
+ ls Cavalry 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-34@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261220T140000
+DTEND;TZID=America/Edmonton:20261220T150000
+SUMMARY:U10 MUSC Thunder - Dome NW (👟 cleats) - Away at SWU Napoli 17 B
+LOCATION:MaxWell Soccer Centre MSC Dome NW 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev BRYM · Game #34\nSchedule: https://jsclark89.gith
+ ub.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded6463a50
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded64
+ 63a50
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 MUSC Thunder - Dome NW (👟 cleats) - Away at SWU Napoli 
+ 17 B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-42@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270110T170000
+DTEND;TZID=America/Edmonton:20270110T180000
+SUMMARY:U10 MUSC Thunder - Annex Bravo (👟 indoor) - Away at S4 Athletic
+  17
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #42\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded6463a50
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded64
+ 63a50
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 MUSC Thunder - Annex Bravo (👟 indoor) - Away at S4 Athl
+ etic 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-47@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270117T140000
+DTEND;TZID=America/Edmonton:20270117T150000
+SUMMARY:U10 MUSC Thunder - Annex Bravo (👟 indoor) - Home vs RWFC Royal 
+ West FC Shakhtar 17
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #47\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded6463a50
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded64
+ 63a50
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 MUSC Thunder - Annex Bravo (👟 indoor) - Home vs RWFC Ro
+ yal West FC Shakhtar 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-52@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270124T130000
+DTEND;TZID=America/Edmonton:20270124T140000
+SUMMARY:U10 MUSC Thunder - Annex Delta (👟 indoor) - Away at Foothills Y
+ ork 2017
+LOCATION:MaxWell Soccer Centre Annex - Delta Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #52\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded6463a50
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded64
+ 63a50
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 MUSC Thunder - Annex Delta (👟 indoor) - Away at Foothil
+ ls York 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-54@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270131T160000
+DTEND;TZID=America/Edmonton:20270131T170000
+SUMMARY:U10 MUSC Thunder - Main West (👟 indoor) - Home vs Foothills Pac
+ ific 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #54\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded6463a50
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded64
+ 63a50
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 MUSC Thunder - Main West (👟 indoor) - Home vs Foothills
+  Pacific 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-58@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270221T130000
+DTEND;TZID=America/Edmonton:20270221T140000
+SUMMARY:U10 MUSC Thunder - Main West (👟 indoor) - Away at Foothills Cav
+ alry 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #58\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded6463a50
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded64
+ 63a50
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 MUSC Thunder - Main West (👟 indoor) - Away at Foothills
+  Cavalry 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-63@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270228T100000
+DTEND;TZID=America/Edmonton:20270228T110000
+SUMMARY:U10 MUSC Thunder - Villains Field A (👟 cleats) - Home vs SWU Na
+ poli 17 B
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev BRYM · Game #63\nSchedule: https://jsclark89.gith
+ ub.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded6463a50
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fbeb9762f4ded64
+ 63a50
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 MUSC Thunder - Villains Field A (👟 cleats) - Home vs SW
+ U Napoli 17 B
+END:VALARM
+END:VEVENT
+END:VCALENDAR

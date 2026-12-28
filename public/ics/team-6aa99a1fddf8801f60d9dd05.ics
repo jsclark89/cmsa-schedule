@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Frontier SC 2015 Boys (Shimeles) (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1719@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261018T140000
+DTEND;TZID=America/Edmonton:20261018T150000
+SUMMARY:U12 New Frontier SC 2015 Boys (Shimeles) - Dome NE (👟 cleats) -
+  Home vs Foothills Burnley 2015
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1719\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d9dd05
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d
+ 9dd05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 New Frontier SC 2015 Boys (Shimeles) - Dome NE (👟 cleat
+ s) - Home vs Foothills Burnley 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1730@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261108T133000
+DTEND;TZID=America/Edmonton:20261108T143000
+SUMMARY:U12 New Frontier SC 2015 Boys (Shimeles) - Shouldice #04/NE (👟 
+ cleats) - Away at Rockies Werder Bremen 15
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1730\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d9dd05
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d
+ 9dd05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 New Frontier SC 2015 Boys (Shimeles) - Shouldice #04/NE 
+ (👟 cleats) - Away at Rockies Werder Bremen 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1732@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261115T140000
+DTEND;TZID=America/Edmonton:20261115T150000
+SUMMARY:U12 New Frontier SC 2015 Boys (Shimeles) - Macron Field D (👟 cl
+ eats) - Away at CNEU 2015 Twisters
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1732\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d9dd05
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d
+ 9dd05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 New Frontier SC 2015 Boys (Shimeles) - Macron Field D (�
+ � cleats) - Away at CNEU 2015 Twisters
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1739@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261122T140000
+DTEND;TZID=America/Edmonton:20261122T150000
+SUMMARY:U12 New Frontier SC 2015 Boys (Shimeles) - Dome SE (👟 cleats) -
+  Home vs Rockies Stuttgart15
+LOCATION:MaxWell Soccer Centre MSC Dome SE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1739\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d9dd05
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d
+ 9dd05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 New Frontier SC 2015 Boys (Shimeles) - Dome SE (👟 cleat
+ s) - Home vs Rockies Stuttgart15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1744@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261129T130000
+DTEND;TZID=America/Edmonton:20261129T140000
+SUMMARY:U12 New Frontier SC 2015 Boys (Shimeles) - Shouldice #03/SE (👟 
+ cleats) - Home vs Rockies Wolfsburg15
+LOCATION:Shouldice Athletic Park #03/SE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1744\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d9dd05
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d
+ 9dd05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 New Frontier SC 2015 Boys (Shimeles) - Shouldice #03/SE 
+ (👟 cleats) - Home vs Rockies Wolfsburg15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1746@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261206T110000
+DTEND;TZID=America/Edmonton:20261206T120000
+SUMMARY:U12 New Frontier SC 2015 Boys (Shimeles) - Macron Field D (👟 cl
+ eats) - Away at Villains Jets 15
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1746\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d9dd05
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d
+ 9dd05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 New Frontier SC 2015 Boys (Shimeles) - Macron Field D (�
+ � cleats) - Away at Villains Jets 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1754@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261213T150000
+DTEND;TZID=America/Edmonton:20261213T160000
+SUMMARY:U12 New Frontier SC 2015 Boys (Shimeles) - Shouldice #02/SW (👟 
+ cleats) - Home vs Foothills Palace 2015
+LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1754\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d9dd05
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d
+ 9dd05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 New Frontier SC 2015 Boys (Shimeles) - Shouldice #02/SW 
+ (👟 cleats) - Home vs Foothills Palace 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1759@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T163000
+DTEND;TZID=America/Edmonton:20270102T173000
+SUMMARY:U12 New Frontier SC 2015 Boys (Shimeles) - Macron Field D (👟 cl
+ eats) - Home vs Chinooks FC White 2015
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1759\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d9dd05
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d
+ 9dd05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 New Frontier SC 2015 Boys (Shimeles) - Macron Field D (�
+ � cleats) - Home vs Chinooks FC White 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1765@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270109T151500
+DTEND;TZID=America/Edmonton:20270109T161500
+SUMMARY:U12 New Frontier SC 2015 Boys (Shimeles) - Shouldice #02/SW (👟 
+ cleats) - Away at Blizzard Sporting 15 Boys
+LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1765\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d9dd05
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d
+ 9dd05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 New Frontier SC 2015 Boys (Shimeles) - Shouldice #02/SW 
+ (👟 cleats) - Away at Blizzard Sporting 15 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1773@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270123T103000
+DTEND;TZID=America/Edmonton:20270123T113000
+SUMMARY:U12 New Frontier SC 2015 Boys (Shimeles) - Macron Field C (👟 cl
+ eats) - Home vs Rockies Werder Bremen 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1773\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d9dd05
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d
+ 9dd05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 New Frontier SC 2015 Boys (Shimeles) - Macron Field C (�
+ � cleats) - Home vs Rockies Werder Bremen 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1779@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270130T134500
+DTEND;TZID=America/Edmonton:20270130T144500
+SUMMARY:U12 New Frontier SC 2015 Boys (Shimeles) - Shouldice #04/NE (👟 
+ cleats) - Away at RANGERS SPORTIF 15
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1779\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d9dd05
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d
+ 9dd05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 New Frontier SC 2015 Boys (Shimeles) - Shouldice #04/NE 
+ (👟 cleats) - Away at RANGERS SPORTIF 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1782@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270206T150000
+DTEND;TZID=America/Edmonton:20270206T160000
+SUMMARY:U12 New Frontier SC 2015 Boys (Shimeles) - Dome NW (👟 cleats) -
+  Home vs CNEU 2015 Twisters
+LOCATION:MaxWell Soccer Centre MSC Dome NW 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1782\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d9dd05
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d
+ 9dd05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 New Frontier SC 2015 Boys (Shimeles) - Dome NW (👟 cleat
+ s) - Home vs CNEU 2015 Twisters
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1786@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270220T153000
+DTEND;TZID=America/Edmonton:20270220T163000
+SUMMARY:U12 New Frontier SC 2015 Boys (Shimeles) - Macron Field C (👟 cl
+ eats) - Away at Foothills Burnley 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1786\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d9dd05
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d
+ 9dd05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 New Frontier SC 2015 Boys (Shimeles) - Macron Field C (�
+ � cleats) - Away at Foothills Burnley 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6aac7230d24693b9307f5ed7-1792@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270227T144500
+DTEND;TZID=America/Edmonton:20270227T154500
+SUMMARY:U12 New Frontier SC 2015 Boys (Shimeles) - Shouldice #04/NE (👟 
+ cleats) - Away at Chinooks FC White 2015
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 6 · Game #1792\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d9dd05
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa99a1fddf8801f60d
+ 9dd05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 New Frontier SC 2015 Boys (Shimeles) - Shouldice #04/NE 
+ (👟 cleats) - Away at Chinooks FC White 2015
+END:VALARM
+END:VEVENT
+END:VCALENDAR

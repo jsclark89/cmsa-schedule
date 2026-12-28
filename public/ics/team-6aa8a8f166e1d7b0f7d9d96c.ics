@@ -1,0 +1,318 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Frontier SC 2017 Boys (Good) (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-355@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261017T081500
+DTEND;TZID=America/Edmonton:20261017T091500
+SUMMARY:U10 New Frontier SC 2017 Boys (Good) - Shane Homes Field 2 - Hom
+ e vs CalGlen Cavalry 17
+LOCATION:Shane Homes West Soccer Dome Field 2 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ KERR · Game #355\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d9d96c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d
+ 9d96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (Good) - Shane Homes Field 2 -
+  Home vs CalGlen Cavalry 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-365@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T091500
+DTEND;TZID=America/Edmonton:20261024T101500
+SUMMARY:U10 New Frontier SC 2017 Boys (Good) - Shane Homes Field 2 - Hom
+ e vs CUFC Avengers 2017/18
+LOCATION:Shane Homes West Soccer Dome Field 2 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ KERR · Game #365\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d9d96c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d
+ 9d96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (Good) - Shane Homes Field 2 -
+  Home vs CUFC Avengers 2017/18
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-367@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T140000
+DTEND;TZID=America/Edmonton:20261107T150000
+SUMMARY:U10 New Frontier SC 2017 Boys (Good) - Annex Alpha (👟 indoor) -
+  Away at Villains Raptors 17
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #367\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d9d96c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d
+ 9d96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (Good) - Annex Alpha (👟 indoo
+ r) - Away at Villains Raptors 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-382@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261114T100000
+DTEND;TZID=America/Edmonton:20261114T110000
+SUMMARY:U10 New Frontier SC 2017 Boys (Good) - Villains Field A (👟 clea
+ ts) - Home vs Blizzard Alliance 17 Boys
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #382\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d9d96c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d
+ 9d96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (Good) - Villains Field A (👟 
+ cleats) - Home vs Blizzard Alliance 17 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-384@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261121T090000
+DTEND;TZID=America/Edmonton:20261121T100000
+SUMMARY:U10 New Frontier SC 2017 Boys (Good) - Main East (👟 indoor) - A
+ way at SWU Juventus 17B
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #384\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d9d96c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d
+ 9d96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (Good) - Main East (👟 indoor)
+  - Away at SWU Juventus 17B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-395@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T110000
+DTEND;TZID=America/Edmonton:20261128T120000
+SUMMARY:U10 New Frontier SC 2017 Boys (Good) - Main East (👟 indoor) - H
+ ome vs Foothills PSG 2017
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #395\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d9d96c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d
+ 9d96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (Good) - Main East (👟 indoor)
+  - Home vs Foothills PSG 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-405@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T110000
+DTEND;TZID=America/Edmonton:20261205T120000
+SUMMARY:U10 New Frontier SC 2017 Boys (Good) - Main West (👟 indoor) - A
+ way at Chinooks FC Premiers 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #405\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d9d96c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d
+ 9d96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (Good) - Main West (👟 indoor)
+  - Away at Chinooks FC Premiers 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-409@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T130000
+DTEND;TZID=America/Edmonton:20261219T140000
+SUMMARY:U10 New Frontier SC 2017 Boys (Good) - Annex Bravo (👟 indoor) -
+  Away at Foothills Lazio
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #409\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d9d96c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d
+ 9d96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (Good) - Annex Bravo (👟 indoo
+ r) - Away at Foothills Lazio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-419@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T150000
+DTEND;TZID=America/Edmonton:20270102T160000
+SUMMARY:U10 New Frontier SC 2017 Boys (Good) - Annex Bravo (👟 indoor) -
+  Home vs RANGERS FC17 YELLOW
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #419\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d9d96c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d
+ 9d96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (Good) - Annex Bravo (👟 indoo
+ r) - Home vs RANGERS FC17 YELLOW
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-428@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270109T090000
+DTEND;TZID=America/Edmonton:20270109T100000
+SUMMARY:U10 New Frontier SC 2017 Boys (Good) - Main West (👟 indoor) - A
+ way at Rockies AFC 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #428\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d9d96c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d
+ 9d96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (Good) - Main West (👟 indoor)
+  - Away at Rockies AFC 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-437@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270123T110000
+DTEND;TZID=America/Edmonton:20270123T120000
+SUMMARY:U10 New Frontier SC 2017 Boys (Good) - Main West (👟 indoor) - H
+ ome vs Villains FC 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #437\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d9d96c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d
+ 9d96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (Good) - Main West (👟 indoor)
+  - Home vs Villains FC 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-447@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270206T110000
+DTEND;TZID=America/Edmonton:20270206T120000
+SUMMARY:U10 New Frontier SC 2017 Boys (Good) - Airdrie Genesis Field 2 (
+ 👟 cleats) - Away at CWFC B2017 Black
+LOCATION:Airdrie Genesis Place Field 2\, 800 East Lake Boulevard Northea
+ st Airdrie\, Alberta T4A 2K9
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #447\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d9d96c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d
+ 9d96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (Good) - Airdrie Genesis Field
+  2 (👟 cleats) - Away at CWFC B2017 Black
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-457@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270220T100000
+DTEND;TZID=America/Edmonton:20270220T110000
+SUMMARY:U10 New Frontier SC 2017 Boys (Good) - Main East (👟 indoor) - A
+ way at EMFC Galaxy 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #457\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d9d96c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d
+ 9d96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (Good) - Main East (👟 indoor)
+  - Away at EMFC Galaxy 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-465@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270227T100000
+DTEND;TZID=America/Edmonton:20270227T110000
+SUMMARY:U10 New Frontier SC 2017 Boys (Good) - Shane Homes Field 1 - Hom
+ e vs Foothills Benfica 2017
+LOCATION:Shane Homes West Soccer Dome Field 1 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ KERR · Game #465\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d9d96c
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8f166e1d7b0f7d
+ 9d96c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (Good) - Shane Homes Field 1 -
+  Home vs Foothills Benfica 2017
+END:VALARM
+END:VEVENT
+END:VCALENDAR

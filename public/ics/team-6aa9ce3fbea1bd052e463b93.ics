@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Foothills PSG 2017 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-353@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261017T140000
+DTEND;TZID=America/Edmonton:20261017T150000
+SUMMARY:U10 Foothills PSG - Main West (👟 indoor) - Away at CUFC Avenger
+ s 2017/18
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #353\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e463b93
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e4
+ 63b93
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills PSG - Main West (👟 indoor) - Away at CUFC Ave
+ ngers 2017/18
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-361@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T090000
+DTEND;TZID=America/Edmonton:20261024T100000
+SUMMARY:U10 Foothills PSG - Main West (👟 indoor) - Home vs Villains Rap
+ tors 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #361\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e463b93
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e4
+ 63b93
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills PSG - Main West (👟 indoor) - Home vs Villains
+  Raptors 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-368@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T150000
+DTEND;TZID=America/Edmonton:20261107T160000
+SUMMARY:U10 Foothills PSG - Annex Alpha (👟 indoor) - Away at Blizzard A
+ lliance 17 Boys
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #368\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e463b93
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e4
+ 63b93
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills PSG - Annex Alpha (👟 indoor) - Away at Blizza
+ rd Alliance 17 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-378@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261114T150000
+DTEND;TZID=America/Edmonton:20261114T160000
+SUMMARY:U10 Foothills PSG - Main East (👟 indoor) - Home vs SWU Juventus
+  17B
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #378\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e463b93
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e4
+ 63b93
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills PSG - Main East (👟 indoor) - Home vs SWU Juve
+ ntus 17B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-387@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261121T120000
+DTEND;TZID=America/Edmonton:20261121T130000
+SUMMARY:U10 Foothills PSG - Main East (👟 indoor) - Away at Chinooks FC 
+ Premiers 2017
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #387\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e463b93
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e4
+ 63b93
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills PSG - Main East (👟 indoor) - Away at Chinooks
+  FC Premiers 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-395@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T110000
+DTEND;TZID=America/Edmonton:20261128T120000
+SUMMARY:U10 Foothills PSG - Main East (👟 indoor) - Away at New Frontier
+  SC 2017 Boys (Good)
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #395\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e463b93
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e4
+ 63b93
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills PSG - Main East (👟 indoor) - Away at New Fron
+ tier SC 2017 Boys (Good)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-402@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T080000
+DTEND;TZID=America/Edmonton:20261205T090000
+SUMMARY:U10 Foothills PSG - Main West (👟 indoor) - Home vs Foothills La
+ zio
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #402\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e463b93
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e4
+ 63b93
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills PSG - Main West (👟 indoor) - Home vs Foothill
+ s Lazio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-414@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T130000
+DTEND;TZID=America/Edmonton:20261219T140000
+SUMMARY:U10 Foothills PSG - Villains Field A (👟 cleats) - Away at RANGE
+ RS FC17 YELLOW
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #414\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e463b93
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e4
+ 63b93
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills PSG - Villains Field A (👟 cleats) - Away at R
+ ANGERS FC17 YELLOW
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-420@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T160000
+DTEND;TZID=America/Edmonton:20270102T170000
+SUMMARY:U10 Foothills PSG - Annex Bravo (👟 indoor) - Home vs Rockies AF
+ C 17
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #420\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e463b93
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e4
+ 63b93
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills PSG - Annex Bravo (👟 indoor) - Home vs Rockie
+ s AFC 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-427@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270109T080000
+DTEND;TZID=America/Edmonton:20270109T090000
+SUMMARY:U10 Foothills PSG - Main West (👟 indoor) - Away at Villains FC 
+ 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #427\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e463b93
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e4
+ 63b93
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills PSG - Main West (👟 indoor) - Away at Villains
+  FC 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-439@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270130T080000
+DTEND;TZID=America/Edmonton:20270130T090000
+SUMMARY:U10 Foothills PSG - Main West (👟 indoor) - Home vs CWFC B2017 B
+ lack
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #439\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e463b93
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e4
+ 63b93
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills PSG - Main West (👟 indoor) - Home vs CWFC B20
+ 17 Black
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-451@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270206T150000
+DTEND;TZID=America/Edmonton:20270206T160000
+SUMMARY:U10 Foothills PSG - Main West (👟 indoor) - Home vs EMFC Galaxy 
+ 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #451\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e463b93
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e4
+ 63b93
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills PSG - Main West (👟 indoor) - Home vs EMFC Gal
+ axy 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-462@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270220T150000
+DTEND;TZID=America/Edmonton:20270220T160000
+SUMMARY:U10 Foothills PSG - Main East (👟 indoor) - Away at MUSC Wolves 
+ 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #462\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e463b93
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e4
+ 63b93
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills PSG - Main East (👟 indoor) - Away at MUSC Wol
+ ves 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-466@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270227T090000
+DTEND;TZID=America/Edmonton:20270227T100000
+SUMMARY:U10 Foothills PSG - Villains Field A (👟 cleats) - Home vs CalGl
+ en Cavalry 17
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #466\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e463b93
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9ce3fbea1bd052e4
+ 63b93
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Foothills PSG - Villains Field A (👟 cleats) - Home vs C
+ alGlen Cavalry 17
+END:VALARM
+END:VEVENT
+END:VCALENDAR

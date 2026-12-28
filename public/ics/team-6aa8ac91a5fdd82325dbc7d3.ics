@@ -1,0 +1,308 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CWFC G2017 Black (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b922e8bf161aa46741b1d-3931@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261017T131500
+DTEND;TZID=America/Edmonton:20261017T141500
+SUMMARY:U10 CWFC G2017 Black - Shane Homes Field 4 - Away at CNS U10G Co
+ ugars 17
+LOCATION:Shane Homes West Soccer Dome Field 4 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ CHUKWU · Game #3931\nSchedule: https://j
+ sclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325dbc7d3
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325d
+ bc7d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CWFC G2017 Black - Shane Homes Field 4 - Away at CNS U10
+ G Cougars 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b922e8bf161aa46741b1d-3934@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T121500
+DTEND;TZID=America/Edmonton:20261024T131500
+SUMMARY:U10 CWFC G2017 Black - Shane Homes Field 2 - Home vs Chinooks WF
+ C Premiers 2017
+LOCATION:Shane Homes West Soccer Dome Field 2 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ CHUKWU · Game #3934\nSchedule: https://j
+ sclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325dbc7d3
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325d
+ bc7d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CWFC G2017 Black - Shane Homes Field 2 - Home vs Chinook
+ s WFC Premiers 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b922e8bf161aa46741b1d-3936@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261031T163000
+DTEND;TZID=America/Edmonton:20261031T173000
+SUMMARY:U10 CWFC G2017 Black - Shane Homes Field 1 - Away at New Frontie
+ r SC 2017 Girls (Baker)
+LOCATION:Shane Homes West Soccer Dome Field 1 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ CHUKWU · Game #3936\nSchedule: https://j
+ sclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325dbc7d3
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325d
+ bc7d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CWFC G2017 Black - Shane Homes Field 1 - Away at New Fro
+ ntier SC 2017 Girls (Baker)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b922e8bf161aa46741b1d-3941@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T163000
+DTEND;TZID=America/Edmonton:20261107T173000
+SUMMARY:U10 CWFC G2017 Black - Shane Homes Field 3 - Home vs Chinooks WF
+ C Selects 2017
+LOCATION:Shane Homes West Soccer Dome Field 3 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ CHUKWU · Game #3941\nSchedule: https://j
+ sclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325dbc7d3
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325d
+ bc7d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CWFC G2017 Black - Shane Homes Field 3 - Home vs Chinook
+ s WFC Selects 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b922e8bf161aa46741b1d-3944@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261114T163000
+DTEND;TZID=America/Edmonton:20261114T173000
+SUMMARY:U10 CWFC G2017 Black - Shane Homes Field 3 - Away at RANGERS WFC
+  17 YELLOW
+LOCATION:Shane Homes West Soccer Dome Field 3 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ CHUKWU · Game #3944\nSchedule: https://j
+ sclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325dbc7d3
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325d
+ bc7d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CWFC G2017 Black - Shane Homes Field 3 - Away at RANGERS
+  WFC 17 YELLOW
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b922e8bf161aa46741b1d-3951@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261122T110000
+DTEND;TZID=America/Edmonton:20261122T120000
+SUMMARY:U10 CWFC G2017 Black - Shane Homes Field 1 - Home vs Rockies Ene
+ rgie 17
+LOCATION:Shane Homes West Soccer Dome Field 1 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ CHUKWU · Game #3951\nSchedule: https://j
+ sclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325dbc7d3
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325d
+ bc7d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CWFC G2017 Black - Shane Homes Field 1 - Home vs Rockies
+  Energie 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b922e8bf161aa46741b1d-3959@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T164500
+DTEND;TZID=America/Edmonton:20261205T174500
+SUMMARY:U10 CWFC G2017 Black - Shane Homes Field 4 - Away at Blizzard Al
+ liance 17 Girls
+LOCATION:Shane Homes West Soccer Dome Field 4 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ CHUKWU · Game #3959\nSchedule: https://j
+ sclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325dbc7d3
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325d
+ bc7d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CWFC G2017 Black - Shane Homes Field 4 - Away at Blizzar
+ d Alliance 17 Girls
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b922e8bf161aa46741b1d-3963@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T110000
+DTEND;TZID=America/Edmonton:20261219T120000
+SUMMARY:U10 CWFC G2017 Black - Shane Homes Field 3 - Home vs CalGlen Tid
+ es 17
+LOCATION:Shane Homes West Soccer Dome Field 3 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ CHUKWU · Game #3963\nSchedule: https://j
+ sclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325dbc7d3
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325d
+ bc7d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CWFC G2017 Black - Shane Homes Field 3 - Home vs CalGlen
+  Tides 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b922e8bf161aa46741b1d-3966@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270103T100000
+DTEND;TZID=America/Edmonton:20270103T110000
+SUMMARY:U10 CWFC G2017 Black - Shane Homes Field 3 - Home vs CNS U10G Co
+ ugars 17
+LOCATION:Shane Homes West Soccer Dome Field 3 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ CHUKWU · Game #3966\nSchedule: https://j
+ sclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325dbc7d3
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325d
+ bc7d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CWFC G2017 Black - Shane Homes Field 3 - Home vs CNS U10
+ G Cougars 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b922e8bf161aa46741b1d-3969@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270110T080000
+DTEND;TZID=America/Edmonton:20270110T090000
+SUMMARY:U10 CWFC G2017 Black - Shane Homes Field 4 - Away at Chinooks WF
+ C Premiers 2017
+LOCATION:Shane Homes West Soccer Dome Field 4 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ CHUKWU · Game #3969\nSchedule: https://j
+ sclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325dbc7d3
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325d
+ bc7d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CWFC G2017 Black - Shane Homes Field 4 - Away at Chinook
+ s WFC Premiers 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b922e8bf161aa46741b1d-3972@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270117T081500
+DTEND;TZID=America/Edmonton:20270117T091500
+SUMMARY:U10 CWFC G2017 Black - Shane Homes Field 3 - Home vs New Frontie
+ r SC 2017 Girls (Baker)
+LOCATION:Shane Homes West Soccer Dome Field 3 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ CHUKWU · Game #3972\nSchedule: https://j
+ sclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325dbc7d3
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325d
+ bc7d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CWFC G2017 Black - Shane Homes Field 3 - Home vs New Fro
+ ntier SC 2017 Girls (Baker)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b922e8bf161aa46741b1d-3978@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270130T110000
+DTEND;TZID=America/Edmonton:20270130T120000
+SUMMARY:U10 CWFC G2017 Black - Villains Field A (👟 cleats) - Away at Ch
+ inooks WFC Selects 2017
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nGirls U10 Dev Plus+ CHUKWU · Game #3978\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325dbc7d3
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325d
+ bc7d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CWFC G2017 Black - Villains Field A (👟 cleats) - Away a
+ t Chinooks WFC Selects 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b922e8bf161aa46741b1d-3980@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270207T081500
+DTEND;TZID=America/Edmonton:20270207T091500
+SUMMARY:U10 CWFC G2017 Black - Shane Homes Field 3 - Home vs RANGERS WFC
+  17 YELLOW
+LOCATION:Shane Homes West Soccer Dome Field 3 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ CHUKWU · Game #3980\nSchedule: https://j
+ sclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325dbc7d3
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325d
+ bc7d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CWFC G2017 Black - Shane Homes Field 3 - Home vs RANGERS
+  WFC 17 YELLOW
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b922e8bf161aa46741b1d-3987@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270227T080000
+DTEND;TZID=America/Edmonton:20270227T090000
+SUMMARY:U10 CWFC G2017 Black - Shane Homes Field 1 - Away at CalGlen Tid
+ es 17
+LOCATION:Shane Homes West Soccer Dome Field 1 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Girls U10 Dev Plus+ CHUKWU · Game #3987\nSchedule: https://j
+ sclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325dbc7d3
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8ac91a5fdd82325d
+ bc7d3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CWFC G2017 Black - Shane Homes Field 1 - Away at CalGlen
+  Tides 17
+END:VALARM
+END:VEVENT
+END:VCALENDAR

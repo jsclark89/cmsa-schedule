@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rockies Leverkusen 15 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1634@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T103000
+DTEND;TZID=America/Edmonton:20261024T113000
+SUMMARY:U12 Rockies Leverkusen - Macron Field C (👟 cleats) - Home vs CC
+ FC Calgary City FC Palmeiras 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1634\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa7463a87
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa74
+ 63a87
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Leverkusen - Macron Field C (👟 cleats) - Home v
+ s CCFC Calgary City FC Palmeiras 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1641@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261031T113000
+DTEND;TZID=America/Edmonton:20261031T123000
+SUMMARY:U12 Rockies Leverkusen - Macron Field C (👟 cleats) - Away at MU
+ SC Fury 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1641\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa7463a87
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa74
+ 63a87
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Leverkusen - Macron Field C (👟 cleats) - Away a
+ t MUSC Fury 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1649@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T160000
+DTEND;TZID=America/Edmonton:20261107T170000
+SUMMARY:U12 Rockies Leverkusen - Dome NW (👟 cleats) - Home vs RANGERS U
+ NITED 15
+LOCATION:MaxWell Soccer Centre MSC Dome NW 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1649\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa7463a87
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa74
+ 63a87
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Leverkusen - Dome NW (👟 cleats) - Home vs RANGE
+ RS UNITED 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1652@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261114T100000
+DTEND;TZID=America/Edmonton:20261114T110000
+SUMMARY:U12 Rockies Leverkusen - Dome NE (👟 cleats) - Away at CUFC Exce
+ lsiors 15
+LOCATION:MaxWell Soccer Centre MSC Dome NE 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1652\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa7463a87
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa74
+ 63a87
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Leverkusen - Dome NE (👟 cleats) - Away at CUFC 
+ Excelsiors 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1659@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T101500
+DTEND;TZID=America/Edmonton:20261128T111500
+SUMMARY:U12 Rockies Leverkusen - Shouldice #04/NE (👟 cleats) - Home vs 
+ Blizzard Albion 15 Boys
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1659\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa7463a87
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa74
+ 63a87
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Leverkusen - Shouldice #04/NE (👟 cleats) - Home
+  vs Blizzard Albion 15 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1665@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T163000
+DTEND;TZID=America/Edmonton:20261205T173000
+SUMMARY:U12 Rockies Leverkusen - Macron Field C (👟 cleats) - Away at Ca
+ lGlen Renegades 15
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1665\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa7463a87
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa74
+ 63a87
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Leverkusen - Macron Field C (👟 cleats) - Away a
+ t CalGlen Renegades 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1670@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261212T083000
+DTEND;TZID=America/Edmonton:20261212T093000
+SUMMARY:U12 Rockies Leverkusen - Macron Field C (👟 cleats) - Away at Fo
+ othills Wolves 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1670\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa7463a87
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa74
+ 63a87
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Leverkusen - Macron Field C (👟 cleats) - Away a
+ t Foothills Wolves 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1678@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T091500
+DTEND;TZID=America/Edmonton:20261219T101500
+SUMMARY:U12 Rockies Leverkusen - Shouldice #04/NE (👟 cleats) - Home vs 
+ Cochrane Wolves U12B A
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1678\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa7463a87
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa74
+ 63a87
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Leverkusen - Shouldice #04/NE (👟 cleats) - Home
+  vs Cochrane Wolves U12B A
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1684@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T113000
+DTEND;TZID=America/Edmonton:20270102T123000
+SUMMARY:U12 Rockies Leverkusen - Macron Field D (👟 cleats) - Away at WH
+ U West Hills Mavericks 15
+LOCATION:Foothills Macron Centre Field D\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1684\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa7463a87
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa74
+ 63a87
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Leverkusen - Macron Field D (👟 cleats) - Away a
+ t WHU West Hills Mavericks 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1686@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270117T110000
+DTEND;TZID=America/Edmonton:20270117T120000
+SUMMARY:U12 Rockies Leverkusen - Macron Field C (👟 cleats) - Home vs SW
+ U Sarsfield 15B
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1686\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa7463a87
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa74
+ 63a87
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Leverkusen - Macron Field C (👟 cleats) - Home v
+ s SWU Sarsfield 15B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1695@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270131T094500
+DTEND;TZID=America/Edmonton:20270131T104500
+SUMMARY:U12 Rockies Leverkusen - Shouldice #01/NW (👟 cleats) - Home vs 
+ S4 Athletic 15
+LOCATION:Shouldice Athletic Park #01/NW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1695\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa7463a87
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa74
+ 63a87
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Leverkusen - Shouldice #01/NW (👟 cleats) - Home
+  vs S4 Athletic 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1699@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270207T090000
+DTEND;TZID=America/Edmonton:20270207T100000
+SUMMARY:U12 Rockies Leverkusen - Macron Field C (👟 cleats) - Away at CC
+ FC Calgary City FC Palmeiras 2015
+LOCATION:Foothills Macron Centre Field C\, 111 Exploration Ave S.E Calga
+ ry\, AB T3S 0B6
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1699\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa7463a87
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa74
+ 63a87
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Leverkusen - Macron Field C (👟 cleats) - Away a
+ t CCFC Calgary City FC Palmeiras 2015
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1707@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270221T150000
+DTEND;TZID=America/Edmonton:20270221T160000
+SUMMARY:U12 Rockies Leverkusen - Shouldice #04/NE (👟 cleats) - Home vs 
+ MUSC Fury 15
+LOCATION:Shouldice Athletic Park #04/NE Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1707\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa7463a87
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa74
+ 63a87
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Leverkusen - Shouldice #04/NE (👟 cleats) - Home
+  vs MUSC Fury 15
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b936c58908ceaba7b110c-1714@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270228T140000
+DTEND;TZID=America/Edmonton:20270228T150000
+SUMMARY:U12 Rockies Leverkusen - Shouldice #02/SW (👟 cleats) - Away at 
+ RANGERS UNITED 15
+LOCATION:Shouldice Athletic Park #02/SW Field\, 1515 Home Rd NW Calgary\
+ , AB T3B 0V8
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U12 City Wide Tier 5 · Game #1714\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa7463a87
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9500bf4e4c70aa74
+ 63a87
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U12 Rockies Leverkusen - Shouldice #02/SW (👟 cleats) - Away
+  at RANGERS UNITED 15
+END:VALARM
+END:VEVENT
+END:VCALENDAR

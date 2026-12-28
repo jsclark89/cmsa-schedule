@@ -1,0 +1,320 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EMFC Energy 17 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-255@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261017T130000
+DTEND;TZID=America/Edmonton:20261017T140000
+SUMMARY:U10 EMFC Energy - Annex Alpha (👟 indoor) - Home vs CCFC Calgary
+  City FC Leo Messi 2017
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #255\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d9d92e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d
+ 9d92e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Energy - Annex Alpha (👟 indoor) - Home vs CCFC Cal
+ gary City FC Leo Messi 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-263@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T090000
+DTEND;TZID=America/Edmonton:20261024T100000
+SUMMARY:U10 EMFC Energy - Shane Homes Field 1 - Away at CalGlen Whitecap
+ s 17
+LOCATION:Shane Homes West Soccer Dome Field 1 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ FRASER · Game #263\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d9d92e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d
+ 9d92e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Energy - Shane Homes Field 1 - Away at CalGlen Whit
+ ecaps 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-268@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261031T080000
+DTEND;TZID=America/Edmonton:20261031T090000
+SUMMARY:U10 EMFC Energy - Main East (👟 indoor) - Home vs Chinooks FC Re
+ d 2017
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #268\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d9d92e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d
+ 9d92e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Energy - Main East (👟 indoor) - Home vs Chinooks F
+ C Red 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-276@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T090000
+DTEND;TZID=America/Edmonton:20261107T100000
+SUMMARY:U10 EMFC Energy - Main West (👟 indoor) - Home vs Blizzard Athle
+ tic 17 Boys
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #276\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d9d92e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d
+ 9d92e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Energy - Main West (👟 indoor) - Home vs Blizzard A
+ thletic 17 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-281@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261121T100000
+DTEND;TZID=America/Edmonton:20261121T110000
+SUMMARY:U10 EMFC Energy - Airdrie Genesis Field 2 (👟 cleats) - Away at 
+ CFC Crossfield FC Boys U10
+LOCATION:Airdrie Genesis Place Field 2\, 800 East Lake Boulevard Northea
+ st Airdrie\, Alberta T4A 2K9
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ FRASER · Game #281\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d9d92e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d
+ 9d92e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Energy - Airdrie Genesis Field 2 (👟 cleats) - Away
+  at CFC Crossfield FC Boys U10
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-290@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T110000
+DTEND;TZID=America/Edmonton:20261128T120000
+SUMMARY:U10 EMFC Energy - Main West (👟 indoor) - Home vs S4 Lightning 1
+ 7
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #290\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d9d92e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d
+ 9d92e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Energy - Main West (👟 indoor) - Home vs S4 Lightni
+ ng 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-300@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T160000
+DTEND;TZID=America/Edmonton:20261205T170000
+SUMMARY:U10 EMFC Energy - Main East (👟 indoor) - Away at New Frontier S
+ C 2017 Boys (O'Connell)
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #300\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d9d92e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d
+ 9d92e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Energy - Main East (👟 indoor) - Away at New Fronti
+ er SC 2017 Boys (O'Connell)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-305@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T140000
+DTEND;TZID=America/Edmonton:20261219T150000
+SUMMARY:U10 EMFC Energy - Annex Bravo (👟 indoor) - Home vs New Frontier
+  SC 2017 Boys (Szautner)
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #305\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d9d92e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d
+ 9d92e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Energy - Annex Bravo (👟 indoor) - Home vs New Fron
+ tier SC 2017 Boys (Szautner)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-309@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T140000
+DTEND;TZID=America/Edmonton:20270102T150000
+SUMMARY:U10 EMFC Energy - Main East (👟 indoor) - Home vs RANGERS FC17 R
+ ED
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #309\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d9d92e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d
+ 9d92e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Energy - Main East (👟 indoor) - Home vs RANGERS FC
+ 17 RED
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-321@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270116T150000
+DTEND;TZID=America/Edmonton:20270116T160000
+SUMMARY:U10 EMFC Energy - Villains Field A (👟 cleats) - Away at Blizzar
+ d Athletic 17 Boys
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ FRASER · Game #321\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d9d92e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d
+ 9d92e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Energy - Villains Field A (👟 cleats) - Away at Bli
+ zzard Athletic 17 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-323@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270123T100000
+DTEND;TZID=America/Edmonton:20270123T110000
+SUMMARY:U10 EMFC Energy - Airdrie Genesis Field 2 (👟 cleats) - Away at 
+ Airdrie F.C. Juventus 17
+LOCATION:Airdrie Genesis Place Field 2\, 800 East Lake Boulevard Northea
+ st Airdrie\, Alberta T4A 2K9
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ FRASER · Game #323\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d9d92e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d
+ 9d92e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Energy - Airdrie Genesis Field 2 (👟 cleats) - Away
+  at Airdrie F.C. Juventus 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-333@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270130T120000
+DTEND;TZID=America/Edmonton:20270130T130000
+SUMMARY:U10 EMFC Energy - Main East (👟 indoor) - Home vs CUFC Kings 201
+ 7/18
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #333\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d9d92e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d
+ 9d92e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Energy - Main East (👟 indoor) - Home vs CUFC Kings
+  2017/18
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-338@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270220T080000
+DTEND;TZID=America/Edmonton:20270220T090000
+SUMMARY:U10 EMFC Energy - Main West (👟 indoor) - Away at Rockies Sevill
+ a 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #338\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d9d92e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d
+ 9d92e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Energy - Main West (👟 indoor) - Away at Rockies Se
+ villa 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-345@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270227T080000
+DTEND;TZID=America/Edmonton:20270227T090000
+SUMMARY:U10 EMFC Energy - Main West (👟 indoor) - Away at CNEU 2017 HAWK
+ S
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #345\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d9d92e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb211ad2a9db55d
+ 9d92e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 EMFC Energy - Main West (👟 indoor) - Away at CNEU 2017 
+ HAWKS
+END:VALARM
+END:VEVENT
+END:VCALENDAR

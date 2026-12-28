@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Spartans Helios 17 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-1@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261018T160000
+DTEND;TZID=America/Edmonton:20261018T170000
+SUMMARY:U10 Spartans Helios - Genesis Indoor AT (👟 indoor) - Home vs Vi
+ llains Cobras 17
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #1\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded6463d90
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded64
+ 63d90
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Helios - Genesis Indoor AT (👟 indoor) - Home v
+ s Villains Cobras 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-8@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261025T150000
+DTEND;TZID=America/Edmonton:20261025T160000
+SUMMARY:U10 Spartans Helios - Main East (👟 indoor) - Home vs RWFC Royal
+  West FC Shakhtar 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #8\nSchedule: https://jscl
+ ark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded6463d90
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded64
+ 63d90
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Helios - Main East (👟 indoor) - Home vs RWFC R
+ oyal West FC Shakhtar 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-12@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261108T150000
+DTEND;TZID=America/Edmonton:20261108T160000
+SUMMARY:U10 Spartans Helios - Main West (👟 indoor) - Away at Foothills 
+ Cavalry 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #12\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded6463d90
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded64
+ 63d90
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Helios - Main West (👟 indoor) - Away at Foothi
+ lls Cavalry 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-13@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261115T080000
+DTEND;TZID=America/Edmonton:20261115T090000
+SUMMARY:U10 Spartans Helios - Main West (👟 indoor) - Home vs Foothills 
+ Pacific 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #13\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded6463d90
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded64
+ 63d90
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Helios - Main West (👟 indoor) - Home vs Foothi
+ lls Pacific 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-19@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261122T100000
+DTEND;TZID=America/Edmonton:20261122T110000
+SUMMARY:U10 Spartans Helios - Annex Bravo (👟 indoor) - Away at SWU Napo
+ li 17 B
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #19\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded6463d90
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded64
+ 63d90
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Helios - Annex Bravo (👟 indoor) - Away at SWU 
+ Napoli 17 B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-26@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261206T090000
+DTEND;TZID=America/Edmonton:20261206T100000
+SUMMARY:U10 Spartans Helios - Main West (👟 indoor) - Away at MUSC Thund
+ er 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #26\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded6463d90
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded64
+ 63d90
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Helios - Main West (👟 indoor) - Away at MUSC T
+ hunder 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-29@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261213T130000
+DTEND;TZID=America/Edmonton:20261213T140000
+SUMMARY:U10 Spartans Helios - Genesis Indoor AT (👟 indoor) - Home vs S4
+  Athletic 17
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #29\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded6463d90
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded64
+ 63d90
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Helios - Genesis Indoor AT (👟 indoor) - Home v
+ s S4 Athletic 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-36@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261220T160000
+DTEND;TZID=America/Edmonton:20261220T170000
+SUMMARY:U10 Spartans Helios - Dome NW (👟 cleats) - Home vs Foothills Yo
+ rk 2017
+LOCATION:MaxWell Soccer Centre MSC Dome NW 7v7\, 7000 48 Street Southeas
+ t Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev BRYM · Game #36\nSchedule: https://jsclark89.gith
+ ub.io/cmsa-schedule/#/team/6aaa29a79762f4ded6463d90
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded64
+ 63d90
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Helios - Dome NW (👟 cleats) - Home vs Foothill
+ s York 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-39@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270103T160000
+DTEND;TZID=America/Edmonton:20270103T170000
+SUMMARY:U10 Spartans Helios - Main East (👟 indoor) - Away at Villains C
+ obras 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #39\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded6463d90
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded64
+ 63d90
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Helios - Main East (👟 indoor) - Away at Villai
+ ns Cobras 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-44@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270110T160000
+DTEND;TZID=America/Edmonton:20270110T170000
+SUMMARY:U10 Spartans Helios - Main East (👟 indoor) - Away at RWFC Royal
+  West FC Shakhtar 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #44\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded6463d90
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded64
+ 63d90
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Helios - Main East (👟 indoor) - Away at RWFC R
+ oyal West FC Shakhtar 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-45@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270117T120000
+DTEND;TZID=America/Edmonton:20270117T130000
+SUMMARY:U10 Spartans Helios - Annex Bravo (👟 indoor) - Home vs Foothill
+ s Cavalry 2017
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #45\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded6463d90
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded64
+ 63d90
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Helios - Annex Bravo (👟 indoor) - Home vs Foot
+ hills Cavalry 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-51@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270124T120000
+DTEND;TZID=America/Edmonton:20270124T130000
+SUMMARY:U10 Spartans Helios - Annex Delta (👟 indoor) - Away at Foothill
+ s Pacific 2017
+LOCATION:MaxWell Soccer Centre Annex - Delta Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #51\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded6463d90
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded64
+ 63d90
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Helios - Annex Delta (👟 indoor) - Away at Foot
+ hills Pacific 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-53@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270131T150000
+DTEND;TZID=America/Edmonton:20270131T160000
+SUMMARY:U10 Spartans Helios - Main West (👟 indoor) - Home vs SWU Napoli
+  17 B
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #53\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded6463d90
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded64
+ 63d90
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Helios - Main West (👟 indoor) - Home vs SWU Na
+ poli 17 B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b91ea52f7f8c546b3aac0-60@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270228T080000
+DTEND;TZID=America/Edmonton:20270228T090000
+SUMMARY:U10 Spartans Helios - Annex Bravo (👟 indoor) - Away at Foothill
+ s York 2017
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev BRYM · Game #60\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded6463d90
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aaa29a79762f4ded64
+ 63d90
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Spartans Helios - Annex Bravo (👟 indoor) - Away at Foot
+ hills York 2017
+END:VALARM
+END:VEVENT
+END:VCALENDAR

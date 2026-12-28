@@ -1,0 +1,314 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Airdrie F.C. Atletico 17 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-11707109@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261025T140000
+DTEND;TZID=America/Edmonton:20261025T150000
+SUMMARY:U10 Airdrie F.C. Atletico - Main East (👟 indoor) - Away at Foot
+ hills Barcelona 2017
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ UGBO · Game #472\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a63463a5e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a634
+ 63a5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Airdrie F.C. Atletico - Main East (👟 indoor) - Away at 
+ Foothills Barcelona 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11707117@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261101T150000
+DTEND;TZID=America/Edmonton:20261101T160000
+SUMMARY:U10 Airdrie F.C. Atletico - Shane Homes Field 3 - Home vs LSCA B
+  Barcelona
+LOCATION:Shane Homes West Soccer Dome Field 3 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ UGBO · Game #480\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa999462162080a63463a5e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a634
+ 63a5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Airdrie F.C. Atletico - Shane Homes Field 3 - Home vs LS
+ CA B Barcelona
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11707129@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261115T090000
+DTEND;TZID=America/Edmonton:20261115T100000
+SUMMARY:U10 Airdrie F.C. Atletico - Shane Homes Field 1 - Home vs Foothi
+ lls Ajax 2017
+LOCATION:Shane Homes West Soccer Dome Field 1 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ UGBO · Game #492\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa999462162080a63463a5e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a634
+ 63a5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Airdrie F.C. Atletico - Shane Homes Field 1 - Home vs Fo
+ othills Ajax 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11707135@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261122T120000
+DTEND;TZID=America/Edmonton:20261122T130000
+SUMMARY:U10 Airdrie F.C. Atletico - Shane Homes Field 1 - Away at CNS U1
+ 0B Ospreys 17 A
+LOCATION:Shane Homes West Soccer Dome Field 1 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ UGBO · Game #498\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa999462162080a63463a5e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a634
+ 63a5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Airdrie F.C. Atletico - Shane Homes Field 1 - Away at CN
+ S U10B Ospreys 17 A
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11707142@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261129T121500
+DTEND;TZID=America/Edmonton:20261129T131500
+SUMMARY:U10 Airdrie F.C. Atletico - Shane Homes Field 4 - Home vs Villai
+ ns Titans 17
+LOCATION:Shane Homes West Soccer Dome Field 4 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ UGBO · Game #505\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa999462162080a63463a5e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a634
+ 63a5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Airdrie F.C. Atletico - Shane Homes Field 4 - Home vs Vi
+ llains Titans 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11707147@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261206T101500
+DTEND;TZID=America/Edmonton:20261206T111500
+SUMMARY:U10 Airdrie F.C. Atletico - Shane Homes Field 2 - Away at RANGER
+ S FC17 BLUE
+LOCATION:Shane Homes West Soccer Dome Field 2 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ UGBO · Game #510\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa999462162080a63463a5e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a634
+ 63a5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Airdrie F.C. Atletico - Shane Homes Field 2 - Away at RA
+ NGERS FC17 BLUE
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11707151@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261213T110000
+DTEND;TZID=America/Edmonton:20261213T120000
+SUMMARY:U10 Airdrie F.C. Atletico - Main East (👟 indoor) - Away at SWU 
+ Inter 17B
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ UGBO · Game #514\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a63463a5e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a634
+ 63a5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Airdrie F.C. Atletico - Main East (👟 indoor) - Away at 
+ SWU Inter 17B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11707160@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261220T111500
+DTEND;TZID=America/Edmonton:20261220T121500
+SUMMARY:U10 Airdrie F.C. Atletico - Shane Homes Field 2 - Home vs New Fr
+ ontier SC 2017 Boys (Sakaguchi)
+LOCATION:Shane Homes West Soccer Dome Field 2 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ UGBO · Game #523\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa999462162080a63463a5e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a634
+ 63a5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Airdrie F.C. Atletico - Shane Homes Field 2 - Home vs Ne
+ w Frontier SC 2017 Boys (Sakaguchi)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11707162@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270103T120000
+DTEND;TZID=America/Edmonton:20270103T130000
+SUMMARY:U10 Airdrie F.C. Atletico - Annex Bravo (👟 indoor) - Away at Vi
+ llains Raiders 17
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ UGBO · Game #525\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a63463a5e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a634
+ 63a5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Airdrie F.C. Atletico - Annex Bravo (👟 indoor) - Away a
+ t Villains Raiders 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11707171@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270110T121500
+DTEND;TZID=America/Edmonton:20270110T131500
+SUMMARY:U10 Airdrie F.C. Atletico - Shane Homes Field 1 - Home vs Blizza
+ rd SC 17 Boys
+LOCATION:Shane Homes West Soccer Dome Field 1 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ UGBO · Game #534\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa999462162080a63463a5e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a634
+ 63a5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Airdrie F.C. Atletico - Shane Homes Field 1 - Home vs Bl
+ izzard SC 17 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11707177@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270117T140000
+DTEND;TZID=America/Edmonton:20270117T150000
+SUMMARY:U10 Airdrie F.C. Atletico - Main East (👟 indoor) - Home vs Foot
+ hills Barcelona 2017
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ UGBO · Game #540\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a63463a5e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a634
+ 63a5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Airdrie F.C. Atletico - Main East (👟 indoor) - Home vs 
+ Foothills Barcelona 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11707184@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270124T160000
+DTEND;TZID=America/Edmonton:20270124T170000
+SUMMARY:U10 Airdrie F.C. Atletico - Villains Field A (👟 cleats) - Away 
+ at LSCA B Barcelona
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ UGBO · Game #547\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa999462162080a63463a5e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a634
+ 63a5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Airdrie F.C. Atletico - Villains Field A (👟 cleats) - A
+ way at LSCA B Barcelona
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11707188@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270207T150000
+DTEND;TZID=America/Edmonton:20270207T160000
+SUMMARY:U10 Airdrie F.C. Atletico - Villains Field A (👟 cleats) - Home 
+ vs Chinooks FC United 2017
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ UGBO · Game #551\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa999462162080a63463a5e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a634
+ 63a5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Airdrie F.C. Atletico - Villains Field A (👟 cleats) - H
+ ome vs Chinooks FC United 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-11707192@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270221T130000
+DTEND;TZID=America/Edmonton:20270221T140000
+SUMMARY:U10 Airdrie F.C. Atletico - Annex Alpha (👟 indoor) - Away at S4
+  Athletic City 17
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ UGBO · Game #555\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a63463a5e
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa999462162080a634
+ 63a5e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Airdrie F.C. Atletico - Annex Alpha (👟 indoor) - Away a
+ t S4 Athletic City 17
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,319 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Blizzard Alliance 17 Boys (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-358@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261017T111500
+DTEND;TZID=America/Edmonton:20261017T121500
+SUMMARY:U10 Blizzard Alliance 17 Boys - Shane Homes Field 2 - Home vs Ch
+ inooks FC Premiers 2017
+LOCATION:Shane Homes West Soccer Dome Field 2 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ KERR · Game #358\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9dbc726
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9d
+ bc726
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard Alliance 17 Boys - Shane Homes Field 2 - Home v
+ s Chinooks FC Premiers 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-364@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T120000
+DTEND;TZID=America/Edmonton:20261024T130000
+SUMMARY:U10 Blizzard Alliance 17 Boys - Main West (👟 indoor) - Away at 
+ SWU Juventus 17B
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #364\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9dbc726
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9d
+ bc726
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard Alliance 17 Boys - Main West (👟 indoor) - Away
+  at SWU Juventus 17B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-368@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T150000
+DTEND;TZID=America/Edmonton:20261107T160000
+SUMMARY:U10 Blizzard Alliance 17 Boys - Annex Alpha (👟 indoor) - Home v
+ s Foothills PSG 2017
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #368\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9dbc726
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9d
+ bc726
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard Alliance 17 Boys - Annex Alpha (👟 indoor) - Ho
+ me vs Foothills PSG 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-382@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261114T100000
+DTEND;TZID=America/Edmonton:20261114T110000
+SUMMARY:U10 Blizzard Alliance 17 Boys - Villains Field A (👟 cleats) - A
+ way at New Frontier SC 2017 Boys (Good)
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #382\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9dbc726
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9d
+ bc726
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard Alliance 17 Boys - Villains Field A (👟 cleats)
+  - Away at New Frontier SC 2017 Boys (Good)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-386@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261121T110000
+DTEND;TZID=America/Edmonton:20261121T120000
+SUMMARY:U10 Blizzard Alliance 17 Boys - Main East (👟 indoor) - Away at 
+ Foothills Lazio
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #386\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9dbc726
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9d
+ bc726
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard Alliance 17 Boys - Main East (👟 indoor) - Away
+  at Foothills Lazio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-396@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T164500
+DTEND;TZID=America/Edmonton:20261128T174500
+SUMMARY:U10 Blizzard Alliance 17 Boys - Shane Homes Field 4 - Home vs Ca
+ lGlen Cavalry 17
+LOCATION:Shane Homes West Soccer Dome Field 4 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ KERR · Game #396\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9dbc726
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9d
+ bc726
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard Alliance 17 Boys - Shane Homes Field 4 - Home v
+ s CalGlen Cavalry 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-401@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T150000
+DTEND;TZID=America/Edmonton:20261205T160000
+SUMMARY:U10 Blizzard Alliance 17 Boys - Annex Alpha (👟 indoor) - Home v
+ s Rockies AFC 17
+LOCATION:MaxWell Soccer Centre Annex - Alpha Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #401\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9dbc726
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9d
+ bc726
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard Alliance 17 Boys - Annex Alpha (👟 indoor) - Ho
+ me vs Rockies AFC 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-413@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T120000
+DTEND;TZID=America/Edmonton:20261219T130000
+SUMMARY:U10 Blizzard Alliance 17 Boys - Villains Field A (👟 cleats) - A
+ way at Villains FC 17
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #413\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9dbc726
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9d
+ bc726
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard Alliance 17 Boys - Villains Field A (👟 cleats)
+  - Away at Villains FC 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-423@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270109T100000
+DTEND;TZID=America/Edmonton:20270109T110000
+SUMMARY:U10 Blizzard Alliance 17 Boys - Airdrie Genesis Field 2 (👟 clea
+ ts) - Away at CWFC B2017 Black
+LOCATION:Airdrie Genesis Place Field 2\, 800 East Lake Boulevard Northea
+ st Airdrie\, Alberta T4A 2K9
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #423\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9dbc726
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9d
+ bc726
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard Alliance 17 Boys - Airdrie Genesis Field 2 (👟 
+ cleats) - Away at CWFC B2017 Black
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-431@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270123T090000
+DTEND;TZID=America/Edmonton:20270123T100000
+SUMMARY:U10 Blizzard Alliance 17 Boys - Main East (👟 indoor) - Home vs 
+ EMFC Galaxy 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #431\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9dbc726
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9d
+ bc726
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard Alliance 17 Boys - Main East (👟 indoor) - Home
+  vs EMFC Galaxy 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-443@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270130T120000
+DTEND;TZID=America/Edmonton:20270130T130000
+SUMMARY:U10 Blizzard Alliance 17 Boys - Main West (👟 indoor) - Away at 
+ MUSC Wolves 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #443\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9dbc726
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9d
+ bc726
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard Alliance 17 Boys - Main West (👟 indoor) - Away
+  at MUSC Wolves 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-454@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270206T160000
+DTEND;TZID=America/Edmonton:20270206T170000
+SUMMARY:U10 Blizzard Alliance 17 Boys - Villains Field A (👟 cleats) - H
+ ome vs Foothills Benfica 2017
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #454\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9dbc726
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9d
+ bc726
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard Alliance 17 Boys - Villains Field A (👟 cleats)
+  - Home vs Foothills Benfica 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-456@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270220T090000
+DTEND;TZID=America/Edmonton:20270220T100000
+SUMMARY:U10 Blizzard Alliance 17 Boys - Main East (👟 indoor) - Away at 
+ CNEU 2017 Strikers
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #456\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9dbc726
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9d
+ bc726
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard Alliance 17 Boys - Main East (👟 indoor) - Away
+  at CNEU 2017 Strikers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-464@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270227T120000
+DTEND;TZID=America/Edmonton:20270227T130000
+SUMMARY:U10 Blizzard Alliance 17 Boys - Main West (👟 indoor) - Home vs 
+ RANGERS FC17 YELLOW
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #464\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9dbc726
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa954b1b56e3fa0f9d
+ bc726
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Blizzard Alliance 17 Boys - Main West (👟 indoor) - Home
+  vs RANGERS FC17 YELLOW
+END:VALARM
+END:VEVENT
+END:VCALENDAR

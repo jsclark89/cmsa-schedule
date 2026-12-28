@@ -26,7 +26,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-11707198@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261025T080000
 DTEND;TZID=America/Edmonton:20261025T090000
 SUMMARY:U10 Rockies Villareal - Shane Homes Field 1 - Home vs RANGERS SP
@@ -44,27 +44,8 @@ DESCRIPTION:U10 Rockies Villareal - Shane Homes Field 1 - Home vs RANGER
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:game-11707207@cmsa-schedule
-DTSTAMP:20261215T135737Z
-DTSTART;TZID=America/Edmonton:20261101T120000
-DTEND;TZID=America/Edmonton:20261101T130000
-SUMMARY:U10 Rockies Villareal - Shane Homes Field 1 - Away at Blizzard R
- overs 17 Boys
-LOCATION:Shane Homes West Soccer Dome Field 1 7v7\, 11014 Bearspaw Dam R
- oad Northwest Calgary\, Alberta T3L 0C3
-DESCRIPTION:Boys U10 Dev JEBBISON · Game #73\nSchedule: https://jsclark8
- 9.github.io/cmsa-schedule/#/team/117130441
-URL:https://jsclark89.github.io/cmsa-schedule/#/team/117130441
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT60M
-DESCRIPTION:U10 Rockies Villareal - Shane Homes Field 1 - Away at Blizza
- rd Rovers 17 Boys
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:game-11707209@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261108T090000
 DTEND;TZID=America/Edmonton:20261108T100000
 SUMMARY:U10 Rockies Villareal - Shane Homes Field 1 - Home vs Blizzard W
@@ -83,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707213@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261122T081500
 DTEND;TZID=America/Edmonton:20261122T091500
 SUMMARY:U10 Rockies Villareal - Shane Homes Field 2 - Away at Blizzard S
@@ -102,7 +83,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707218@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261129T081500
 DTEND;TZID=America/Edmonton:20261129T091500
 SUMMARY:U10 Rockies Villareal - Shane Homes Field 2 - Home vs Blizzard A
@@ -121,7 +102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707225@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261206T100000
 DTEND;TZID=America/Edmonton:20261206T110000
 SUMMARY:U10 Rockies Villareal - Shane Homes Field 3 - Away at CWFC B2017
@@ -140,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707229@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261213T091500
 DTEND;TZID=America/Edmonton:20261213T101500
 SUMMARY:U10 Rockies Villareal - Shane Homes Field 4 - Home vs WHU West H
@@ -159,7 +140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707237@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20261220T120000
 DTEND;TZID=America/Edmonton:20261220T130000
 SUMMARY:U10 Rockies Villareal - Shane Homes Field 1 - Home vs CNS U10B P
@@ -178,7 +159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707238@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20270103T080000
 DTEND;TZID=America/Edmonton:20270103T090000
 SUMMARY:U10 Rockies Villareal - Shane Homes Field 1 - Away at Rockies Vi
@@ -196,8 +177,28 @@ DESCRIPTION:U10 Rockies Villareal - Shane Homes Field 1 - Away at Rockie
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:game-11707207@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270110T100000
+DTEND;TZID=America/Edmonton:20270110T110000
+SUMMARY:U10 Rockies Villareal - Annex Charlie (👟 indoor) - Away at Bliz
+ zard Rovers 17 Boys
+LOCATION:MaxWell Soccer Centre Annex - Charlie Field\, 7000 48 Street So
+ utheast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev JEBBISON · Game #73\nSchedule: https:/
+ /jsclark89.github.io/cmsa-schedule/#/team/117130441
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/117130441
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 Rockies Villareal - Annex Charlie (👟 indoor) - Away at 
+ Blizzard Rovers 17 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:game-11707246@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20270117T111500
 DTEND;TZID=America/Edmonton:20270117T121500
 SUMMARY:U10 Rockies Villareal - Shane Homes Field 1 - Away at RANGERS SP
@@ -216,7 +217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707251@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20270124T111500
 DTEND;TZID=America/Edmonton:20270124T121500
 SUMMARY:U10 Rockies Villareal - Shane Homes Field 3 - Home vs Blizzard R
@@ -235,7 +236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707253@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20270207T081500
 DTEND;TZID=America/Edmonton:20270207T091500
 SUMMARY:U10 Rockies Villareal - Shane Homes Field 1 - Away at Blizzard W
@@ -254,7 +255,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707258@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20270221T081500
 DTEND;TZID=America/Edmonton:20270221T091500
 SUMMARY:U10 Rockies Villareal - Shane Homes Field 1 - Home vs Blizzard S
@@ -273,7 +274,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:game-11707263@cmsa-schedule
-DTSTAMP:20261215T135737Z
+DTSTAMP:20261228T184721Z
 DTSTART;TZID=America/Edmonton:20270228T081500
 DTEND;TZID=America/Edmonton:20270228T091500
 SUMMARY:U10 Rockies Villareal - Shane Homes Field 4 - Away at Blizzard A

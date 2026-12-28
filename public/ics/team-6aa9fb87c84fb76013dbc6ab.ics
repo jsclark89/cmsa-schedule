@@ -1,0 +1,319 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CalGlen Cavalry 17 (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-355@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261017T081500
+DTEND;TZID=America/Edmonton:20261017T091500
+SUMMARY:U10 CalGlen Cavalry - Shane Homes Field 2 - Away at New Frontier
+  SC 2017 Boys (Good)
+LOCATION:Shane Homes West Soccer Dome Field 2 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ KERR · Game #355\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013dbc6ab
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013d
+ bc6ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CalGlen Cavalry - Shane Homes Field 2 - Away at New Fron
+ tier SC 2017 Boys (Good)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-371@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T080000
+DTEND;TZID=America/Edmonton:20261107T090000
+SUMMARY:U10 CalGlen Cavalry - Main East (👟 indoor) - Home vs RANGERS FC
+ 17 YELLOW
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #371\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013dbc6ab
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013d
+ bc6ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CalGlen Cavalry - Main East (👟 indoor) - Home vs RANGER
+ S FC17 YELLOW
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-380@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261114T090000
+DTEND;TZID=America/Edmonton:20261114T100000
+SUMMARY:U10 CalGlen Cavalry - Main West (👟 indoor) - Away at Rockies AF
+ C 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #380\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013dbc6ab
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013d
+ bc6ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CalGlen Cavalry - Main West (👟 indoor) - Away at Rockie
+ s AFC 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-385@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261121T100000
+DTEND;TZID=America/Edmonton:20261121T110000
+SUMMARY:U10 CalGlen Cavalry - Main East (👟 indoor) - Home vs Villains F
+ C 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #385\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013dbc6ab
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013d
+ bc6ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CalGlen Cavalry - Main East (👟 indoor) - Home vs Villai
+ ns FC 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-396@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T164500
+DTEND;TZID=America/Edmonton:20261128T174500
+SUMMARY:U10 CalGlen Cavalry - Shane Homes Field 4 - Away at Blizzard All
+ iance 17 Boys
+LOCATION:Shane Homes West Soccer Dome Field 4 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ KERR · Game #396\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013dbc6ab
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013d
+ bc6ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CalGlen Cavalry - Shane Homes Field 4 - Away at Blizzard
+  Alliance 17 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-399@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261129T120000
+DTEND;TZID=America/Edmonton:20261129T130000
+SUMMARY:U10 CalGlen Cavalry - Airdrie Genesis Field 2 (👟 cleats) - Away
+  at CWFC B2017 Black
+LOCATION:Airdrie Genesis Place Field 2\, 800 East Lake Boulevard Northea
+ st Airdrie\, Alberta T4A 2K9
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #399\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013dbc6ab
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013d
+ bc6ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CalGlen Cavalry - Airdrie Genesis Field 2 (👟 cleats) - 
+ Away at CWFC B2017 Black
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-410@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T090000
+DTEND;TZID=America/Edmonton:20261219T100000
+SUMMARY:U10 CalGlen Cavalry - Villains Field A (👟 cleats) - Home vs EMF
+ C Galaxy 17
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #410\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013dbc6ab
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013d
+ bc6ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CalGlen Cavalry - Villains Field A (👟 cleats) - Home vs
+  EMFC Galaxy 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-418@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T140000
+DTEND;TZID=America/Edmonton:20270102T150000
+SUMMARY:U10 CalGlen Cavalry - Annex Bravo (👟 indoor) - Home vs MUSC Wol
+ ves 17
+LOCATION:MaxWell Soccer Centre Annex - Bravo Field\, 7000 48 Street Sout
+ heast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #418\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013dbc6ab
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013d
+ bc6ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CalGlen Cavalry - Annex Bravo (👟 indoor) - Home vs MUSC
+  Wolves 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-425@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270109T110000
+DTEND;TZID=America/Edmonton:20270109T120000
+SUMMARY:U10 CalGlen Cavalry - Main East (👟 indoor) - Away at Foothills 
+ Benfica 2017
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #425\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013dbc6ab
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013d
+ bc6ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CalGlen Cavalry - Main East (👟 indoor) - Away at Foothi
+ lls Benfica 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-434@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270123T080000
+DTEND;TZID=America/Edmonton:20270123T090000
+SUMMARY:U10 CalGlen Cavalry - Main West (👟 indoor) - Home vs CNEU 2017 
+ Strikers
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #434\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013dbc6ab
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013d
+ bc6ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CalGlen Cavalry - Main West (👟 indoor) - Home vs CNEU 2
+ 017 Strikers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-445@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270130T140000
+DTEND;TZID=America/Edmonton:20270130T150000
+SUMMARY:U10 CalGlen Cavalry - Main West (👟 indoor) - Home vs Chinooks F
+ C Premiers 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #445\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013dbc6ab
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013d
+ bc6ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CalGlen Cavalry - Main West (👟 indoor) - Home vs Chinoo
+ ks FC Premiers 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-450@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270206T140000
+DTEND;TZID=America/Edmonton:20270206T150000
+SUMMARY:U10 CalGlen Cavalry - Main West (👟 indoor) - Away at CUFC Aveng
+ ers 2017/18
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #450\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013dbc6ab
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013d
+ bc6ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CalGlen Cavalry - Main West (👟 indoor) - Away at CUFC A
+ vengers 2017/18
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-461@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270220T140000
+DTEND;TZID=America/Edmonton:20270220T150000
+SUMMARY:U10 CalGlen Cavalry - Main East (👟 indoor) - Home vs Villains R
+ aptors 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ KERR · Game #461\nSchedule: http
+ s://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013dbc6ab
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013d
+ bc6ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CalGlen Cavalry - Main East (👟 indoor) - Home vs Villai
+ ns Raptors 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b921f52f7f8c546b3ab17-466@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270227T090000
+DTEND;TZID=America/Edmonton:20270227T100000
+SUMMARY:U10 CalGlen Cavalry - Villains Field A (👟 cleats) - Away at Foo
+ thills PSG 2017
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ KERR · Game #466\nSchedule: https://jsclark
+ 89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013dbc6ab
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa9fb87c84fb76013d
+ bc6ab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 CalGlen Cavalry - Villains Field A (👟 cleats) - Away at
+  Foothills PSG 2017
+END:VALARM
+END:VEVENT
+END:VCALENDAR

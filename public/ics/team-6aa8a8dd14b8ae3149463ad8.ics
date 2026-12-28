@@ -1,0 +1,319 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cmsa-schedule//Game Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Frontier SC 2017 Boys (O'Connell) (CMSA)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Edmonton
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-256@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261017T100000
+DTEND;TZID=America/Edmonton:20261017T110000
+SUMMARY:U10 New Frontier SC 2017 Boys (O'Connell) - Annex Charlie (👟 in
+ door) - Away at S4 Lightning 17
+LOCATION:MaxWell Soccer Centre Annex - Charlie Field\, 7000 48 Street So
+ utheast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #256\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae3149463ad8
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae31494
+ 63ad8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (O'Connell) - Annex Charlie (�
+ � indoor) - Away at S4 Lightning 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-261@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261024T130000
+DTEND;TZID=America/Edmonton:20261024T140000
+SUMMARY:U10 New Frontier SC 2017 Boys (O'Connell) - Main West (👟 indoor
+ ) - Away at CNEU 2017 HAWKS
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #261\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae3149463ad8
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae31494
+ 63ad8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (O'Connell) - Main West (👟 in
+ door) - Away at CNEU 2017 HAWKS
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-269@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261031T080000
+DTEND;TZID=America/Edmonton:20261031T090000
+SUMMARY:U10 New Frontier SC 2017 Boys (O'Connell) - Main West (👟 indoor
+ ) - Home vs Airdrie F.C. Juventus 17
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #269\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae3149463ad8
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae31494
+ 63ad8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (O'Connell) - Main West (👟 in
+ door) - Home vs Airdrie F.C. Juventus 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-275@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261107T080000
+DTEND;TZID=America/Edmonton:20261107T090000
+SUMMARY:U10 New Frontier SC 2017 Boys (O'Connell) - Main West (👟 indoor
+ ) - Away at CCFC Calgary City FC Leo Messi 2017
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #275\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae3149463ad8
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae31494
+ 63ad8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (O'Connell) - Main West (👟 in
+ door) - Away at CCFC Calgary City FC Leo Messi 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-286@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261121T173000
+DTEND;TZID=America/Edmonton:20261121T183000
+SUMMARY:U10 New Frontier SC 2017 Boys (O'Connell) - Shane Homes Field 1 
+ - Home vs Rockies Sevilla 17
+LOCATION:Shane Homes West Soccer Dome Field 1 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ FRASER · Game #286\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae3149463ad8
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae31494
+ 63ad8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (O'Connell) - Shane Homes Fiel
+ d 1 - Home vs Rockies Sevilla 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-292@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261128T183000
+DTEND;TZID=America/Edmonton:20261128T193000
+SUMMARY:U10 New Frontier SC 2017 Boys (O'Connell) - Shane Homes Field 3 
+ - Away at Blizzard Athletic 17 Boys
+LOCATION:Shane Homes West Soccer Dome Field 3 7v7\, 11014 Bearspaw Dam R
+ oad Northwest Calgary\, Alberta T3L 0C3
+DESCRIPTION:Boys U10 Dev Plus+ FRASER · Game #292\nSchedule: https://jsc
+ lark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae3149463ad8
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae31494
+ 63ad8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (O'Connell) - Shane Homes Fiel
+ d 3 - Away at Blizzard Athletic 17 Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-300@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261205T160000
+DTEND;TZID=America/Edmonton:20261205T170000
+SUMMARY:U10 New Frontier SC 2017 Boys (O'Connell) - Main East (👟 indoor
+ ) - Home vs EMFC Energy 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #300\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae3149463ad8
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae31494
+ 63ad8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (O'Connell) - Main East (👟 in
+ door) - Home vs EMFC Energy 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-303@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20261219T100000
+DTEND;TZID=America/Edmonton:20261219T110000
+SUMMARY:U10 New Frontier SC 2017 Boys (O'Connell) - Genesis Indoor AT (�
+ � indoor) - Away at CUFC Kings 2017/18
+LOCATION:Genesis Centre Indoor AT 7v7\, 7555 Falconridge Blvd NE 10 Calg
+ ary\, AB T3J 0C9
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #303\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae3149463ad8
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae31494
+ 63ad8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (O'Connell) - Genesis Indoor A
+ T (👟 indoor) - Away at CUFC Kings 2017/18
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-315@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270102T110000
+DTEND;TZID=America/Edmonton:20270102T120000
+SUMMARY:U10 New Frontier SC 2017 Boys (O'Connell) - Villains Field A (👟
+  cleats) - Home vs CNEU 2017 HAWKS
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ FRASER · Game #315\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae3149463ad8
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae31494
+ 63ad8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (O'Connell) - Villains Field A
+  (👟 cleats) - Home vs CNEU 2017 HAWKS
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-316@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270116T100000
+DTEND;TZID=America/Edmonton:20270116T110000
+SUMMARY:U10 New Frontier SC 2017 Boys (O'Connell) - Airdrie Genesis Fiel
+ d 2 (👟 cleats) - Away at CFC Crossfield FC Boys U10
+LOCATION:Airdrie Genesis Place Field 2\, 800 East Lake Boulevard Northea
+ st Airdrie\, Alberta T4A 2K9
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ FRASER · Game #316\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae3149463ad8
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae31494
+ 63ad8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (O'Connell) - Airdrie Genesis 
+ Field 2 (👟 cleats) - Away at CFC Crossfield FC Boys U10
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-328@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270123T120000
+DTEND;TZID=America/Edmonton:20270123T130000
+SUMMARY:U10 New Frontier SC 2017 Boys (O'Connell) - Villains Field A (👟
+  cleats) - Home vs Chinooks FC Red 2017
+LOCATION:Villains Dome Field A (7v7)\, 830 59 Ave SE Calgary\, AB T2H 2G
+ 5
+DESCRIPTION:Bring: Cleats (regular cleats; turf shoes also work)\nSurfac
+ e: Turf\nBoys U10 Dev Plus+ FRASER · Game #328\nSchedule: https://jscla
+ rk89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae3149463ad8
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae31494
+ 63ad8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (O'Connell) - Villains Field A
+  (👟 cleats) - Home vs Chinooks FC Red 2017
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-334@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270130T130000
+DTEND;TZID=America/Edmonton:20270130T140000
+SUMMARY:U10 New Frontier SC 2017 Boys (O'Connell) - Main East (👟 indoor
+ ) - Home vs CalGlen Whitecaps 17
+LOCATION:MaxWell Soccer Centre Main - East Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #334\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae3149463ad8
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae31494
+ 63ad8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (O'Connell) - Main East (👟 in
+ door) - Home vs CalGlen Whitecaps 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-342@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270220T120000
+DTEND;TZID=America/Edmonton:20270220T130000
+SUMMARY:U10 New Frontier SC 2017 Boys (O'Connell) - Main West (👟 indoor
+ ) - Away at New Frontier SC 2017 Boys (Szautner)
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #342\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae3149463ad8
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae31494
+ 63ad8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (O'Connell) - Main West (👟 in
+ door) - Away at New Frontier SC 2017 Boys (Szautner)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:game-g6a7b9235bae294ddb1fd0eb8-347@cmsa-schedule
+DTSTAMP:20261228T184721Z
+DTSTART;TZID=America/Edmonton:20270227T110000
+DTEND;TZID=America/Edmonton:20270227T120000
+SUMMARY:U10 New Frontier SC 2017 Boys (O'Connell) - Main West (👟 indoor
+ ) - Home vs RANGERS FC17 RED
+LOCATION:MaxWell Soccer Centre Main - West Field\, 7000 48 Street Southe
+ ast Calgary\, Alberta T2C 4E1
+DESCRIPTION:Bring: Indoor shoes (flat-sole court shoes; runners are fine
+ )\nSurface: Carpet\nBoys U10 Dev Plus+ FRASER · Game #347\nSchedule: ht
+ tps://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae3149463ad8
+URL:https://jsclark89.github.io/cmsa-schedule/#/team/6aa8a8dd14b8ae31494
+ 63ad8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:U10 New Frontier SC 2017 Boys (O'Connell) - Main West (👟 in
+ door) - Home vs RANGERS FC17 RED
+END:VALARM
+END:VEVENT
+END:VCALENDAR
