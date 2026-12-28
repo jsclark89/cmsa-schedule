@@ -143,8 +143,8 @@ function shoesTag(wear) {
 /** Turn a stored game plus lookups into an ICS event, from one team's point of view. */
 export function gameToEvent(game, { teamId, teams, venues, divisions, siteUrl: baseUrl }) {
   const siteUrl = baseUrl ? `${baseUrl}#/${teamId ? `team/${teamId}` : `division/${game.divisionId}`}` : ''
-  const home = teams[game.homeId]?.name || game.homeName
-  const away = teams[game.awayId]?.name || game.awayName
+  const home = teams[game.homeId]?.name || game.homeName || 'TBA'
+  const away = teams[game.awayId]?.name || game.awayName || 'TBA'
   const venue = venues[game.venueId]
   const division = divisions[game.divisionId]
   const field = game.field || venue?.name || ''
